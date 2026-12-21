@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config name="sound initialize configlation"
+        enableReport="false"
+        updateThreadCpuAffinity="0111100000000"
+        renderThreadCpuAffinity="0000011111111"
+        streamThreadCpuAffinity="0111100000000"
+        debugServiceCpuAffinity="0111100000000"
+        numUpdateSamples="544"
+        numGrainSamples="512"
+        maxResources="4096"
+        maxInstances="2048"
+        maxSequences="2048"
+        maxFaders="2048"
+        enableManualUpdate="true"
+        enableAssertIfSetLoop="false"
+        enableDebugServiceOnInitialize="false"
+        debuggerCommunicationInterval="0.5"
+        debuggerLogSentInterval="0.05"
+>
+  <IfSndx>
+    <SpecificConfig maxControllerSpeakers="4"
+                    loadAudio3d="true"
+                    enableAmbisonicsPan="true"
+                    enableAUX="true"
+    />
+    <DefaultBuss path="data/system/sound/chorus_buss.sxd"/>
+    <DefaultBuss path="data/system/sound/distortion_buss.sxd"/>
+    <DefaultBuss path="data/system/sound/reverb_buss.sxd"/>
+  </IfSndx>
+
+  <IfSndz>
+    <SpecificConfig maxStream="256"
+                    maxStreamBlock="512"
+                    sizeStreamBlock="65536"
+                    maxStreamFile="64"
+                    maxVoice="1024"
+                    maxFaderInterpolators="3072"
+                    maxWavePlayers="1024"
+                    maxTaskPlayers="1024"
+                    ambisonicsMixerCallbackHandlerName="GlobalMixer.EarlyReflection.Callback.handler"
+                    ambisonicsMixerCallbackUserDataName="GlobalMixer.EarlyReflection.Callback.userData"
+                    doListenerSetCoord="false"
+                    generatedHapticsCategoryId="30"
+                    dumpCallbackCalledCount="false"
+                    nanCheckForQueryWaveData="false"
+    />
+    <!--ControllerMixer path="data/common/sound/sndz_ctrl.szd"/-->
+    <ControllerMixer path="data/prein/sound/Next Gen/pri_buss/pri_master_buss.szd"/>
+    <DefaultMixer path="data/prein/sound/Next Gen/pri_buss/pri_common_buss.szd"/>
+    <DefaultAsset path="data/prein/sound/Next Gen/pri_xfader.szd"/>
+    <DefaultConfig path="data/prein/sound/Next Gen/pri_category.szd"/>
+    <DefaultConfig path="data/prein/sound/Next Gen/pri_ducker.szd"/>
+
+  </IfSndz>
+
+  <!--MakeDebuggerBreak requestName="ab2_cinematics_final_shooting_intro_fix_c01_c03_sfx"
+                     WhenPlayback="true"
+                     WhenStopped="false"
+                     WhenPaused="false"
+                     WhenStarted="true"
+  /-->
+
+</Config>

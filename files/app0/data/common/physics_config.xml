@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config name="physics initialize configlation"
+        numWorkerThreads="7"
+        simulationScale="3.0"
+>
+  <WorldConfig maxShapeNum="6000"
+               maxRigidBodies="30000"
+               maxContactPairs="24000"
+               maxNonContactPairs="24000"
+               maxConvexMeshNum="6000"
+               maxLargeMeshNum="100"
+               maxJoints="3000"
+               maxCollidableParticleWorld="1000"
+               maxRemovableRigidBodyPerFrame="64"
+               maxRemovableParticlePerFrame="128"
+               reuseRemainingRigidBodiesToBeRemoved="true"
+               reuseRemainingParticlesToBeRemoved="true"
+               disableLimitRemovableRigidBodyPerFrame="false"
+               disableLimitRemovableParticlePerFrame="false"
+  >
+    <OverwriteIfSmallWorld maxShapeNum="200"
+                           maxRigidBodies="200"
+                           maxContactPairs="500"
+                           maxNonContactPairs="100"
+                           maxJoints="500"
+                           maxCollidableParticleWorld="64"
+    />
+  </WorldConfig>
+  <IfHavok memorySystemType="default"
+           blockStreamAllocatorSize="1048576"
+           blockStreamAllocatorIsDynamic="true"
+           dynamicBlockStreamAllocatorUpperBoundSize="16777216"
+           solverIterations="4"
+           worldDelayedOperationIsActive="true"
+           worldUpdateFromManager="true"
+           cylinderShapeNumSides="32"
+           replaceSingleCompoundShapeWithTransformedShape="true"
+           staticBodyQuality="static"
+           keyframedBodyQuality="dynamic"
+           dynamicBodyDebrisQuality="debris"
+           dynamicBodyLowQuality="dynamic"
+           dynamicBodyMiddleQuality="neighborWelded"
+           dynamicBodyHighQuality="liveWelding"
+           staticBodyActivationPriority="20"
+           keyframedBodyActivationPriority="30"
+           dynamicBodyActivationPriority="10"
+           errorReportIsActive="false"
+           consistencyChecksAreEnabled="false"
+           keyframedMaxLinearVelocity="300"
+           minLinearVelocity="0.0001"
+           minAngularVelocity="0.01"
+           resizeThreshold="0.0001"
+           updatePreviousVelocityExternally="true"
+           disableBodyAttaching="false"
+           minNumBodyAttaching="1"
+           disableSharingShapes="false"
+           disableCollideAndSolveAreSteppedInSameTaskGraph="false"
+           numSplitterCells="32"
+           useAdaptiveCellSplitter="true"
+           numDynamicMotionChangesToUpdateCellSplitter="32"
+           useCustomBroadPhaseConfig="true"
+           useShapeTagCodec="true"
+           useWorldBatchUtil="true"
+           usePenetrationRecoveryModifier="false"
+           avoidSettingNanValues="true"
+           maxNumManifoldPerCvxCompositePair="100"
+           disableStoringDroppedCollisionPairs="true"
+           distancePenetrationRecoveryThreshold="-0.001"
+           defaultConvexRadius="0.0"
+           threadPriority="aboveNormal"
+  >
+    <HAVOK_PHYSICS_KEYCODE>"0x67b9df7e-0x392c4841:2026-05-31.Physics.Team_ASOBI_ASOBI_NEXT_PS5-Windows"</HAVOK_PHYSICS_KEYCODE>
+    <ParticleConfig disableColliderReallocation="false"
+                    disableMerging="false"
+                    alwaysCheckAabbOnMerging="false"
+                    disableSteppingWithRigidBodies="false"
+                    maxDomain="33.333"
+                    linearVelocityRestingThreshold="0.017"
+                    angularVelocityRestingThreshold="0.2"
+                    multipleContactsAngularDamping="0.35"
+                    multipleContactsLinearThreshold="0.033"
+                    nonSphereConvexContactAngularDamping="0.9"
+                    nonSphereConvexContactsLinearThreshold="0.017"
+                    maxCollisionAcceleration="150"
+                    maxCollisionAngularAcceleration="1000"
+                    useSparseBufferForMerging="true"
+                    useDeactivation="true"
+                    dynamicNeighborDistanceMetric="closestDistance"
+    >
+      <AppendingAndMovingBuffers disable="false"
+                                 performInParallel="true"
+      />
+    </ParticleConfig>
+    
+    <MeshCreationConfig triangleDegeneracyTolerance="0.0"
+                        preserveVertexOrder="true"
+    />
+    
+    <MeshDeformationConfig rebuildFitOnly="false"
+                           removeDegenerateTriangles="true"
+    />
+ 
+    <MakeDebuggerBreak bodyIdWhenCreated="-1"
+                       bodyIdWhenRemoved="-1"
+                       bodyIdWhenSuspended="-1"
+                       bodyIdWhenUnsuspended="-1"
+                       bodyIdWhenSetLinearVelocity="-1"
+                       bodyIdWhenSetMass="-1"
+                       whenVelocityCliped="false"
+                       whenConvexHullConnectivityCannotBeGenerated="false"
+    >
+      <WhenSetPosition disable="true"
+                       axis="y"
+                       mode="greater"
+                       value="15.0"
+      />
+    </MakeDebuggerBreak>
+
+    <VisualDebuggerConfig timerBufferSize="262144"
+    />
+    
+    <DisablingError id="0x1d3f55a0"/>
+    <DisablingError id="0xf10045fe"/>
+    <DisablingError id="0x44D5333A"/>
+
+  </IfHavok>
+
+
+</Config>
