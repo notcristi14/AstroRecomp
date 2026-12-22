@@ -1,0 +1,163 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>00C14DA6-436C-48B6-DF51-C6BF31D2FE05</Uuid>
+			<Name>|level_all|area_controller_ship|controller_ship_set|path_set|blue_print_event|anim_enemy_ufo2_pos|anim_enemy_ufo2_move|anim_enemy_ufo2_rot|sublevel_locator_resume|bg_effect_hit_ufo</Name>
+			<Lox>bg_effect</Lox>
+			<Parent>F7F6A5BC-4AAD-735A-7C8E-E98428B775F0</Parent>
+			<Attributes>
+				<OdxDir>prein/effects</OdxDir>
+				<Position type="Vector3">-0.0 0.35 0.3</Position>
+				<Scale type="Vector3">1.5 1.5 1.5</Scale>
+				<Odx type="String">soccer_ball_hit_01</Odx>
+				<Animation type="String">play</Animation>
+				<Trigger type="Link">66437685-4766-D061-3539-00975B993985</Trigger>
+				<TriggerType type="Enum">0</TriggerType>
+				<Delay type="Float">0.01</Delay>
+				<StopAnimation type="String" />
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<IsOnce type="Bool">false</IsOnce>
+				<ColorMul type="Vector3">1 1 1</ColorMul>
+				<AlphaMul type="Float">1</AlphaMul>
+				<SpawnMul type="Float">1</SpawnMul>
+				<TimeMul type="Float">1</TimeMul>
+				<RepeatType type="Enum">0</RepeatType>
+				<IntervalMin type="Float">0</IntervalMin>
+				<IntervalMax type="Float">1</IntervalMax>
+				<SpawnMulMin type="Float">0</SpawnMulMin>
+				<SpawnMulMax type="Float">1</SpawnMulMax>
+				<InheritVisibility type="Bool">true</InheritVisibility>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C6DDC0A5-4688-A3D6-BEF7-E1975519A3C9</Uuid>
+			<Name>|level_all|area_controller_ship|controller_ship_set|path_set|blue_print_event|anim_enemy_ufo2_pos|anim_enemy_ufo2_move|anim_enemy_ufo2_rot|sublevel_locator_resume|pos</Name>
+			<Lox>joint</Lox>
+			<Parent>F7F6A5BC-4AAD-735A-7C8E-E98428B775F0</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 -0.4</Position>
+				<Scale type="Vector3">1.0 1 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>EB4E7399-43C2-D48F-19B0-B29AD466C549</Uuid>
+			<Name>|level_all|area_controller_ship|controller_ship_set|path_set|blue_print_event|anim_enemy_ufo2_pos|anim_enemy_ufo2_move|anim_enemy_ufo2_rot|sublevel_locator_resume|pos|anim_hit_break_move</Name>
+			<Lox>joint</Lox>
+			<Parent>C6DDC0A5-4688-A3D6-BEF7-E1975519A3C9</Parent>
+			<Attributes>
+				<Position type="Vector3">0 1.472473 -7.496327</Position>
+				<Scale type="Vector3">1 1.0 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">66437685-4766-D061-3539-00975B993985</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3C622CAD-42BA-4490-D7AB-5D94075DE2A1</Uuid>
+			<Name>|level_all|area_controller_ship|controller_ship_set|path_set|blue_print_event|anim_enemy_ufo2_pos|anim_enemy_ufo2_move|anim_enemy_ufo2_rot|sublevel_locator_resume|pos|anim_hit_break_move|anim_hit_break_rote</Name>
+			<Lox>joint</Lox>
+			<Parent>EB4E7399-43C2-D48F-19B0-B29AD466C549</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">-13.775405 0 6.108651 0</Rotation>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">66437685-4766-D061-3539-00975B993985</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A745EDD7-485B-12E0-E49F-14935F36C4D6</Uuid>
+			<Name>|level_all|area_controller_ship|controller_ship_set|path_set|blue_print_event|anim_enemy_ufo2_pos|anim_enemy_ufo2_move|anim_enemy_ufo2_rot|sublevel_locator_resume|pos|anim_hit_break_move|anim_hit_break_rote|enemy_ufo_broken</Name>
+			<Lox>breakable_object</Lox>
+			<Parent>3C622CAD-42BA-4490-D7AB-5D94075DE2A1</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.0 0.05 0.0</Position>
+				<Scale type="Vector3">2.6 2.6 2.6</Scale>
+				<Odx type="String">enemy_ufo_broken</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String" />
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0.6</BrokenDelay>
+				<BrokenDuration type="Float">1</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">true</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">true</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">true</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">true</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">true</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">true</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">true</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">true</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">true</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">true</IsBreakableByDropAttack>
+				<BreakTrigger type="Link">66437685-4766-D061-3539-00975B993985</BreakTrigger>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakForce type="Float">0</BreakForce>
+				<BreakRandomForce type="Float">500</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">100</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">100</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">0.6</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpBoosterHitLargeAttack type="Bool">false</PowerUpBoosterHitLargeAttack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<PlayHapticsAlways type="Bool">false</PlayHapticsAlways>
+				<DoNotPlayHapticsWhenBrokenByTrigger type="Bool">false</DoNotPlayHapticsWhenBrokenByTrigger>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/enemy_ufo_broken</Odx>
+		<Odx>prein/effects/odx/soccer_ball_hit_01</Odx>
+		<Odx>prein/effects/odx/surface_effect_breakable</Odx>
+		<Lox>bg_effect</Lox>
+		<Lox>breakable_object</Lox>
+		<Lox>joint</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>soccer_ball_hit_01:play</OdxAnim>
+	</References>
+</Level>

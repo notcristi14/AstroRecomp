@@ -1,0 +1,112 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>194745E2-4E5D-3319-C99A-3DB3C077FE59</Uuid>
+			<Name>|level_main|sublevel_locator_ground|area_ground|area_flight|landing_sequence_set|controllership_intro_event|hit_event_set|anim_enemy_mole6_pos|anim_enemy_mole6_move|anim_enemy_mole6_rot|sublevel_locator3|wildlife_rabbit4</Name>
+			<Lox>wildlife_static</Lox>
+			<Parent>D4678055-47E9-FCF7-C8BB-88B671564FB3</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 -0.1 0</Position>
+				<Scale type="Vector3">1.5 1.5 1.5</Scale>
+				<OdxVariation type="Enum">~04v</OdxVariation>
+				<Odx type="String">wildlife_rabbit~~04v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<LookAt cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">false</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAt>
+				<Pair cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</Pair>
+				<Damage cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</Damage>
+				<Spawn cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</Spawn>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<UseAnimationIdleStartTimeAlways type="Bool">false</UseAnimationIdleStartTimeAlways>
+				<AnimLodEnabled type="Bool">true</AnimLodEnabled>
+				<IdleChangingTrigger type="Link">CEA343E8-4595-0E60-8840-79BC4ED604DA</IdleChangingTrigger>
+				<CheckTriggerDuringIdleStart type="Bool">false</CheckTriggerDuringIdleStart>
+				<IsLocomotionEnabled type="Bool">true</IsLocomotionEnabled>
+				<IsLocomotionEnabledDuringDamage type="Bool">false</IsLocomotionEnabledDuringDamage>
+				<PlayIdleAnimationFromStart type="Bool">false</PlayIdleAnimationFromStart>
+				<MoveDuringDamage type="Bool">false</MoveDuringDamage>
+				<AnimationIdle type="String">idle_pyramid_05_start_idle</AnimationIdle>
+				<AnimationIdleStart type="String" />
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationVacuumed type="String" />
+				<AnimationVacuumedStart type="String" />
+				<AnimationVacuumedEnd type="String" />
+				<IsLocomotionEnabledIfTriggered type="Bool">true</IsLocomotionEnabledIfTriggered>
+				<IsLocomotionEnabledDuringTriggeredDamage type="Bool">false</IsLocomotionEnabledDuringTriggeredDamage>
+				<PlayTriggeredIdleAnimationFromStart type="Bool">false</PlayTriggeredIdleAnimationFromStart>
+				<MoveDuringDamageIfTriggered type="Bool">false</MoveDuringDamageIfTriggered>
+				<CancelDamageAnimIfTriggered type="Bool">false</CancelDamageAnimIfTriggered>
+				<IdleReturnWhenFinishedAnim type="Bool">false</IdleReturnWhenFinishedAnim>
+				<IdleReturnableDuration type="Float">-1</IdleReturnableDuration>
+				<AnimationTriggeredIdle type="String">idle_pyramid_05</AnimationTriggeredIdle>
+				<AnimationTriggeredIdleStart type="String">idle_pyramid_05_start</AnimationTriggeredIdleStart>
+				<AnimationTriggeredEnd type="String" />
+				<AnimationTriggeredDamage type="String" />
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/wildlife_rabbit~~04v</Odx>
+		<Lox>wildlife_static</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>wildlife_rabbit~~04v:damage</OdxAnim>
+		<OdxAnim>wildlife_rabbit~~04v:idle_pyramid_05</OdxAnim>
+		<OdxAnim>wildlife_rabbit~~04v:idle_pyramid_05_start</OdxAnim>
+		<OdxAnim>wildlife_rabbit~~04v:idle_pyramid_05_start_idle</OdxAnim>
+	</References>
+</Level>

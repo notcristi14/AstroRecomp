@@ -1,0 +1,1687 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>6445C72B-4FDE-C1E1-88DD-30AF5CEE8F3C</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset</Name>
+			<Lox>joint</Lox>
+			<Parent>12690960-400D-FB47-C847-1680ADE15272</Parent>
+			<Attributes>
+				<Position type="Vector3">-3.5 0.5 -0.0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7B48AB1D-4399-99C7-D38E-76A280B18055</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid</Name>
+			<Lox>joint</Lox>
+			<Parent>6445C72B-4FDE-C1E1-88DD-30AF5CEE8F3C</Parent>
+			<Attributes>
+				<Position type="Vector3">-3.5 0.7 -0.0</Position>
+				<Rotation type="Quat">0 1.570796 0 0</Rotation>
+				<Scale type="Vector3">1.2 1.2 1.2</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5440422D-4D87-E21A-275C-38BDA10B98C7</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>7B48AB1D-4399-99C7-D38E-76A280B18055</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">00E39142-4735-88F9-4E92-B7A88B7211D3</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>92EAB10E-4635-BB0D-2A6D-878469CAA5BC</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|random_move_joint1</Name>
+			<Lox>random_move_joint</Lox>
+			<Parent>5440422D-4D87-E21A-275C-38BDA10B98C7</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.0 0</Position>
+				<Scale type="Vector3">1 1.0 1</Scale>
+				<ActivateTriggerType type="Enum">0</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">0</DeactivateTriggerType>
+				<ActivateTime type="Float">0.5</ActivateTime>
+				<DeactivateTime type="Float">0.5</DeactivateTime>
+				<Once type="Bool">false</Once>
+				<KeepTransform type="Bool">false</KeepTransform>
+				<MoveX type="Bool">true</MoveX>
+				<MoveY type="Bool">true</MoveY>
+				<MoveZ type="Bool">true</MoveZ>
+				<MoveScale type="Float">0.2</MoveScale>
+				<MoveCycle type="Float">4</MoveCycle>
+				<RotateX type="Bool">true</RotateX>
+				<RotateY type="Bool">true</RotateY>
+				<RotateZ type="Bool">true</RotateZ>
+				<RotateScale type="Float">0.3</RotateScale>
+				<RotateCycle type="Float">4</RotateCycle>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F43CEB6B-4F8E-1A9B-EA1A-9D96971F2357</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|random_move_joint1|enemy_missile_launcher2</Name>
+			<Lox>enemy_missile_launcher</Lox>
+			<Parent>92EAB10E-4635-BB0D-2A6D-878469CAA5BC</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.911608 0.362562 0.443947</Position>
+				<Rotation type="Quat">0.364161 -0.177665 -0.908637 0</Rotation>
+				<Scale type="Vector3">1.4 1.4 1.4</Scale>
+				<Odx type="String">enemy_missile_launcher_art</Odx>
+				<SpawnJumpDelay type="Float">0</SpawnJumpDelay>
+				<SpawnJumpHeight type="Float">0.5</SpawnJumpHeight>
+				<SpawnJumpLookAt type="Bool">false</SpawnJumpLookAt>
+				<ChaseArea type="Link">E93BD437-4C4A-8D96-CEF4-DD85E7820E20,E95FFDC2-4386-1EB6-5747-48AEBBC34818,:1</ChaseArea>
+				<ChaseStartTrigger type="Link">1BE87888-474B-A505-DA28-9BA04028A003</ChaseStartTrigger>
+				<ChaseStartDelay type="Float">0.3</ChaseStartDelay>
+				<Is2DMode type="Bool">false</Is2DMode>
+				<AttachModel1 type="String" />
+				<AttachNode1 type="String" />
+				<AttachModel2 type="String" />
+				<AttachNode2 type="String" />
+				<NoCoin type="Bool">false</NoCoin>
+				<AttackDistance type="Float">-1</AttackDistance>
+				<MissilesNb type="Int">3</MissilesNb>
+				<MissileChaseSpeed type="Float">1.9</MissileChaseSpeed>
+				<MissileChaseReorientSpeed type="Float">1</MissileChaseReorientSpeed>
+				<MissileChaseReorientAngle type="Int">45</MissileChaseReorientAngle>
+				<MissileChaseSteerSpeed type="Float">1</MissileChaseSteerSpeed>
+				<MissileChaseReorientSteerSpeed type="Float">0.4</MissileChaseReorientSteerSpeed>
+				<MissileHomingStartDelay type="Float">0</MissileHomingStartDelay>
+				<MissileHeroChaseUpSpeedRatio type="Float">1</MissileHeroChaseUpSpeedRatio>
+				<MissileHeroChaseDownSpeedRatio type="Float">0.5</MissileHeroChaseDownSpeedRatio>
+				<MissileChaseTimeOut type="Float">10</MissileChaseTimeOut>
+				<AttackCooldown type="Float">0.5</AttackCooldown>
+				<MissileScale type="Float">1.6</MissileScale>
+				<SwapMissileOdx type="Bool">false</SwapMissileOdx>
+				<SwapMissileOdxName type="String">enemy_missile_launcher_missile_art~~horizon</SwapMissileOdxName>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>614FB211-4A70-8E75-CA1E-DBA2C801516E</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|random_move_joint1|enemy_missile_launcher3</Name>
+			<Lox>enemy_missile_launcher</Lox>
+			<Parent>92EAB10E-4635-BB0D-2A6D-878469CAA5BC</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.999433 0.307726 0.262677</Position>
+				<Rotation type="Quat">0.148995 -0.241738 0.863989 0</Rotation>
+				<Scale type="Vector3">1.4 1.4 1.4</Scale>
+				<Odx type="String">enemy_missile_launcher_art</Odx>
+				<SpawnJumpDelay type="Float">0</SpawnJumpDelay>
+				<SpawnJumpHeight type="Float">0.5</SpawnJumpHeight>
+				<SpawnJumpLookAt type="Bool">false</SpawnJumpLookAt>
+				<ChaseArea type="Link">E93BD437-4C4A-8D96-CEF4-DD85E7820E20,E95FFDC2-4386-1EB6-5747-48AEBBC34818,:1</ChaseArea>
+				<ChaseStartTrigger type="Link">1BE87888-474B-A505-DA28-9BA04028A003</ChaseStartTrigger>
+				<ChaseStartDelay type="Float">1</ChaseStartDelay>
+				<Is2DMode type="Bool">false</Is2DMode>
+				<AttachModel1 type="String" />
+				<AttachNode1 type="String" />
+				<AttachModel2 type="String" />
+				<AttachNode2 type="String" />
+				<NoCoin type="Bool">false</NoCoin>
+				<AttackDistance type="Float">-1</AttackDistance>
+				<MissilesNb type="Int">3</MissilesNb>
+				<MissileChaseSpeed type="Float">1.9</MissileChaseSpeed>
+				<MissileChaseReorientSpeed type="Float">1</MissileChaseReorientSpeed>
+				<MissileChaseReorientAngle type="Int">45</MissileChaseReorientAngle>
+				<MissileChaseSteerSpeed type="Float">1</MissileChaseSteerSpeed>
+				<MissileChaseReorientSteerSpeed type="Float">0.4</MissileChaseReorientSteerSpeed>
+				<MissileHomingStartDelay type="Float">0</MissileHomingStartDelay>
+				<MissileHeroChaseUpSpeedRatio type="Float">1</MissileHeroChaseUpSpeedRatio>
+				<MissileHeroChaseDownSpeedRatio type="Float">0.5</MissileHeroChaseDownSpeedRatio>
+				<MissileChaseTimeOut type="Float">10</MissileChaseTimeOut>
+				<AttackCooldown type="Float">0.5</AttackCooldown>
+				<MissileScale type="Float">1.6</MissileScale>
+				<SwapMissileOdx type="Bool">false</SwapMissileOdx>
+				<SwapMissileOdxName type="String">enemy_missile_launcher_missile_art~~horizon</SwapMissileOdxName>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>55CA6A40-49DB-8BD4-D2F7-D6A7305FE25A</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|random_move_joint1|breakable_object</Name>
+			<Lox>breakable_object</Lox>
+			<Parent>92EAB10E-4635-BB0D-2A6D-878469CAA5BC</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.0 -0.35709 0.0</Position>
+				<Scale type="Vector3">0.760403 0.760403 0.760403</Scale>
+				<OdxVariation type="Enum">~3v</OdxVariation>
+				<Odx type="String">enemy_asteroid_normal~~3v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String">idle_eye</IdleAnim>
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String">enemy_asteroid_normal_broken~~3v</BrokenModel>
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">2</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">true</OverrideDisappearDuration>
+				<DisappearDuration type="Float">0.1</DisappearDuration>
+				<IsBreakableByAny type="Bool">false</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">false</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">false</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">false</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">false</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">false</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">false</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">false</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">false</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">true</IsBreakableByDropAttack>
+				<BreakTrigger type="Link">614FB211-4A70-8E75-CA1E-DBA2C801516E,F43CEB6B-4F8E-1A9B-EA1A-9D96971F2357,:1</BreakTrigger>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakDirection type="Link">C201385A-486D-49F0-5A59-008E6BA4EE4F</BreakDirection>
+				<BreakForce type="Float">500</BreakForce>
+				<BreakRandomForce type="Float">300</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">120</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">100</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">1</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">true</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpBoosterHitLargeAttack type="Bool">false</PowerUpBoosterHitLargeAttack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<PlayHapticsAlways type="Bool">false</PlayHapticsAlways>
+				<DoNotPlayHapticsWhenBrokenByTrigger type="Bool">false</DoNotPlayHapticsWhenBrokenByTrigger>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B9153C25-4115-D894-F47D-F5AD3DC72851</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small3</Name>
+			<Lox>joint</Lox>
+			<Parent>5440422D-4D87-E21A-275C-38BDA10B98C7</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.37905 -0.597979 0.94734</Position>
+				<Scale type="Vector3">0.833333 0.833333 0.833333</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>EFFEF756-4C42-C9AF-D9EB-59A9C9EC8935</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small3|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>B9153C25-4115-D894-F47D-F5AD3DC72851</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 1.3 -0.0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">7B9B0A2D-439B-487D-908A-86B3F1CC827F</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Speed type="Float">2</Speed>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8EBA148E-45B6-566A-3530-94B20CB1293E</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small3|anim_appear|random_move_joint</Name>
+			<Lox>random_move_joint</Lox>
+			<Parent>EFFEF756-4C42-C9AF-D9EB-59A9C9EC8935</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<ActivateTrigger type="Link">7B9B0A2D-439B-487D-908A-86B3F1CC827F</ActivateTrigger>
+				<ActivateTriggerType type="Enum">0</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">0</DeactivateTriggerType>
+				<ActivateTime type="Float">0.5</ActivateTime>
+				<DeactivateTime type="Float">0.5</DeactivateTime>
+				<Once type="Bool">false</Once>
+				<KeepTransform type="Bool">false</KeepTransform>
+				<MoveX type="Bool">true</MoveX>
+				<MoveY type="Bool">true</MoveY>
+				<MoveZ type="Bool">true</MoveZ>
+				<MoveScale type="Float">0.3</MoveScale>
+				<MoveCycle type="Float">5</MoveCycle>
+				<RotateX type="Bool">true</RotateX>
+				<RotateY type="Bool">true</RotateY>
+				<RotateZ type="Bool">true</RotateZ>
+				<RotateScale type="Float">0.2</RotateScale>
+				<RotateCycle type="Float">5</RotateCycle>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2A4C0546-4345-6F7C-E7AE-78927410B6E3</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small3|anim_appear|random_move_joint|physical_joint_piston</Name>
+			<Lox>physical_joint</Lox>
+			<Parent>8EBA148E-45B6-566A-3530-94B20CB1293E</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1</Scale>
+				<JointType type="Enum">2</JointType>
+				<NoAngleLimit type="Bool">false</NoAngleLimit>
+				<AngleLimitMax type="Float">180</AngleLimitMax>
+				<AngleLimitMin type="Float">-180</AngleLimitMin>
+				<NoYLimit type="Bool">false</NoYLimit>
+				<YLimitMax type="Float">1</YLimitMax>
+				<YLimitMin type="Float">-1</YLimitMin>
+				<SpringForce type="Float">10</SpringForce>
+				<DamperForce type="Float">3</DamperForce>
+				<TorqueLengthMax type="Float">-1</TorqueLengthMax>
+				<TorqueLengthMin type="Float">-1</TorqueLengthMin>
+				<HeroForce type="Float">1</HeroForce>
+				<HeroHoverForce type="Float">2</HeroHoverForce>
+				<HeroPushForce type="Float">1</HeroPushForce>
+				<HeroPunchForce type="Float">0</HeroPunchForce>
+				<EnemyForce type="Float">0</EnemyForce>
+				<WaterForce type="Float">0</WaterForce>
+				<ManyObjectForce type="Float">0</ManyObjectForce>
+				<MiniForceRatio type="Float">0.05</MiniForceRatio>
+				<SpongeForceRatioMiddle type="Float">2</SpongeForceRatioMiddle>
+				<SpongeForceRatioLarge type="Float">4</SpongeForceRatioLarge>
+				<IsJumpBoard type="Bool">false</IsJumpBoard>
+				<JumpableDistance type="Float">0</JumpableDistance>
+				<JumpSpeed type="Float">0</JumpSpeed>
+				<JumpSpeedMini type="Float">0</JumpSpeedMini>
+				<JumpSpeedSpongeMiddle type="Float">0</JumpSpeedSpongeMiddle>
+				<JumpSpeedSpongeLarge type="Float">0</JumpSpeedSpongeLarge>
+				<JumpType type="Enum">2</JumpType>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0.5</DeactivateDelay>
+				<HingeNoiseAmplitude type="Float">0</HingeNoiseAmplitude>
+				<HingeNoiseFrequency type="Float">8</HingeNoiseFrequency>
+				<ReflectAtLimit type="Bool">false</ReflectAtLimit>
+				<TiltFeedbackAngle type="Float">-1</TiltFeedbackAngle>
+				<IgnoreDistance type="Bool">false</IgnoreDistance>
+				<NoHoverSound type="Bool">false</NoHoverSound>
+				<IgnoreParentRotation type="Bool">false</IgnoreParentRotation>
+				<TimeStopInfluenceRate type="Float">1</TimeStopInfluenceRate>
+				<TimeStopHeroForceRate type="Float">1</TimeStopHeroForceRate>
+				<JumpableOnlyOnTimeStop type="Bool">false</JumpableOnlyOnTimeStop>
+				<UseMaxJumpableHeight type="Bool">false</UseMaxJumpableHeight>
+				<MaxJumpableHeight type="Float">0</MaxJumpableHeight>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B58B34BA-43DF-0291-3B89-64B12FE1B731</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small3|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball</Name>
+			<Lox>physical_joint</Lox>
+			<Parent>2A4C0546-4345-6F7C-E7AE-78927410B6E3</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<JointType type="Enum">1</JointType>
+				<NoAngleLimit type="Bool">false</NoAngleLimit>
+				<AngleLimitMax type="Float">180</AngleLimitMax>
+				<AngleLimitMin type="Float">-180</AngleLimitMin>
+				<NoYLimit type="Bool">false</NoYLimit>
+				<YLimitMax type="Float">1</YLimitMax>
+				<YLimitMin type="Float">-1</YLimitMin>
+				<SpringForce type="Float">5</SpringForce>
+				<DamperForce type="Float">3</DamperForce>
+				<TorqueLengthMax type="Float">-1</TorqueLengthMax>
+				<TorqueLengthMin type="Float">-1</TorqueLengthMin>
+				<HeroForce type="Float">2</HeroForce>
+				<HeroHoverForce type="Float">2</HeroHoverForce>
+				<HeroPushForce type="Float">1</HeroPushForce>
+				<HeroPunchForce type="Float">0</HeroPunchForce>
+				<EnemyForce type="Float">0</EnemyForce>
+				<WaterForce type="Float">0</WaterForce>
+				<ManyObjectForce type="Float">0</ManyObjectForce>
+				<MiniForceRatio type="Float">0.05</MiniForceRatio>
+				<SpongeForceRatioMiddle type="Float">2</SpongeForceRatioMiddle>
+				<SpongeForceRatioLarge type="Float">4</SpongeForceRatioLarge>
+				<IsJumpBoard type="Bool">false</IsJumpBoard>
+				<JumpableDistance type="Float">0</JumpableDistance>
+				<JumpSpeed type="Float">0</JumpSpeed>
+				<JumpSpeedMini type="Float">0</JumpSpeedMini>
+				<JumpSpeedSpongeMiddle type="Float">0</JumpSpeedSpongeMiddle>
+				<JumpSpeedSpongeLarge type="Float">0</JumpSpeedSpongeLarge>
+				<JumpType type="Enum">2</JumpType>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0.5</DeactivateDelay>
+				<HingeNoiseAmplitude type="Float">0</HingeNoiseAmplitude>
+				<HingeNoiseFrequency type="Float">8</HingeNoiseFrequency>
+				<ReflectAtLimit type="Bool">false</ReflectAtLimit>
+				<TiltFeedbackAngle type="Float">-1</TiltFeedbackAngle>
+				<IgnoreDistance type="Bool">false</IgnoreDistance>
+				<NoHoverSound type="Bool">false</NoHoverSound>
+				<IgnoreParentRotation type="Bool">false</IgnoreParentRotation>
+				<TimeStopInfluenceRate type="Float">1</TimeStopInfluenceRate>
+				<TimeStopHeroForceRate type="Float">1</TimeStopHeroForceRate>
+				<JumpableOnlyOnTimeStop type="Bool">false</JumpableOnlyOnTimeStop>
+				<UseMaxJumpableHeight type="Bool">false</UseMaxJumpableHeight>
+				<MaxJumpableHeight type="Float">0</MaxJumpableHeight>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>34C41679-47B1-AAAE-E6FF-FC91037C20D1</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small3|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset</Name>
+			<Lox>joint</Lox>
+			<Parent>B58B34BA-43DF-0291-3B89-64B12FE1B731</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.0 0</Position>
+				<Rotation type="Quat">0.174533 0 -0.174533 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B8A0274F-4764-9F8A-82F7-10A52B938362</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small3|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_big3</Name>
+			<Lox>coin_big</Lox>
+			<Parent>34C41679-47B1-AAAE-E6FF-FC91037C20D1</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0 0.55 0</Position>
+				<Odx type="String">coin_big</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">9C942A42-4689-FF35-9CE6-98A602EE07B7,:1</SpawnTrigger>
+				<SpawnDelay type="Float">2</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">-1</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6BCBBB50-4333-2587-EF68-839B7085492C</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small3|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|general_rock_m_cone_b28</Name>
+			<Lox>bg</Lox>
+			<Parent>34C41679-47B1-AAAE-E6FF-FC91037C20D1</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.010383 0.085 -0.003295</Position>
+				<Rotation type="Quat">3.141592 2.007128 0 0</Rotation>
+				<Scale type="Vector3">0.36 0.36 0.36</Scale>
+				<OdxVariation type="Enum">big_tornado</OdxVariation>
+				<Odx type="String">general_rock_m_cone_b~big_tornado</Odx>
+				<CollisionDefaultLayer type="Int">1</CollisionDefaultLayer>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3DDF4103-46FB-175E-0A1F-80A2C426444B</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small2</Name>
+			<Lox>joint</Lox>
+			<Parent>5440422D-4D87-E21A-275C-38BDA10B98C7</Parent>
+			<Attributes>
+				<Position type="Vector3">0.813504 -0.813101 1.946792</Position>
+				<Scale type="Vector3">0.833333 0.833333 0.833333</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>671A5183-42F8-AEEF-C476-62B81065C763</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small2|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>3DDF4103-46FB-175E-0A1F-80A2C426444B</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0.75 0.0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">7B9B0A2D-439B-487D-908A-86B3F1CC827F</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Speed type="Float">2</Speed>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>12F197AA-4756-1CD0-2978-26AE1DF858ED</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small2|anim_appear|random_move_joint</Name>
+			<Lox>random_move_joint</Lox>
+			<Parent>671A5183-42F8-AEEF-C476-62B81065C763</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<ActivateTrigger type="Link">7B9B0A2D-439B-487D-908A-86B3F1CC827F</ActivateTrigger>
+				<ActivateTriggerType type="Enum">0</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">0</DeactivateTriggerType>
+				<ActivateTime type="Float">0.5</ActivateTime>
+				<DeactivateTime type="Float">0.5</DeactivateTime>
+				<Once type="Bool">false</Once>
+				<KeepTransform type="Bool">false</KeepTransform>
+				<MoveX type="Bool">true</MoveX>
+				<MoveY type="Bool">true</MoveY>
+				<MoveZ type="Bool">true</MoveZ>
+				<MoveScale type="Float">0.3</MoveScale>
+				<MoveCycle type="Float">5</MoveCycle>
+				<RotateX type="Bool">true</RotateX>
+				<RotateY type="Bool">true</RotateY>
+				<RotateZ type="Bool">true</RotateZ>
+				<RotateScale type="Float">0.2</RotateScale>
+				<RotateCycle type="Float">5</RotateCycle>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A738B5AB-4E71-E1D5-A845-8FBF80225CA5</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small2|anim_appear|random_move_joint|physical_joint_piston</Name>
+			<Lox>physical_joint</Lox>
+			<Parent>12F197AA-4756-1CD0-2978-26AE1DF858ED</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1</Scale>
+				<JointType type="Enum">2</JointType>
+				<NoAngleLimit type="Bool">false</NoAngleLimit>
+				<AngleLimitMax type="Float">180</AngleLimitMax>
+				<AngleLimitMin type="Float">-180</AngleLimitMin>
+				<NoYLimit type="Bool">false</NoYLimit>
+				<YLimitMax type="Float">1</YLimitMax>
+				<YLimitMin type="Float">-1</YLimitMin>
+				<SpringForce type="Float">10</SpringForce>
+				<DamperForce type="Float">3</DamperForce>
+				<TorqueLengthMax type="Float">-1</TorqueLengthMax>
+				<TorqueLengthMin type="Float">-1</TorqueLengthMin>
+				<HeroForce type="Float">1</HeroForce>
+				<HeroHoverForce type="Float">2</HeroHoverForce>
+				<HeroPushForce type="Float">1</HeroPushForce>
+				<HeroPunchForce type="Float">0</HeroPunchForce>
+				<EnemyForce type="Float">0</EnemyForce>
+				<WaterForce type="Float">0</WaterForce>
+				<ManyObjectForce type="Float">0</ManyObjectForce>
+				<MiniForceRatio type="Float">0.05</MiniForceRatio>
+				<SpongeForceRatioMiddle type="Float">2</SpongeForceRatioMiddle>
+				<SpongeForceRatioLarge type="Float">4</SpongeForceRatioLarge>
+				<IsJumpBoard type="Bool">false</IsJumpBoard>
+				<JumpableDistance type="Float">0</JumpableDistance>
+				<JumpSpeed type="Float">0</JumpSpeed>
+				<JumpSpeedMini type="Float">0</JumpSpeedMini>
+				<JumpSpeedSpongeMiddle type="Float">0</JumpSpeedSpongeMiddle>
+				<JumpSpeedSpongeLarge type="Float">0</JumpSpeedSpongeLarge>
+				<JumpType type="Enum">2</JumpType>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0.5</DeactivateDelay>
+				<HingeNoiseAmplitude type="Float">0</HingeNoiseAmplitude>
+				<HingeNoiseFrequency type="Float">8</HingeNoiseFrequency>
+				<ReflectAtLimit type="Bool">false</ReflectAtLimit>
+				<TiltFeedbackAngle type="Float">-1</TiltFeedbackAngle>
+				<IgnoreDistance type="Bool">false</IgnoreDistance>
+				<NoHoverSound type="Bool">false</NoHoverSound>
+				<IgnoreParentRotation type="Bool">false</IgnoreParentRotation>
+				<TimeStopInfluenceRate type="Float">1</TimeStopInfluenceRate>
+				<TimeStopHeroForceRate type="Float">1</TimeStopHeroForceRate>
+				<JumpableOnlyOnTimeStop type="Bool">false</JumpableOnlyOnTimeStop>
+				<UseMaxJumpableHeight type="Bool">false</UseMaxJumpableHeight>
+				<MaxJumpableHeight type="Float">0</MaxJumpableHeight>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>268683FB-40B8-FDE7-F8B0-DD8B7047C0AD</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small2|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball</Name>
+			<Lox>physical_joint</Lox>
+			<Parent>A738B5AB-4E71-E1D5-A845-8FBF80225CA5</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<JointType type="Enum">1</JointType>
+				<NoAngleLimit type="Bool">false</NoAngleLimit>
+				<AngleLimitMax type="Float">180</AngleLimitMax>
+				<AngleLimitMin type="Float">-180</AngleLimitMin>
+				<NoYLimit type="Bool">false</NoYLimit>
+				<YLimitMax type="Float">1</YLimitMax>
+				<YLimitMin type="Float">-1</YLimitMin>
+				<SpringForce type="Float">5</SpringForce>
+				<DamperForce type="Float">3</DamperForce>
+				<TorqueLengthMax type="Float">-1</TorqueLengthMax>
+				<TorqueLengthMin type="Float">-1</TorqueLengthMin>
+				<HeroForce type="Float">2</HeroForce>
+				<HeroHoverForce type="Float">2</HeroHoverForce>
+				<HeroPushForce type="Float">1</HeroPushForce>
+				<HeroPunchForce type="Float">0</HeroPunchForce>
+				<EnemyForce type="Float">0</EnemyForce>
+				<WaterForce type="Float">0</WaterForce>
+				<ManyObjectForce type="Float">0</ManyObjectForce>
+				<MiniForceRatio type="Float">0.05</MiniForceRatio>
+				<SpongeForceRatioMiddle type="Float">2</SpongeForceRatioMiddle>
+				<SpongeForceRatioLarge type="Float">4</SpongeForceRatioLarge>
+				<IsJumpBoard type="Bool">false</IsJumpBoard>
+				<JumpableDistance type="Float">0</JumpableDistance>
+				<JumpSpeed type="Float">0</JumpSpeed>
+				<JumpSpeedMini type="Float">0</JumpSpeedMini>
+				<JumpSpeedSpongeMiddle type="Float">0</JumpSpeedSpongeMiddle>
+				<JumpSpeedSpongeLarge type="Float">0</JumpSpeedSpongeLarge>
+				<JumpType type="Enum">2</JumpType>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0.5</DeactivateDelay>
+				<HingeNoiseAmplitude type="Float">0</HingeNoiseAmplitude>
+				<HingeNoiseFrequency type="Float">8</HingeNoiseFrequency>
+				<ReflectAtLimit type="Bool">false</ReflectAtLimit>
+				<TiltFeedbackAngle type="Float">-1</TiltFeedbackAngle>
+				<IgnoreDistance type="Bool">false</IgnoreDistance>
+				<NoHoverSound type="Bool">false</NoHoverSound>
+				<IgnoreParentRotation type="Bool">false</IgnoreParentRotation>
+				<TimeStopInfluenceRate type="Float">1</TimeStopInfluenceRate>
+				<TimeStopHeroForceRate type="Float">1</TimeStopHeroForceRate>
+				<JumpableOnlyOnTimeStop type="Bool">false</JumpableOnlyOnTimeStop>
+				<UseMaxJumpableHeight type="Bool">false</UseMaxJumpableHeight>
+				<MaxJumpableHeight type="Float">0</MaxJumpableHeight>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4F8DB896-4531-D25E-4994-64A6FDFA76B8</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small2|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset</Name>
+			<Lox>joint</Lox>
+			<Parent>268683FB-40B8-FDE7-F8B0-DD8B7047C0AD</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.0 0</Position>
+				<Rotation type="Quat">0.174533 0 0.174533 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B1ECFD27-4B17-A779-568B-A690BD25521F</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small2|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_big8</Name>
+			<Lox>coin_big</Lox>
+			<Parent>4F8DB896-4531-D25E-4994-64A6FDFA76B8</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0 0.55 0</Position>
+				<Rotation type="Quat">0.010332 -0.059426 -0.344174 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Odx type="String">coin_big</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">9C942A42-4689-FF35-9CE6-98A602EE07B7,:1</SpawnTrigger>
+				<SpawnDelay type="Float">1.7</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">-1</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FA099687-40BE-6751-BFF6-0B91C28ACEDE</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small2|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|general_rock_m_pillar_a</Name>
+			<Lox>bg</Lox>
+			<Parent>4F8DB896-4531-D25E-4994-64A6FDFA76B8</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.032529 -0.34 -0.018291</Position>
+				<Scale type="Vector3">0.65 0.65 0.65</Scale>
+				<OdxVariation type="Enum">big_tornado</OdxVariation>
+				<Odx type="String">general_rock_m_pillar_a~big_tornado</Odx>
+				<CollisionDefaultLayer type="Int">1</CollisionDefaultLayer>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>819C9BA1-4B91-4B17-C8B5-E9B12E55DC4D</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1</Name>
+			<Lox>joint</Lox>
+			<Parent>5440422D-4D87-E21A-275C-38BDA10B98C7</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 -1.125 3.041667</Position>
+				<Scale type="Vector3">0.833333 0.833333 0.833333</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>84DE9C98-4EBF-62A4-DC27-FB829F6ED38C</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>819C9BA1-4B91-4B17-C8B5-E9B12E55DC4D</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">7B9B0A2D-439B-487D-908A-86B3F1CC827F</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E9EAA9DB-49CF-C02B-9044-C689C6FF4CF2</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint</Name>
+			<Lox>random_move_joint</Lox>
+			<Parent>84DE9C98-4EBF-62A4-DC27-FB829F6ED38C</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<ActivateTrigger type="Link">7B9B0A2D-439B-487D-908A-86B3F1CC827F</ActivateTrigger>
+				<ActivateTriggerType type="Enum">0</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">0</DeactivateTriggerType>
+				<ActivateTime type="Float">0.5</ActivateTime>
+				<DeactivateTime type="Float">0.5</DeactivateTime>
+				<Once type="Bool">false</Once>
+				<KeepTransform type="Bool">false</KeepTransform>
+				<MoveX type="Bool">true</MoveX>
+				<MoveY type="Bool">true</MoveY>
+				<MoveZ type="Bool">true</MoveZ>
+				<MoveScale type="Float">0.3</MoveScale>
+				<MoveCycle type="Float">5</MoveCycle>
+				<RotateX type="Bool">true</RotateX>
+				<RotateY type="Bool">true</RotateY>
+				<RotateZ type="Bool">true</RotateZ>
+				<RotateScale type="Float">0.2</RotateScale>
+				<RotateCycle type="Float">5</RotateCycle>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C6FFA0FD-49BF-5C91-7481-9DA49509CEDB</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston</Name>
+			<Lox>physical_joint</Lox>
+			<Parent>E9EAA9DB-49CF-C02B-9044-C689C6FF4CF2</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1</Scale>
+				<JointType type="Enum">2</JointType>
+				<NoAngleLimit type="Bool">false</NoAngleLimit>
+				<AngleLimitMax type="Float">180</AngleLimitMax>
+				<AngleLimitMin type="Float">-180</AngleLimitMin>
+				<NoYLimit type="Bool">false</NoYLimit>
+				<YLimitMax type="Float">1</YLimitMax>
+				<YLimitMin type="Float">-1</YLimitMin>
+				<SpringForce type="Float">10</SpringForce>
+				<DamperForce type="Float">3</DamperForce>
+				<TorqueLengthMax type="Float">-1</TorqueLengthMax>
+				<TorqueLengthMin type="Float">-1</TorqueLengthMin>
+				<HeroForce type="Float">1</HeroForce>
+				<HeroHoverForce type="Float">1</HeroHoverForce>
+				<HeroPushForce type="Float">1</HeroPushForce>
+				<HeroPunchForce type="Float">0</HeroPunchForce>
+				<EnemyForce type="Float">0</EnemyForce>
+				<WaterForce type="Float">0</WaterForce>
+				<ManyObjectForce type="Float">0</ManyObjectForce>
+				<MiniForceRatio type="Float">0.05</MiniForceRatio>
+				<SpongeForceRatioMiddle type="Float">2</SpongeForceRatioMiddle>
+				<SpongeForceRatioLarge type="Float">4</SpongeForceRatioLarge>
+				<IsJumpBoard type="Bool">false</IsJumpBoard>
+				<JumpableDistance type="Float">0</JumpableDistance>
+				<JumpSpeed type="Float">0</JumpSpeed>
+				<JumpSpeedMini type="Float">0</JumpSpeedMini>
+				<JumpSpeedSpongeMiddle type="Float">0</JumpSpeedSpongeMiddle>
+				<JumpSpeedSpongeLarge type="Float">0</JumpSpeedSpongeLarge>
+				<JumpType type="Enum">2</JumpType>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0.5</DeactivateDelay>
+				<HingeNoiseAmplitude type="Float">0</HingeNoiseAmplitude>
+				<HingeNoiseFrequency type="Float">8</HingeNoiseFrequency>
+				<ReflectAtLimit type="Bool">false</ReflectAtLimit>
+				<TiltFeedbackAngle type="Float">-1</TiltFeedbackAngle>
+				<IgnoreDistance type="Bool">false</IgnoreDistance>
+				<NoHoverSound type="Bool">false</NoHoverSound>
+				<IgnoreParentRotation type="Bool">false</IgnoreParentRotation>
+				<TimeStopInfluenceRate type="Float">1</TimeStopInfluenceRate>
+				<TimeStopHeroForceRate type="Float">1</TimeStopHeroForceRate>
+				<JumpableOnlyOnTimeStop type="Bool">false</JumpableOnlyOnTimeStop>
+				<UseMaxJumpableHeight type="Bool">false</UseMaxJumpableHeight>
+				<MaxJumpableHeight type="Float">0</MaxJumpableHeight>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>67CA86E1-4949-01AA-CF81-D6B701A104F9</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball</Name>
+			<Lox>physical_joint</Lox>
+			<Parent>C6FFA0FD-49BF-5C91-7481-9DA49509CEDB</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<JointType type="Enum">1</JointType>
+				<NoAngleLimit type="Bool">false</NoAngleLimit>
+				<AngleLimitMax type="Float">180</AngleLimitMax>
+				<AngleLimitMin type="Float">-180</AngleLimitMin>
+				<NoYLimit type="Bool">false</NoYLimit>
+				<YLimitMax type="Float">1</YLimitMax>
+				<YLimitMin type="Float">-1</YLimitMin>
+				<SpringForce type="Float">5</SpringForce>
+				<DamperForce type="Float">3</DamperForce>
+				<TorqueLengthMax type="Float">-1</TorqueLengthMax>
+				<TorqueLengthMin type="Float">-1</TorqueLengthMin>
+				<HeroForce type="Float">0.5</HeroForce>
+				<HeroHoverForce type="Float">0.5</HeroHoverForce>
+				<HeroPushForce type="Float">0</HeroPushForce>
+				<HeroPunchForce type="Float">0</HeroPunchForce>
+				<EnemyForce type="Float">0</EnemyForce>
+				<WaterForce type="Float">0</WaterForce>
+				<ManyObjectForce type="Float">0</ManyObjectForce>
+				<MiniForceRatio type="Float">0.05</MiniForceRatio>
+				<SpongeForceRatioMiddle type="Float">2</SpongeForceRatioMiddle>
+				<SpongeForceRatioLarge type="Float">4</SpongeForceRatioLarge>
+				<IsJumpBoard type="Bool">false</IsJumpBoard>
+				<JumpableDistance type="Float">0</JumpableDistance>
+				<JumpSpeed type="Float">0</JumpSpeed>
+				<JumpSpeedMini type="Float">0</JumpSpeedMini>
+				<JumpSpeedSpongeMiddle type="Float">0</JumpSpeedSpongeMiddle>
+				<JumpSpeedSpongeLarge type="Float">0</JumpSpeedSpongeLarge>
+				<JumpType type="Enum">2</JumpType>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0.5</DeactivateDelay>
+				<HingeNoiseAmplitude type="Float">0</HingeNoiseAmplitude>
+				<HingeNoiseFrequency type="Float">8</HingeNoiseFrequency>
+				<ReflectAtLimit type="Bool">false</ReflectAtLimit>
+				<TiltFeedbackAngle type="Float">-1</TiltFeedbackAngle>
+				<IgnoreDistance type="Bool">false</IgnoreDistance>
+				<NoHoverSound type="Bool">false</NoHoverSound>
+				<IgnoreParentRotation type="Bool">false</IgnoreParentRotation>
+				<TimeStopInfluenceRate type="Float">1</TimeStopInfluenceRate>
+				<TimeStopHeroForceRate type="Float">1</TimeStopHeroForceRate>
+				<JumpableOnlyOnTimeStop type="Bool">false</JumpableOnlyOnTimeStop>
+				<UseMaxJumpableHeight type="Bool">false</UseMaxJumpableHeight>
+				<MaxJumpableHeight type="Float">0</MaxJumpableHeight>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>98C35818-4E56-6711-C2D0-4DA9FB600F6A</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset</Name>
+			<Lox>joint</Lox>
+			<Parent>67CA86E1-4949-01AA-CF81-D6B701A104F9</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.0 0</Position>
+				<Rotation type="Quat">0.261799 0 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>77AF4EE1-4AA9-666B-E36A-14B0B0380846</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_group</Name>
+			<Lox>joint</Lox>
+			<Parent>98C35818-4E56-6711-C2D0-4DA9FB600F6A</Parent>
+			<Attributes>
+				<Position type="Vector3">0.022334 0.358182 -0.225183</Position>
+				<Rotation type="Quat">0 -0.523599 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C049F10F-45C5-6C04-85B3-9593D5AD85B1</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_group|coin</Name>
+			<Lox>coin</Lox>
+			<Parent>77AF4EE1-4AA9-666B-E36A-14B0B0380846</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0.0 0.109228 0.594901</Position>
+				<Odx type="String">coin</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">9C942A42-4689-FF35-9CE6-98A602EE07B7,:1</SpawnTrigger>
+				<SpawnDelay type="Float">1.1</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">-1</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>09B42372-4036-601A-3AF0-C5851BB2D4EA</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_group|coin88</Name>
+			<Lox>coin</Lox>
+			<Parent>77AF4EE1-4AA9-666B-E36A-14B0B0380846</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.314592 0.109228 0.464592</Position>
+				<Rotation type="Quat">0 -0.785398 0 0</Rotation>
+				<Odx type="String">coin</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">9C942A42-4689-FF35-9CE6-98A602EE07B7,:1</SpawnTrigger>
+				<SpawnDelay type="Float">1.2</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">-1</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>571E5533-4DC0-D4DE-02A3-FC9BCB9A8E66</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_group|coin89</Name>
+			<Lox>coin</Lox>
+			<Parent>77AF4EE1-4AA9-666B-E36A-14B0B0380846</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.444901 0.109228 0.15</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">coin</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">9C942A42-4689-FF35-9CE6-98A602EE07B7,:1</SpawnTrigger>
+				<SpawnDelay type="Float">1.3</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">-1</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>65DE3286-424A-B820-7813-02AB0331122F</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_group|coin90</Name>
+			<Lox>coin</Lox>
+			<Parent>77AF4EE1-4AA9-666B-E36A-14B0B0380846</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.314592 0.109228 -0.164592</Position>
+				<Rotation type="Quat">0 3.92699 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">coin</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">9C942A42-4689-FF35-9CE6-98A602EE07B7,:1</SpawnTrigger>
+				<SpawnDelay type="Float">1.4</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">-1</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8495EC05-42D2-900E-D7F8-37AAB8BCF4FD</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_group|coin91</Name>
+			<Lox>coin</Lox>
+			<Parent>77AF4EE1-4AA9-666B-E36A-14B0B0380846</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.0 0.109228 -0.294901</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">coin</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">9C942A42-4689-FF35-9CE6-98A602EE07B7,:1</SpawnTrigger>
+				<SpawnDelay type="Float">1.5</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">-1</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9298CB89-48D4-449E-29A6-1A8200F3AB02</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_group|coin92</Name>
+			<Lox>coin</Lox>
+			<Parent>77AF4EE1-4AA9-666B-E36A-14B0B0380846</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0.314592 0.109228 -0.164592</Position>
+				<Rotation type="Quat">0 2.356194 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">coin</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">9C942A42-4689-FF35-9CE6-98A602EE07B7,:1</SpawnTrigger>
+				<SpawnDelay type="Float">1.6</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">-1</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4CA469F6-4FBC-ACFD-5F83-569DE58C6C19</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_group|coin93</Name>
+			<Lox>coin</Lox>
+			<Parent>77AF4EE1-4AA9-666B-E36A-14B0B0380846</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0.444901 0.109228 0.15</Position>
+				<Rotation type="Quat">0 1.570796 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">coin</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">9C942A42-4689-FF35-9CE6-98A602EE07B7,:1</SpawnTrigger>
+				<SpawnDelay type="Float">1.7</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">-1</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A78211F4-426C-79F3-7C0A-A089310CC454</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_group|coin94</Name>
+			<Lox>coin</Lox>
+			<Parent>77AF4EE1-4AA9-666B-E36A-14B0B0380846</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0.314592 0.109228 0.464592</Position>
+				<Rotation type="Quat">0 0.785398 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">coin</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">9C942A42-4689-FF35-9CE6-98A602EE07B7,:1</SpawnTrigger>
+				<SpawnDelay type="Float">1</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">-1</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9C942A42-4689-FF35-9CE6-98A602EE07B7</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|coin_group|delay_trigger3</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>77AF4EE1-4AA9-666B-E36A-14B0B0380846</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.0 -0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Trigger type="Link">7B9B0A2D-439B-487D-908A-86B3F1CC827F</Trigger>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F6F5413D-4039-6E5D-25BF-B2A724109FD9</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|enemy_set</Name>
+			<Lox>joint</Lox>
+			<Parent>98C35818-4E56-6711-C2D0-4DA9FB600F6A</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.35 0</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>12ACA9CD-4CEC-D953-0877-98A895B8A9A6</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|enemy_set|trigger_spawn</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>F6F5413D-4039-6E5D-25BF-B2A724109FD9</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.25 -4</Position>
+				<Rotation type="Quat">0 1.570796 0 0</Rotation>
+				<Scale type="Vector3">1 1.0 1.0</Scale>
+				<Trigger type="Link">7B9B0A2D-439B-487D-908A-86B3F1CC827F</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0.4</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DD09ABED-404C-AD8B-0D9D-80A5D98E6D15</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|enemy_set|delay_trigger</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>F6F5413D-4039-6E5D-25BF-B2A724109FD9</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0.0 0</Position>
+				<Scale type="Vector3">1.316405 1.316405 1.316405</Scale>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">1</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>126A6967-4BA7-F9F0-34B0-168D5DE237B5</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|general_rock_m_floor_b10</Name>
+			<Lox>bg</Lox>
+			<Parent>98C35818-4E56-6711-C2D0-4DA9FB600F6A</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.062117 -0.189555 -0.076531</Position>
+				<Rotation type="Quat">0 -1.308997 0 0</Rotation>
+				<Scale type="Vector3">0.9 0.9 0.9</Scale>
+				<OdxVariation type="Enum">big_tornado</OdxVariation>
+				<Odx type="String">general_rock_m_floor_b~big_tornado</Odx>
+				<CollisionDefaultLayer type="Int">1</CollisionDefaultLayer>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>21F161EB-4EE1-5A1E-207A-6A9A709148BA</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|general_rock_s_a13</Name>
+			<Lox>bg</Lox>
+			<Parent>98C35818-4E56-6711-C2D0-4DA9FB600F6A</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.119402 -0.255096 -0.023197</Position>
+				<Rotation type="Quat">0.02035 -2.443404 0.235434 0</Rotation>
+				<Scale type="Vector3">1.4 1.4 1.4</Scale>
+				<OdxVariation type="Enum">big_tornado</OdxVariation>
+				<Odx type="String">general_rock_s_a~big_tornado</Odx>
+				<CollisionDefaultLayer type="Int">1</CollisionDefaultLayer>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D3D0DBAF-49DC-8A22-00AC-A381ADE0778F</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|anim_appear|meteorite_platform_small1|anim_appear|random_move_joint|physical_joint_piston|physical_joint_ball|rot_offset|general_rock_s_a14</Name>
+			<Lox>bg</Lox>
+			<Parent>98C35818-4E56-6711-C2D0-4DA9FB600F6A</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.153887 -0.286654 -0.640989</Position>
+				<Rotation type="Quat">-0.036969 -3.138441 -0.053298 0</Rotation>
+				<Scale type="Vector3">1.3 1.3 1.3</Scale>
+				<OdxVariation type="Enum">big_tornado</OdxVariation>
+				<Odx type="String">general_rock_s_a~big_tornado</Odx>
+				<CollisionDefaultLayer type="Int">1</CollisionDefaultLayer>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C201385A-486D-49F0-5A59-008E6BA4EE4F</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|big_asteroid|break_dir</Name>
+			<Lox>joint</Lox>
+			<Parent>7B48AB1D-4399-99C7-D38E-76A280B18055</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.05 3.5</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>40A3684A-4427-E8DB-6D81-BAA98632C6FA</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small4</Name>
+			<Lox>joint</Lox>
+			<Parent>6445C72B-4FDE-C1E1-88DD-30AF5CEE8F3C</Parent>
+			<Attributes>
+				<Position type="Vector3">-3.482737 0.1 -3.202924</Position>
+				<Rotation type="Quat">0 0.985982 0 0</Rotation>
+				<Scale type="Vector3">1.2 1.2 1.2</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>387E923F-4044-18EE-DC17-8ABD5581BFD6</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small4|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>40A3684A-4427-E8DB-6D81-BAA98632C6FA</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0 0.0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">00E39142-4735-88F9-4E92-B7A88B7211D3</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">0.4</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>579EECBE-4308-4108-2C59-80B61FA6D85E</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small4|anim_appear|random_move_joint</Name>
+			<Lox>random_move_joint</Lox>
+			<Parent>387E923F-4044-18EE-DC17-8ABD5581BFD6</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<ActivateTrigger type="Link">00E39142-4735-88F9-4E92-B7A88B7211D3</ActivateTrigger>
+				<ActivateTriggerType type="Enum">0</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">0</DeactivateTriggerType>
+				<ActivateTime type="Float">0.5</ActivateTime>
+				<DeactivateTime type="Float">0.5</DeactivateTime>
+				<Once type="Bool">false</Once>
+				<KeepTransform type="Bool">false</KeepTransform>
+				<MoveX type="Bool">true</MoveX>
+				<MoveY type="Bool">true</MoveY>
+				<MoveZ type="Bool">true</MoveZ>
+				<MoveScale type="Float">0.3</MoveScale>
+				<MoveCycle type="Float">5</MoveCycle>
+				<RotateX type="Bool">true</RotateX>
+				<RotateY type="Bool">true</RotateY>
+				<RotateZ type="Bool">true</RotateZ>
+				<RotateScale type="Float">0.2</RotateScale>
+				<RotateCycle type="Float">5</RotateCycle>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5B765B75-42CD-3F0C-8CCA-4C909E5918E4</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small4|anim_appear|random_move_joint|rot_offset</Name>
+			<Lox>joint</Lox>
+			<Parent>579EECBE-4308-4108-2C59-80B61FA6D85E</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -0.0 0</Position>
+				<Rotation type="Quat">0.261799 0 0.174533 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D0E48D03-45C3-68B0-5468-489983B94549</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small4|anim_appear|random_move_joint|rot_offset|space_station_asteroid_flat_a</Name>
+			<Lox>breakable_object</Lox>
+			<Parent>5B765B75-42CD-3F0C-8CCA-4C909E5918E4</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 0.35 0.0</Position>
+				<Scale type="Vector3">3 3 3</Scale>
+				<OdxVariation type="Enum">space</OdxVariation>
+				<Odx type="String">asteroid_b~space</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String">asteroid_b_break~space_station</BrokenModel>
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">2</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">false</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">false</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">false</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">false</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">false</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">false</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">false</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">false</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">false</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">true</IsBreakableByDropAttack>
+				<BreakTrigger type="Link">A7F14532-4019-A800-DD40-27BC7E7856CA</BreakTrigger>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">false</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakDirection type="Link">51DCF5D1-48F9-4839-6B20-CFA9F3ABFF8B</BreakDirection>
+				<BreakForce type="Float">500</BreakForce>
+				<BreakRandomForce type="Float">300</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">60</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">1</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">true</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpBoosterHitLargeAttack type="Bool">false</PowerUpBoosterHitLargeAttack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<PlayHapticsAlways type="Bool">false</PlayHapticsAlways>
+				<DoNotPlayHapticsWhenBrokenByTrigger type="Bool">false</DoNotPlayHapticsWhenBrokenByTrigger>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A7F14532-4019-A800-DD40-27BC7E7856CA</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small4|anim_appear|random_move_joint|rot_offset|enemy_missile_launcher1</Name>
+			<Lox>enemy_missile_launcher</Lox>
+			<Parent>5B765B75-42CD-3F0C-8CCA-4C909E5918E4</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.036275 0.7 -0.106985</Position>
+				<Scale type="Vector3">1.4 1.4 1.4</Scale>
+				<Odx type="String">enemy_missile_launcher_art</Odx>
+				<SpawnJumpDelay type="Float">0</SpawnJumpDelay>
+				<SpawnJumpHeight type="Float">0.5</SpawnJumpHeight>
+				<SpawnJumpLookAt type="Bool">false</SpawnJumpLookAt>
+				<ChaseArea type="Link">E93BD437-4C4A-8D96-CEF4-DD85E7820E20,E95FFDC2-4386-1EB6-5747-48AEBBC34818,:1</ChaseArea>
+				<ChaseStartTrigger type="Link">1BE87888-474B-A505-DA28-9BA04028A003</ChaseStartTrigger>
+				<ChaseStartDelay type="Float">0.3</ChaseStartDelay>
+				<Is2DMode type="Bool">false</Is2DMode>
+				<AttachModel1 type="String" />
+				<AttachNode1 type="String" />
+				<AttachModel2 type="String" />
+				<AttachNode2 type="String" />
+				<NoCoin type="Bool">false</NoCoin>
+				<AttackDistance type="Float">-1</AttackDistance>
+				<MissilesNb type="Int">3</MissilesNb>
+				<MissileChaseSpeed type="Float">1.9</MissileChaseSpeed>
+				<MissileChaseReorientSpeed type="Float">1</MissileChaseReorientSpeed>
+				<MissileChaseReorientAngle type="Int">45</MissileChaseReorientAngle>
+				<MissileChaseSteerSpeed type="Float">1</MissileChaseSteerSpeed>
+				<MissileChaseReorientSteerSpeed type="Float">0.4</MissileChaseReorientSteerSpeed>
+				<MissileHomingStartDelay type="Float">0</MissileHomingStartDelay>
+				<MissileHeroChaseUpSpeedRatio type="Float">1</MissileHeroChaseUpSpeedRatio>
+				<MissileHeroChaseDownSpeedRatio type="Float">0.5</MissileHeroChaseDownSpeedRatio>
+				<MissileChaseTimeOut type="Float">10</MissileChaseTimeOut>
+				<AttackCooldown type="Float">0.5</AttackCooldown>
+				<MissileScale type="Float">1.6</MissileScale>
+				<SwapMissileOdx type="Bool">false</SwapMissileOdx>
+				<SwapMissileOdxName type="String">enemy_missile_launcher_missile_art~~horizon</SwapMissileOdxName>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>51DCF5D1-48F9-4839-6B20-CFA9F3ABFF8B</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small4|anim_appear|random_move_joint|rot_offset|break_dir</Name>
+			<Lox>joint</Lox>
+			<Parent>5B765B75-42CD-3F0C-8CCA-4C909E5918E4</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0 0.0</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<Scale type="Vector3">1 1.0 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E3DDEA7E-4F10-18E6-3C9B-22BF0FBD7CEF</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small4|anim_appear|random_move_joint|rot_offset|damage_collision9</Name>
+			<Lox>damage_collision</Lox>
+			<Parent>5B765B75-42CD-3F0C-8CCA-4C909E5918E4</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.435219 -0.0</Position>
+				<Scale type="Vector3">1.273462 1.273462 1.273462</Scale>
+				<Shape type="Enum">1</Shape>
+				<ActivateTrigger type="Link">55CA6A40-49DB-8BD4-D2F7-D6A7305FE25A</ActivateTrigger>
+				<ActivateTriggerType type="Enum">1</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">1</DeactivateTriggerType>
+				<KillPlayer type="Bool">false</KillPlayer>
+				<KillEnemy type="Bool">true</KillEnemy>
+				<KillPhysicalObject type="Bool">true</KillPhysicalObject>
+				<KillEnemyWithEject type="Bool">false</KillEnemyWithEject>
+				<DeathType type="Enum">0</DeathType>
+				<UseAabbQuery type="Bool">false</UseAabbQuery>
+				<HeroHitFeedbackName type="String" />
+				<EnemyHitFeedbackName type="String" />
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>13626310-4091-C541-60AC-4F8BBD766F7A</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small5</Name>
+			<Lox>joint</Lox>
+			<Parent>6445C72B-4FDE-C1E1-88DD-30AF5CEE8F3C</Parent>
+			<Attributes>
+				<Position type="Vector3">-3.143103 -0.218743 2.870247</Position>
+				<Rotation type="Quat">2.405641 1.050648 2.3348 0</Rotation>
+				<Scale type="Vector3">1.2 1.2 1.2</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AEBC3A63-4E56-9360-D77F-769FCBC3BB9E</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small5|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>13626310-4091-C541-60AC-4F8BBD766F7A</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0 0.0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">00E39142-4735-88F9-4E92-B7A88B7211D3</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">0.4</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>81963293-41CF-29F6-398E-2DBBDC4A8F30</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small5|anim_appear|random_move_joint</Name>
+			<Lox>random_move_joint</Lox>
+			<Parent>AEBC3A63-4E56-9360-D77F-769FCBC3BB9E</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<ActivateTrigger type="Link">00E39142-4735-88F9-4E92-B7A88B7211D3</ActivateTrigger>
+				<ActivateTriggerType type="Enum">0</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">0</DeactivateTriggerType>
+				<ActivateTime type="Float">0.5</ActivateTime>
+				<DeactivateTime type="Float">0.5</DeactivateTime>
+				<Once type="Bool">false</Once>
+				<KeepTransform type="Bool">false</KeepTransform>
+				<MoveX type="Bool">true</MoveX>
+				<MoveY type="Bool">true</MoveY>
+				<MoveZ type="Bool">true</MoveZ>
+				<MoveScale type="Float">0.3</MoveScale>
+				<MoveCycle type="Float">5</MoveCycle>
+				<RotateX type="Bool">true</RotateX>
+				<RotateY type="Bool">true</RotateY>
+				<RotateZ type="Bool">true</RotateZ>
+				<RotateScale type="Float">0.2</RotateScale>
+				<RotateCycle type="Float">5</RotateCycle>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>90A19D66-4EFF-0743-BC48-83BB70CE6E40</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small5|anim_appear|random_move_joint|rot_offset</Name>
+			<Lox>joint</Lox>
+			<Parent>81963293-41CF-29F6-398E-2DBBDC4A8F30</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0.0</Position>
+				<Rotation type="Quat">0.174533 0 -0.261799 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C09F7EB2-4367-B245-6127-AEA93DC7717E</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small5|anim_appear|random_move_joint|rot_offset|space_station_asteroid_flat_a</Name>
+			<Lox>breakable_object</Lox>
+			<Parent>90A19D66-4EFF-0743-BC48-83BB70CE6E40</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 0.35 0.0</Position>
+				<Scale type="Vector3">3 3 3</Scale>
+				<OdxVariation type="Enum">space</OdxVariation>
+				<Odx type="String">asteroid_b~space</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String">asteroid_b_break~space_station</BrokenModel>
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">2</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">false</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">false</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">false</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">false</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">false</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">false</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">false</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">false</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">false</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">true</IsBreakableByDropAttack>
+				<BreakTrigger type="Link">C7A44FF0-430D-EDA0-9DE7-83BF5178CF8C</BreakTrigger>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">false</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakDirection type="Link">139D9BA9-4B5E-F1A8-8B94-7E8DA379D662</BreakDirection>
+				<BreakForce type="Float">500</BreakForce>
+				<BreakRandomForce type="Float">300</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">60</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">1</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">true</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpBoosterHitLargeAttack type="Bool">false</PowerUpBoosterHitLargeAttack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<PlayHapticsAlways type="Bool">false</PlayHapticsAlways>
+				<DoNotPlayHapticsWhenBrokenByTrigger type="Bool">false</DoNotPlayHapticsWhenBrokenByTrigger>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C7A44FF0-430D-EDA0-9DE7-83BF5178CF8C</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small5|anim_appear|random_move_joint|rot_offset|enemy_missile_launcher1</Name>
+			<Lox>enemy_missile_launcher</Lox>
+			<Parent>90A19D66-4EFF-0743-BC48-83BB70CE6E40</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.036275 0.7 -0.106985</Position>
+				<Scale type="Vector3">1.4 1.4 1.4</Scale>
+				<Odx type="String">enemy_missile_launcher_art</Odx>
+				<SpawnJumpDelay type="Float">0</SpawnJumpDelay>
+				<SpawnJumpHeight type="Float">0.5</SpawnJumpHeight>
+				<SpawnJumpLookAt type="Bool">false</SpawnJumpLookAt>
+				<ChaseArea type="Link">E93BD437-4C4A-8D96-CEF4-DD85E7820E20,E95FFDC2-4386-1EB6-5747-48AEBBC34818,:1</ChaseArea>
+				<ChaseStartTrigger type="Link">1BE87888-474B-A505-DA28-9BA04028A003</ChaseStartTrigger>
+				<ChaseStartDelay type="Float">1</ChaseStartDelay>
+				<Is2DMode type="Bool">false</Is2DMode>
+				<AttachModel1 type="String" />
+				<AttachNode1 type="String" />
+				<AttachModel2 type="String" />
+				<AttachNode2 type="String" />
+				<NoCoin type="Bool">false</NoCoin>
+				<AttackDistance type="Float">-1</AttackDistance>
+				<MissilesNb type="Int">3</MissilesNb>
+				<MissileChaseSpeed type="Float">1.9</MissileChaseSpeed>
+				<MissileChaseReorientSpeed type="Float">1</MissileChaseReorientSpeed>
+				<MissileChaseReorientAngle type="Int">45</MissileChaseReorientAngle>
+				<MissileChaseSteerSpeed type="Float">1</MissileChaseSteerSpeed>
+				<MissileChaseReorientSteerSpeed type="Float">0.4</MissileChaseReorientSteerSpeed>
+				<MissileHomingStartDelay type="Float">0</MissileHomingStartDelay>
+				<MissileHeroChaseUpSpeedRatio type="Float">1</MissileHeroChaseUpSpeedRatio>
+				<MissileHeroChaseDownSpeedRatio type="Float">0.5</MissileHeroChaseDownSpeedRatio>
+				<MissileChaseTimeOut type="Float">10</MissileChaseTimeOut>
+				<AttackCooldown type="Float">0.5</AttackCooldown>
+				<MissileScale type="Float">1.6</MissileScale>
+				<SwapMissileOdx type="Bool">false</SwapMissileOdx>
+				<SwapMissileOdxName type="String">enemy_missile_launcher_missile_art~~horizon</SwapMissileOdxName>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>139D9BA9-4B5E-F1A8-8B94-7E8DA379D662</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small5|anim_appear|random_move_joint|rot_offset|break_dir</Name>
+			<Lox>joint</Lox>
+			<Parent>90A19D66-4EFF-0743-BC48-83BB70CE6E40</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0 0.0</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<Scale type="Vector3">1 1.0 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9F2DD29E-4591-91AA-4037-83B3D43B4F51</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|meteorite_platform_small5|anim_appear|random_move_joint|rot_offset|damage_collision22</Name>
+			<Lox>damage_collision</Lox>
+			<Parent>90A19D66-4EFF-0743-BC48-83BB70CE6E40</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.435219 -0.0</Position>
+				<Scale type="Vector3">1.273462 1.273462 1.273462</Scale>
+				<Shape type="Enum">1</Shape>
+				<ActivateTrigger type="Link">55CA6A40-49DB-8BD4-D2F7-D6A7305FE25A</ActivateTrigger>
+				<ActivateTriggerType type="Enum">1</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">1</DeactivateTriggerType>
+				<KillPlayer type="Bool">false</KillPlayer>
+				<KillEnemy type="Bool">true</KillEnemy>
+				<KillPhysicalObject type="Bool">true</KillPhysicalObject>
+				<KillEnemyWithEject type="Bool">false</KillEnemyWithEject>
+				<DeathType type="Enum">0</DeathType>
+				<UseAabbQuery type="Bool">false</UseAabbQuery>
+				<HeroHitFeedbackName type="String" />
+				<EnemyHitFeedbackName type="String" />
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>763D22BE-499E-E8B6-5A2B-59BC6A70B50A</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|offset|invisible_collision23</Name>
+			<Lox>invisible_collision</Lox>
+			<Parent>6445C72B-4FDE-C1E1-88DD-30AF5CEE8F3C</Parent>
+			<Attributes>
+				<Position type="Vector3">-2.054274 0.412736 -0.0</Position>
+				<Scale type="Vector3">0.360371 9.721502 12.485258</Scale>
+				<Shape type="Enum">0</Shape>
+				<Activated type="Bool">true</Activated>
+				<DeactivateTrigger type="Link">7B9B0A2D-439B-487D-908A-86B3F1CC827F</DeactivateTrigger>
+				<HitPlayer type="Bool">true</HitPlayer>
+				<HitEnemy type="Bool">false</HitEnemy>
+				<HitObject type="Bool">false</HitObject>
+				<HitCamera type="Bool">false</HitCamera>
+				<HitCrewBot type="Bool">false</HitCrewBot>
+				<HitFluid type="Bool">false</HitFluid>
+				<HitSound type="Bool">false</HitSound>
+				<HitAll type="Bool">false</HitAll>
+				<IsLandable type="Bool">false</IsLandable>
+				<IsCameraYBlock type="Bool">false</IsCameraYBlock>
+				<IsAimBlock type="Bool">false</IsAimBlock>
+				<IsAttackable type="Bool">false</IsAttackable>
+				<IsHoverTarget type="Bool">false</IsHoverTarget>
+				<IsLevelCollision type="Bool">false</IsLevelCollision>
+				<Material type="Enum">0</Material>
+				<ArrowReaction type="Enum">0</ArrowReaction>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FC6619B3-4A4F-DF96-89D6-9BA53E7826A1</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|sound_effect_haptics_shake</Name>
+			<Lox>joint</Lox>
+			<Parent>12690960-400D-FB47-C847-1680ADE15272</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0.0</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2CC7A663-4B1E-52C1-30C3-D4BC1E523AFD</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|sound_effect_haptics_shake|shake_camera_event1</Name>
+			<Lox>shake_camera_event</Lox>
+			<Parent>FC6619B3-4A4F-DF96-89D6-9BA53E7826A1</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">392AB5A4-479E-9469-0113-A681603F295B</Trigger>
+				<ShakeType type="Enum">0</ShakeType>
+				<BlendType type="Enum">1</BlendType>
+				<Amplitude type="Float">0.01</Amplitude>
+				<Duration type="Float">0.8</Duration>
+				<Damping type="Float">1</Damping>
+				<Delay type="Float">0</Delay>
+				<PlayerDistance type="Float">3</PlayerDistance>
+				<OneShot type="Bool">false</OneShot>
+				<DisabledByTimeStop type="Bool">false</DisabledByTimeStop>
+				<Omega type="Float">-1</Omega>
+				<Frequency type="Float">1</Frequency>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A442B57F-48B3-8662-470B-5F887C04E180</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|sound_effect_haptics_shake|bg_effect4</Name>
+			<Lox>bg_effect</Lox>
+			<Parent>FC6619B3-4A4F-DF96-89D6-9BA53E7826A1</Parent>
+			<Attributes>
+				<OdxDir>prein/effects</OdxDir>
+				<Position type="Vector3">-0.0 -0.6 -0.5</Position>
+				<Odx type="String">dust_rock_spout_01</Odx>
+				<Animation type="String">play</Animation>
+				<Trigger type="Link">392AB5A4-479E-9469-0113-A681603F295B</Trigger>
+				<TriggerType type="Enum">0</TriggerType>
+				<Delay type="Float">0.5</Delay>
+				<StopAnimation type="String" />
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<IsOnce type="Bool">false</IsOnce>
+				<ColorMul type="Vector3">1 1 1</ColorMul>
+				<AlphaMul type="Float">1</AlphaMul>
+				<SpawnMul type="Float">1</SpawnMul>
+				<TimeMul type="Float">1</TimeMul>
+				<RepeatType type="Enum">0</RepeatType>
+				<IntervalMin type="Float">0</IntervalMin>
+				<IntervalMax type="Float">1</IntervalMax>
+				<SpawnMulMin type="Float">0</SpawnMulMin>
+				<SpawnMulMax type="Float">1</SpawnMulMax>
+				<InheritVisibility type="Bool">true</InheritVisibility>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>392AB5A4-479E-9469-0113-A681603F295B</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|sound_effect_haptics_shake|delay_trigger_delay0</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>FC6619B3-4A4F-DF96-89D6-9BA53E7826A1</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">7B9B0A2D-439B-487D-908A-86B3F1CC827F</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>587EE7E4-495A-4ADF-1A32-F4A9DD3F4AB0</Uuid>
+			<Name>|level_all|area_gadget|sublevel_locator_satellite_wall_goal|wave|sublevel_locator_wave_asteroid|sound_effect_haptics_shake|delay_trigger_delay1</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>FC6619B3-4A4F-DF96-89D6-9BA53E7826A1</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">7B9B0A2D-439B-487D-908A-86B3F1CC827F</Trigger>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">1</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/bg/odx/asteroid_b_break~space_station</Odx>
+		<Odx>prein/bg/odx/asteroid_b~space</Odx>
+		<Odx>prein/bg/odx/general_rock_m_cone_b~big_tornado</Odx>
+		<Odx>prein/bg/odx/general_rock_m_floor_b~big_tornado</Odx>
+		<Odx>prein/bg/odx/general_rock_m_pillar_a~big_tornado</Odx>
+		<Odx>prein/bg/odx/general_rock_s_a~big_tornado</Odx>
+		<Odx>prein/characters/odx/enemy_asteroid_normal_broken~~3v</Odx>
+		<Odx>prein/characters/odx/enemy_asteroid_normal~~3v</Odx>
+		<Odx>prein/characters/odx/enemy_missile_launcher_art</Odx>
+		<Odx>prein/characters/odx/enemy_missile_launcher_missile_art~~horizon</Odx>
+		<Odx>prein/common/odx/coin</Odx>
+		<Odx>prein/common/odx/coin_big</Odx>
+		<Odx>prein/effects/odx/dust_rock_spout_01</Odx>
+		<Odx>prein/effects/odx/surface_effect_breakable</Odx>
+		<Lox>bg</Lox>
+		<Lox>bg_effect</Lox>
+		<Lox>breakable_object</Lox>
+		<Lox>coin</Lox>
+		<Lox>coin_big</Lox>
+		<Lox>damage_collision</Lox>
+		<Lox>delay_trigger</Lox>
+		<Lox>enemy_missile_launcher</Lox>
+		<Lox>invisible_collision</Lox>
+		<Lox>joint</Lox>
+		<Lox>physical_joint</Lox>
+		<Lox>random_move_joint</Lox>
+		<Lox>shake_camera_event</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>dust_rock_spout_01:play</OdxAnim>
+		<OdxAnim>enemy_asteroid_normal~~3v:idle_eye</OdxAnim>
+	</References>
+</Level>

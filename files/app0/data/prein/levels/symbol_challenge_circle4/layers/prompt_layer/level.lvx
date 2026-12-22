@@ -1,0 +1,125 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>3183F97F-43D7-F318-2DCE-608FDA2ABADF</Uuid>
+			<Name>|prompt_root</Name>
+			<Lox>joint</Lox>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.0 0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>125F8861-4F40-E1D2-4AEF-26A8E819D346</Uuid>
+			<Name>|prompt_root|goal_launch</Name>
+			<Lox>joint</Lox>
+			<Parent>3183F97F-43D7-F318-2DCE-608FDA2ABADF</Parent>
+			<Attributes>
+				<Position type="Vector3">-6.427842 10.31 -67.645522</Position>
+				<Rotation type="Quat">0 0.261799 0 0</Rotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6A7B0AF0-4735-9BCE-AC3D-CAA47E7F96A2</Uuid>
+			<Name>|prompt_root|goal_launch|prompt2</Name>
+			<Lox>prompt</Lox>
+			<Parent>125F8861-4F40-E1D2-4AEF-26A8E819D346</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.05 0.05 0.05</Scale>
+				<Odx type="String">holoboard2</Odx>
+				<PromptType type="Enum">5</PromptType>
+				<VideoName type="String">05_nx_controllership_launch</VideoName>
+				<PlayTrigger type="Link">00DFD496-4522-7AA3-6727-F28722D3D1B9</PlayTrigger>
+				<PlayTriggerType type="Enum">1</PlayTriggerType>
+				<StopTrigger type="Link">00DFD496-4522-7AA3-6727-F28722D3D1B9,AED411BC-4141-2922-693A-A79AD2114D1C,:1</StopTrigger>
+				<CheckStopBeforePlay type="Bool">false</CheckStopBeforePlay>
+				<StartDelayTime type="Float">3</StartDelayTime>
+				<StopDelayTime type="Float">0</StopDelayTime>
+				<SecondTimeStartDelayTime type="Float">15</SecondTimeStartDelayTime>
+				<AccumulateDelayTimer type="Bool">false</AccumulateDelayTimer>
+				<AlignType type="Enum">0</AlignType>
+				<OverrideParamter type="Bool">false</OverrideParamter>
+				<VideoScale type="Float">1</VideoScale>
+				<VideoPosition type="Vector3">0 0 0</VideoPosition>
+				<InAnimation type="String">in</InAnimation>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<StayAnimation type="String">stay</StayAnimation>
+				<OutAnimation type="String">out</OutAnimation>
+				<ShowUntilStopTrigger type="Bool">false</ShowUntilStopTrigger>
+				<IsReplayable type="Bool">false</IsReplayable>
+				<CheckSecondTime type="Bool">true</CheckSecondTime>
+				<SecondTimeType type="Enum">0</SecondTimeType>
+				<DebugText type="String" />
+				<CheckAlive type="Bool">true</CheckAlive>
+				<NoRespawn type="Bool">false</NoRespawn>
+				<SkipActionReadyCheck type="Bool">false</SkipActionReadyCheck>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>00DFD496-4522-7AA3-6727-F28722D3D1B9</Uuid>
+			<Name>|prompt_root|goal_launch|delay_trigger_on_controller</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>125F8861-4F40-E1D2-4AEF-26A8E819D346</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">42B8BB5D-4B5D-D99A-1705-F5B7BEE43B5D</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0.5</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>51E67196-454A-801D-9D56-759457FECEF8</Uuid>
+			<Name>|prompt_root|goal_launch|trigger_out</Name>
+			<Lox>trigger</Lox>
+			<Parent>125F8861-4F40-E1D2-4AEF-26A8E819D346</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.725 -0.55</Position>
+				<Scale type="Vector3">2 2 1</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AED411BC-4141-2922-693A-A79AD2114D1C</Uuid>
+			<Name>|prompt_root|goal_launch|trigger_out|delay_trigger_oneframe</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>51E67196-454A-801D-9D56-759457FECEF8</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.5 0.5 1</Scale>
+				<Trigger type="Link">51E67196-454A-801D-9D56-759457FECEF8</Trigger>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">true</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/common/odx/holoboard2</Odx>
+		<Video>prein/video/05_nx_controllership_launch</Video>
+		<Lox>delay_trigger</Lox>
+		<Lox>joint</Lox>
+		<Lox>prompt</Lox>
+		<Lox>trigger</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>holoboard2:idle</OdxAnim>
+		<OdxAnim>holoboard2:in</OdxAnim>
+		<OdxAnim>holoboard2:out</OdxAnim>
+		<OdxAnim>holoboard2:stay</OdxAnim>
+	</References>
+</Level>

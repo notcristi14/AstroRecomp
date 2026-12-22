@@ -1,0 +1,777 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>501BBA5B-441A-4F42-C3CB-4EBDCF4F7922</Uuid>
+			<Name>|level:start_area_top|level:bot_helper_set|level:bot_helper_spawner_2|behaviour_hero_lookat_target1</Name>
+			<Lox>hero_lookat_target</Lox>
+			<Parent>82ACC39E-413E-477A-DB5F-8B83767F5EF8</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.95 -0.0</Position>
+				<Scale type="Vector3">4.545455 4.545455 4.545455</Scale>
+				<Priority type="Enum">1</Priority>
+				<ActivateTrigger type="Link">42A5EF7A-4224-4A67-CB9E-C2845317E0A6</ActivateTrigger>
+				<DeactivateTrigger type="Link">6FDA7C89-421F-AFFF-7808-39BB31CEBF71</DeactivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<StartDistance type="Float">2.5</StartDistance>
+				<ExitDistance type="Float">3</ExitDistance>
+				<CheckPhysics type="Bool">false</CheckPhysics>
+				<IsExciting type="Bool">false</IsExciting>
+				<IsCamera type="Bool">false</IsCamera>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D0050B03-461C-4A95-77E0-8F95A71F5492</Uuid>
+			<Name>|level:start_area_top|level:bot_helper_set|level:bot_helper_spawner_2|behaviour_hero_lookat_target1|anim_disappear1</Name>
+			<Lox>joint</Lox>
+			<Parent>501BBA5B-441A-4F42-C3CB-4EBDCF4F7922</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -100 -0.0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">94E0F840-42EC-A4D2-F56F-9A97BCE8DEA0</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>42A5EF7A-4224-4A67-CB9E-C2845317E0A6</Uuid>
+			<Name>|level:start_area_top|level:bot_helper_set|level:bot_helper_spawner_2|behaviour_hero_lookat_target1|anim_disappear1|trigger_look_at1</Name>
+			<Lox>trigger</Lox>
+			<Parent>D0050B03-461C-4A95-77E0-8F95A71F5492</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.5 1.5 1.5</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">2</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>00B3A276-4988-AA72-D6D9-99A9BB7AC5B0</Uuid>
+			<Name>|level:sublevel_locator_monster|behaviour_hero_idle_animation_change_area_excited3</Name>
+			<Lox>joint</Lox>
+			<Parent>37D4F622-4B79-B37B-DCB6-B7894AB523DF</Parent>
+			<Prefab>
+				<Belongs>behaviour_hero_idle_animation_change_area_excited</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>00B3A276-4988-AA72-D6D9-99A9BB7AC5B0</RootUuid>
+				<CreateTime>1708948380.8047144</CreateTime>
+				<Source>9BE77A85-48F7-E68C-1ED1-CE8C4CA4BE1C</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0 0 -0.0</Position>
+				<Rotation type="Quat">0 -0.436332 0 0</Rotation>
+				<Scale type="Vector3">1 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7FC6E280-4FC9-9ABD-DC11-C69289776C7B</Uuid>
+			<Name>|level:sublevel_locator_monster|behaviour_hero_idle_animation_change_area_excited3|hero_idle_animation_change_area3</Name>
+			<Lox>hero_idle_animation_change_area</Lox>
+			<Parent>00B3A276-4988-AA72-D6D9-99A9BB7AC5B0</Parent>
+			<ParentJoint>joint_root</ParentJoint>
+			<Prefab>
+				<Belongs>behaviour_hero_idle_animation_change_area_excited</Belongs>
+				<RootUuid>00B3A276-4988-AA72-D6D9-99A9BB7AC5B0</RootUuid>
+				<CreateTime>1708948380.8047144</CreateTime>
+				<Source>60B48646-4ADC-3C5B-A9D7-D0A13301A23D</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0.0 5 0</Position>
+				<Scale type="Vector3">10 30 10</Scale>
+				<Target type="Enum">0</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">2</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Type type="Enum">2</Type>
+				<Priority type="Enum">1</Priority>
+				<EnterDelay type="Float">0</EnterDelay>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<DummyAstro type="String">astro</DummyAstro>
+				<AnimationStart type="String" />
+				<Animation type="String">idle_look_around</Animation>
+				<ActivateTrigger type="Link">BD718CBA-48FF-687B-BA9A-C0BE8FBE4891</ActivateTrigger>
+				<ActivateTriggerType type="Enum">4</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">4</DeactivateTriggerType>
+				<CheckDirection type="Bool">false</CheckDirection>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>CFEC3533-4523-2AE1-2729-4094C3578058</Uuid>
+			<Name>|level:sublevel_locator_monster|behaviour_hero_idle_animation_change_area_excited3|look_at_target_goal4</Name>
+			<Lox>joint</Lox>
+			<Parent>00B3A276-4988-AA72-D6D9-99A9BB7AC5B0</Parent>
+			<Prefab>
+				<Belongs>behaviour_hero_idle_animation_change_area_excited</Belongs>
+				<RootUuid>00B3A276-4988-AA72-D6D9-99A9BB7AC5B0</RootUuid>
+				<CreateTime>1708948380.8047144</CreateTime>
+				<Source>45BC3A4A-4316-56FD-A23D-838BD917DFB9</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1B0CACA0-4126-D2DC-345B-B8BA80146A1C</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:cactus_first|level:blueprint_crystal|behaviour_hero_idle_animation_change_area_swap1</Name>
+			<Lox>joint</Lox>
+			<Parent>DD775288-4B2C-E7DB-6B75-D298861B03E0</Parent>
+			<Prefab>
+				<Belongs>behaviour_hero_idle_animation_change_area_swap</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>1B0CACA0-4126-D2DC-345B-B8BA80146A1C</RootUuid>
+				<CreateTime>1708502027.4289412</CreateTime>
+				<Source>E54087EF-47D6-9B8D-D978-958FAB63D243</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0.0 0 -0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>832AB3AD-422A-C1FB-BD75-ABB13575DF64</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:cactus_first|level:blueprint_crystal|behaviour_hero_idle_animation_change_area_swap1|anim_swap2</Name>
+			<Lox>joint</Lox>
+			<Parent>1B0CACA0-4126-D2DC-345B-B8BA80146A1C</Parent>
+			<Prefab>
+				<Belongs>behaviour_hero_idle_animation_change_area_swap</Belongs>
+				<RootUuid>1B0CACA0-4126-D2DC-345B-B8BA80146A1C</RootUuid>
+				<CreateTime>1708502027.4289412</CreateTime>
+				<Source>4BD61195-4588-04DB-6F2B-4CA6E2DBF98F</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">3DE1F9CF-4536-81C2-007E-BAA3CA78C364</StartTrigger>
+				<ReverseTrigger type="Link">640142C9-449C-F6A2-F1D4-61AE3C311FC9</ReverseTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C0A16A9D-408B-AB0C-3CCA-DAB5C06973EF</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:cactus_first|level:blueprint_crystal|behaviour_hero_idle_animation_change_area_swap1|anim_swap2|hero_idle_animation_change_area_excited1</Name>
+			<Lox>hero_idle_animation_change_area</Lox>
+			<Parent>832AB3AD-422A-C1FB-BD75-ABB13575DF64</Parent>
+			<ParentJoint>joint_root</ParentJoint>
+			<Prefab>
+				<Belongs>behaviour_hero_idle_animation_change_area_swap</Belongs>
+				<RootUuid>1B0CACA0-4126-D2DC-345B-B8BA80146A1C</RootUuid>
+				<CreateTime>1708502027.4289412</CreateTime>
+				<Source>1F72EAE6-425D-33D2-AB10-DDBA8F33A177</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.5 1.0 1.5</Scale>
+				<Target type="Enum">0</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Type type="Enum">7</Type>
+				<Priority type="Enum">1</Priority>
+				<EnterDelay type="Float">0</EnterDelay>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<DummyAstro type="String">astro</DummyAstro>
+				<AnimationStart type="String" />
+				<Animation type="String">idle_look_around</Animation>
+				<ActivateTriggerType type="Enum">1</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">4</DeactivateTriggerType>
+				<LookAtTarget type="Link">81C00529-4EAD-2C5F-E70F-06B0552EC8FC</LookAtTarget>
+				<CheckDirection type="Bool">true</CheckDirection>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C415EA07-4709-71B7-4241-EFBBA47233FF</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:cactus_first|level:blueprint_crystal|behaviour_hero_idle_animation_change_area_swap1|anim_swap2|hero_idle_animation_change_area_normal1</Name>
+			<Lox>hero_idle_animation_change_area</Lox>
+			<Parent>832AB3AD-422A-C1FB-BD75-ABB13575DF64</Parent>
+			<ParentJoint>joint_root</ParentJoint>
+			<Prefab>
+				<Belongs>behaviour_hero_idle_animation_change_area_swap</Belongs>
+				<RootUuid>1B0CACA0-4126-D2DC-345B-B8BA80146A1C</RootUuid>
+				<CreateTime>1708502027.4289412</CreateTime>
+				<Source>6BB7FA7F-4C32-CABF-F894-138DB8118FEE</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0.0 -100.0 -0.0</Position>
+				<Scale type="Vector3">1.5 1.0 1.5</Scale>
+				<Target type="Enum">0</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Type type="Enum">0</Type>
+				<Priority type="Enum">1</Priority>
+				<EnterDelay type="Float">0</EnterDelay>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<DummyAstro type="String">astro</DummyAstro>
+				<AnimationStart type="String" />
+				<Animation type="String">idle_look_around</Animation>
+				<ActivateTriggerType type="Enum">1</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">4</DeactivateTriggerType>
+				<CheckDirection type="Bool">true</CheckDirection>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>81C00529-4EAD-2C5F-E70F-06B0552EC8FC</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:cactus_first|level:blueprint_crystal|behaviour_hero_idle_animation_change_area_swap1|look_at_target1</Name>
+			<Lox>joint</Lox>
+			<Parent>1B0CACA0-4126-D2DC-345B-B8BA80146A1C</Parent>
+			<Prefab>
+				<Belongs>behaviour_hero_idle_animation_change_area_swap</Belongs>
+				<RootUuid>1B0CACA0-4126-D2DC-345B-B8BA80146A1C</RootUuid>
+				<CreateTime>1708502027.4289412</CreateTime>
+				<Source>A2B6C05C-4780-5F75-5B0F-A296B5A522AD</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>14F1B207-42C0-30A3-143A-67A9385328F6</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:fall_level_area|level:falll_level_pos|level:anim_shake|level:anim_fall|level:jumping_mush|level:physical_joint9|level:foor_fall_anim|level:punch_target_object2|behaviour_hero_lookat_target3</Name>
+			<Lox>hero_lookat_target</Lox>
+			<Parent>9C2AD685-440B-87CD-0A0A-9FA625D55DB0</Parent>
+			<ParentJoint>joint4</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.459936 0.459936 0.459936</Scale>
+				<Priority type="Enum">1</Priority>
+				<ActivateTrigger type="Link">2CBE8C72-49E2-6EA3-F77C-EC92A0226D49</ActivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<StartDistance type="Float">2.5</StartDistance>
+				<ExitDistance type="Float">3</ExitDistance>
+				<CheckPhysics type="Bool">false</CheckPhysics>
+				<IsExciting type="Bool">false</IsExciting>
+				<IsCamera type="Bool">false</IsCamera>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2CBE8C72-49E2-6EA3-F77C-EC92A0226D49</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:fall_level_area|level:falll_level_pos|level:anim_shake|level:anim_fall|level:jumping_mush|level:physical_joint9|level:foor_fall_anim|level:punch_target_object2|behaviour_hero_lookat_target3|trigger_look_at2</Name>
+			<Lox>trigger</Lox>
+			<Parent>14F1B207-42C0-30A3-143A-67A9385328F6</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">2.5 2.5 2.5</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>81CD612F-4BF7-9057-F998-4ABADA509471</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:fall_level_area|level:sub_bot_set|level:bg|level:camera_dither_group5|level:physical_joint2|level:veg_mushroom_cave_big_conic_a_26|behaviour_hero_lookat_target2</Name>
+			<Lox>hero_lookat_target</Lox>
+			<Parent>BDC8C155-4D27-8918-47E2-AE9B077DF4C7</Parent>
+			<ParentJoint>joint_top</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">0.0 0.2 0.35</Position>
+				<Scale type="Vector3">1.333333 1.333333 1.333333</Scale>
+				<Priority type="Enum">1</Priority>
+				<ActivateTrigger type="Link">FA46C428-48D9-7F92-1178-F8A32395DBCE</ActivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<StartDistance type="Float">2.5</StartDistance>
+				<ExitDistance type="Float">3</ExitDistance>
+				<CheckPhysics type="Bool">false</CheckPhysics>
+				<IsExciting type="Bool">false</IsExciting>
+				<IsCamera type="Bool">false</IsCamera>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FA46C428-48D9-7F92-1178-F8A32395DBCE</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:fall_level_area|level:sub_bot_set|level:bg|level:camera_dither_group5|level:physical_joint2|level:veg_mushroom_cave_big_conic_a_26|behaviour_hero_lookat_target2|trigger_look_at2</Name>
+			<Lox>trigger</Lox>
+			<Parent>81CD612F-4BF7-9057-F998-4ABADA509471</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">2.5 2.5 2.5</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C55AE03B-413D-1A26-B664-0D8B8E5F221B</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:bridge_battle_area|level:jumping_mush1|level:physical_joint9|level:punch_target_object2|behaviour_hero_lookat_target6</Name>
+			<Lox>hero_lookat_target</Lox>
+			<Parent>8818E356-4A72-BE86-9D30-64B50E71D23A</Parent>
+			<ParentJoint>joint4</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.07 0.08</Position>
+				<Scale type="Vector3">0.459936 0.459936 0.459936</Scale>
+				<Priority type="Enum">2</Priority>
+				<ActivateTrigger type="Link">B4A4CBF2-42F6-35C1-1C5C-D294D66AF34A</ActivateTrigger>
+				<DeactivateTrigger type="Link">7868C53E-4303-89CB-B26A-B8A9C20B3C96</DeactivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<StartDistance type="Float">2.5</StartDistance>
+				<ExitDistance type="Float">3</ExitDistance>
+				<CheckPhysics type="Bool">false</CheckPhysics>
+				<IsExciting type="Bool">false</IsExciting>
+				<IsCamera type="Bool">false</IsCamera>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B4A4CBF2-42F6-35C1-1C5C-D294D66AF34A</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:bridge_battle_area|level:jumping_mush1|level:physical_joint9|level:punch_target_object2|behaviour_hero_lookat_target6|trigger_look_at2</Name>
+			<Lox>trigger</Lox>
+			<Parent>C55AE03B-413D-1A26-B664-0D8B8E5F221B</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.25 -0.2 0.0</Position>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7868C53E-4303-89CB-B26A-B8A9C20B3C96</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:bridge_battle_area|level:jumping_mush1|level:physical_joint9|level:punch_target_object2|behaviour_hero_lookat_target6|trigger_look_at_leave</Name>
+			<Lox>trigger</Lox>
+			<Parent>C55AE03B-413D-1A26-B664-0D8B8E5F221B</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.25 -0.2 0.0</Position>
+				<Scale type="Vector3">1.05 1.05 1.05</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">1</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C422EB66-4DD9-1CBE-DEBF-78AB05B11C7E</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:mushs|level:natural_cave_big_mushroom_b2|behaviour_hero_lookat_target4</Name>
+			<Lox>hero_lookat_target</Lox>
+			<Parent>20B9426E-4158-3504-23E9-218EE1057D33</Parent>
+			<ParentJoint>joint_head_03</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.7 0.35</Position>
+				<Scale type="Vector3">2.0 2.0 2.0</Scale>
+				<Priority type="Enum">1</Priority>
+				<ActivateTrigger type="Link">87861018-4CBE-C2C9-76DD-B891675885AA</ActivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<StartDistance type="Float">2.5</StartDistance>
+				<ExitDistance type="Float">3</ExitDistance>
+				<CheckPhysics type="Bool">false</CheckPhysics>
+				<IsExciting type="Bool">false</IsExciting>
+				<IsCamera type="Bool">false</IsCamera>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>87861018-4CBE-C2C9-76DD-B891675885AA</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:mushs|level:natural_cave_big_mushroom_b2|behaviour_hero_lookat_target4|trigger_look_at2</Name>
+			<Lox>trigger</Lox>
+			<Parent>C422EB66-4DD9-1CBE-DEBF-78AB05B11C7E</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">4 2.5 4</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7FCD9ECF-4932-C427-A673-63BC8CF9CEC8</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:mushs|level:natural_cave_big_mushroom_a2|behaviour_hero_lookat_target5</Name>
+			<Lox>hero_lookat_target</Lox>
+			<Parent>58202FFB-41A0-1466-6C05-04A1208A048E</Parent>
+			<ParentJoint>joint_head_03</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">0 -0.7 0.35</Position>
+				<Rotation type="Quat">0 0.645772 0 0</Rotation>
+				<Scale type="Vector3">1.818182 1.818182 1.818182</Scale>
+				<Priority type="Enum">1</Priority>
+				<ActivateTrigger type="Link">21D46A94-46E3-5226-190D-2A8C91F83242</ActivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<StartDistance type="Float">2.5</StartDistance>
+				<ExitDistance type="Float">3</ExitDistance>
+				<CheckPhysics type="Bool">false</CheckPhysics>
+				<IsExciting type="Bool">false</IsExciting>
+				<IsCamera type="Bool">false</IsCamera>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>21D46A94-46E3-5226-190D-2A8C91F83242</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:mushs|level:natural_cave_big_mushroom_a2|behaviour_hero_lookat_target5|trigger_look_at2</Name>
+			<Lox>trigger</Lox>
+			<Parent>7FCD9ECF-4932-C427-A673-63BC8CF9CEC8</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">4 2.5 4</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A2AF83B0-4821-3D1F-EC35-43BFE9B1D35C</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:mushs|level:physical_joint1|level:natural_cave_big_mushroom_b11|behaviour_hero_lookat_target7</Name>
+			<Lox>hero_lookat_target</Lox>
+			<Parent>D0FCB23C-4D9F-915E-D0F9-C6B357E92B16</Parent>
+			<ParentJoint>joint_head_03</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.7 0.35</Position>
+				<Scale type="Vector3">1.25 1.25 1.25</Scale>
+				<Priority type="Enum">2</Priority>
+				<ActivateTrigger type="Link">B1E36645-46D5-2236-10FC-D5BD2B0A79C0</ActivateTrigger>
+				<DeactivateTrigger type="Link">F76A74A5-4C45-C867-CE66-45A8FBDE225C</DeactivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<StartDistance type="Float">2.5</StartDistance>
+				<ExitDistance type="Float">3</ExitDistance>
+				<CheckPhysics type="Bool">false</CheckPhysics>
+				<IsExciting type="Bool">false</IsExciting>
+				<IsCamera type="Bool">false</IsCamera>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B1E36645-46D5-2236-10FC-D5BD2B0A79C0</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:mushs|level:physical_joint1|level:natural_cave_big_mushroom_b11|behaviour_hero_lookat_target7|trigger_look_at2</Name>
+			<Lox>trigger</Lox>
+			<Parent>A2AF83B0-4821-3D1F-EC35-43BFE9B1D35C</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.05 -0.0 1.2</Position>
+				<Rotation type="Quat">0 0.436332 0 0</Rotation>
+				<Scale type="Vector3">2 4 2</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F76A74A5-4C45-C867-CE66-45A8FBDE225C</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:mushs|level:physical_joint1|level:natural_cave_big_mushroom_b11|behaviour_hero_lookat_target7|trigger_look_at_leave</Name>
+			<Lox>trigger</Lox>
+			<Parent>A2AF83B0-4821-3D1F-EC35-43BFE9B1D35C</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.05 -0.0 1.2</Position>
+				<Rotation type="Quat">0 0.436332 0 0</Rotation>
+				<Scale type="Vector3">2.05 4.05 2.05</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">1</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>444CA75C-4195-C7F0-F9EE-4EA18AD8B916</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:worm_area|level:partial_wall|behaviour_hero_idle_animation_change_area_excited2</Name>
+			<Lox>joint</Lox>
+			<Parent>3058BF2D-4BAA-459C-01E9-9FB35B544351</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.04285 0.92406 -0.560901</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6A3A2232-4BC2-2D0F-A77C-EAB3010F9D10</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:worm_area|level:partial_wall|behaviour_hero_idle_animation_change_area_excited2|hero_idle_animation_change_area2</Name>
+			<Lox>hero_idle_animation_change_area</Lox>
+			<Parent>444CA75C-4195-C7F0-F9EE-4EA18AD8B916</Parent>
+			<ParentJoint>joint_root</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">4 1.0 4</Scale>
+				<Target type="Enum">0</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">2</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Type type="Enum">7</Type>
+				<Priority type="Enum">1</Priority>
+				<EnterDelay type="Float">0</EnterDelay>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<DummyAstro type="String">astro</DummyAstro>
+				<AnimationStart type="String" />
+				<Animation type="String">idle_look_around</Animation>
+				<ActivateTriggerType type="Enum">Enter</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">4</DeactivateTriggerType>
+				<LookAtTarget type="Link">92996176-47A5-BD66-6FF6-0E863EA329DA</LookAtTarget>
+				<CheckDirection type="Bool">true</CheckDirection>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>92996176-47A5-BD66-6FF6-0E863EA329DA</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:worm_area|level:partial_wall|behaviour_hero_idle_animation_change_area_excited2|look_at_target_goal2</Name>
+			<Lox>joint</Lox>
+			<Parent>444CA75C-4195-C7F0-F9EE-4EA18AD8B916</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0.4 0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D49D5C1B-4ACB-792D-9DB5-D8B6EF067A1A</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:pond|level:rotate|level:lake_area|level:mushroom|level:mush|level:mush1_pos_root|level:anim|level:physical_joint11|level:natural_cave_big_mushroom_b9|behaviour_hero_lookat_target8</Name>
+			<Lox>hero_lookat_target</Lox>
+			<Parent>B272BC5C-4B25-E9B2-8EEF-7694460FBE2C</Parent>
+			<ParentJoint>joint_head_03</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.75 0.35</Position>
+				<Scale type="Vector3">3.333333 3.333333 3.333333</Scale>
+				<Priority type="Enum">1</Priority>
+				<ActivateTrigger type="Link">91BF4B09-454E-7FA1-9163-32B36265480E,3DF98587-4D0E-413E-82CE-969875C40FAA,:1</ActivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<StartDistance type="Float">2.5</StartDistance>
+				<ExitDistance type="Float">3</ExitDistance>
+				<CheckPhysics type="Bool">false</CheckPhysics>
+				<IsExciting type="Bool">false</IsExciting>
+				<IsCamera type="Bool">false</IsCamera>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>91BF4B09-454E-7FA1-9163-32B36265480E</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:pond|level:rotate|level:lake_area|level:mushroom|level:mush|level:mush1_pos_root|level:anim|level:physical_joint11|level:natural_cave_big_mushroom_b9|behaviour_hero_lookat_target8|trigger_look_at2</Name>
+			<Lox>trigger</Lox>
+			<Parent>D49D5C1B-4ACB-792D-9DB5-D8B6EF067A1A</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">3 3 3</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8EAEAB55-4071-DD77-D74D-109F3DF6FD60</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:pond|level:rotate|level:lake_area|level:mushroom|level:mush|level:mush2_pos_root|level:anim|level:physical_joint10|level:natural_cave_big_mushroom_b8|behaviour_hero_lookat_target9</Name>
+			<Lox>hero_lookat_target</Lox>
+			<Parent>545B8E5D-4716-81F0-BA37-CA9B841858DB</Parent>
+			<ParentJoint>joint_head_03</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">0 -0.75 0.35</Position>
+				<Scale type="Vector3">3.333333 3.333333 3.333333</Scale>
+				<Priority type="Enum">1</Priority>
+				<ActivateTrigger type="Link">16A1BC98-4D98-AC41-E486-BDB0A940D393,3DF98587-4D0E-413E-82CE-969875C40FAA,:1</ActivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<StartDistance type="Float">2.5</StartDistance>
+				<ExitDistance type="Float">3</ExitDistance>
+				<CheckPhysics type="Bool">false</CheckPhysics>
+				<IsExciting type="Bool">false</IsExciting>
+				<IsCamera type="Bool">false</IsCamera>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>16A1BC98-4D98-AC41-E486-BDB0A940D393</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:pond|level:rotate|level:lake_area|level:mushroom|level:mush|level:mush2_pos_root|level:anim|level:physical_joint10|level:natural_cave_big_mushroom_b8|behaviour_hero_lookat_target9|trigger_look_at2</Name>
+			<Lox>trigger</Lox>
+			<Parent>8EAEAB55-4071-DD77-D74D-109F3DF6FD60</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">3 3 3</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C767E070-4A52-48A4-6267-6299B0D442DD</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:pond|level:rotate|level:lake_area|level:mushroom|level:mush|level:mush3_pos_root|level:anim|level:physical_joint3|level:natural_cave_big_mushroom_b1|behaviour_hero_lookat_target10</Name>
+			<Lox>hero_lookat_target</Lox>
+			<Parent>25B27937-41DF-DD40-BE91-8C93EAA6EF19</Parent>
+			<ParentJoint>joint_head_03</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">0 -0.75 0.35</Position>
+				<Scale type="Vector3">3.333333 3.333333 3.333333</Scale>
+				<Priority type="Enum">1</Priority>
+				<ActivateTrigger type="Link">33064F40-40F2-0255-9483-509B58BDDD85,3DF98587-4D0E-413E-82CE-969875C40FAA,:1</ActivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<StartDistance type="Float">2.5</StartDistance>
+				<ExitDistance type="Float">3</ExitDistance>
+				<CheckPhysics type="Bool">false</CheckPhysics>
+				<IsExciting type="Bool">false</IsExciting>
+				<IsCamera type="Bool">false</IsCamera>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>33064F40-40F2-0255-9483-509B58BDDD85</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:pond|level:rotate|level:lake_area|level:mushroom|level:mush|level:mush3_pos_root|level:anim|level:physical_joint3|level:natural_cave_big_mushroom_b1|behaviour_hero_lookat_target10|trigger_look_at2</Name>
+			<Lox>trigger</Lox>
+			<Parent>C767E070-4A52-48A4-6267-6299B0D442DD</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">3 3 3</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4AB75FB9-465A-F699-3B5C-C08450C6CDDF</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:pond|level:rotate|level:lake_area|level:mushroom|level:mush|level:mush4_pos_root|level:anim|level:physical_joint5|level:natural_cave_big_mushroom_a1|behaviour_hero_lookat_target11</Name>
+			<Lox>hero_lookat_target</Lox>
+			<Parent>1D1DE471-435C-18A0-26B0-A3B8AF44E04D</Parent>
+			<ParentJoint>joint_head_03</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">0 -0.75 0.35</Position>
+				<Scale type="Vector3">3.333333 3.333333 3.333333</Scale>
+				<Priority type="Enum">1</Priority>
+				<ActivateTrigger type="Link">B89295C2-4808-A495-ED76-78B0686A1DEE,3DF98587-4D0E-413E-82CE-969875C40FAA,:1</ActivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<StartDistance type="Float">2.5</StartDistance>
+				<ExitDistance type="Float">3</ExitDistance>
+				<CheckPhysics type="Bool">false</CheckPhysics>
+				<IsExciting type="Bool">false</IsExciting>
+				<IsCamera type="Bool">false</IsCamera>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B89295C2-4808-A495-ED76-78B0686A1DEE</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:pond|level:rotate|level:lake_area|level:mushroom|level:mush|level:mush4_pos_root|level:anim|level:physical_joint5|level:natural_cave_big_mushroom_a1|behaviour_hero_lookat_target11|trigger_look_at2</Name>
+			<Lox>trigger</Lox>
+			<Parent>4AB75FB9-465A-F699-3B5C-C08450C6CDDF</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">3 3 3</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B2475545-4F19-D7B1-0128-BFAFE707EA9A</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:pond|level:photospot_backgrounds|level:photospot|behaviour_hero_idle_animation_change_area_excited1</Name>
+			<Lox>joint</Lox>
+			<Parent>8DE34457-40A1-F2D5-EACA-598946CCD9BD</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.12 0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1215CB6A-48AA-0B0C-FBF7-82B4F2283DD8</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:pond|level:photospot_backgrounds|level:photospot|behaviour_hero_idle_animation_change_area_excited1|hero_idle_animation_change_area1</Name>
+			<Lox>hero_idle_animation_change_area</Lox>
+			<Parent>B2475545-4F19-D7B1-0128-BFAFE707EA9A</Parent>
+			<ParentJoint>joint_root</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">3 1.0 3</Scale>
+				<Target type="Enum">0</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">2</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Type type="Enum">7</Type>
+				<Priority type="Enum">1</Priority>
+				<EnterDelay type="Float">0</EnterDelay>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<DummyAstro type="String">astro</DummyAstro>
+				<AnimationStart type="String" />
+				<Animation type="String">idle_look_around</Animation>
+				<ActivateTrigger type="Link">9BD5B737-4098-D988-97DB-C8855FE2464F</ActivateTrigger>
+				<ActivateTriggerType type="Enum">4</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">4</DeactivateTriggerType>
+				<LookAtTarget type="Link">54461A39-4FD2-89E0-1704-A68205A89AAF</LookAtTarget>
+				<CheckDirection type="Bool">true</CheckDirection>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>54461A39-4FD2-89E0-1704-A68205A89AAF</Uuid>
+			<Name>|level:sublevel_locator_start_area|level:sublevel_locator_cave|level:pond|level:photospot_backgrounds|level:photospot|behaviour_hero_idle_animation_change_area_excited1|look_at_target_goal1</Name>
+			<Lox>joint</Lox>
+			<Parent>B2475545-4F19-D7B1-0128-BFAFE707EA9A</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/astro</Odx>
+		<Prefab>prein/prefab/behaviour_hero_idle_animation_change_area_excited</Prefab>
+		<Prefab>prein/prefab/behaviour_hero_idle_animation_change_area_swap</Prefab>
+		<Lox>hero_idle_animation_change_area</Lox>
+		<Lox>hero_lookat_target</Lox>
+		<Lox>joint</Lox>
+		<Lox>trigger</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>astro:idle_look_around</OdxAnim>
+	</References>
+</Level>

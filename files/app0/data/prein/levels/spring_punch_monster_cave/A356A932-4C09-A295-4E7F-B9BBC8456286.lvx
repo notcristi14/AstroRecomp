@@ -1,0 +1,54 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>EF9B91EF-4B55-CD08-9733-509131CA10AA</Uuid>
+			<Name>|controller_ship_offset|controller_ship|offset_pos|controller_ship_v2|sublevel_locator_hide|anim_spider_net_bg1_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>A356A932-4C09-A295-4E7F-B9BBC8456286</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0.045088 0.063412</Position>
+				<Rotation type="Quat">1.570796 0 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C792DDA7-4237-BD49-AA6A-2E9DF6D39278</Uuid>
+			<Name>|controller_ship_offset|controller_ship|offset_pos|controller_ship_v2|sublevel_locator_hide|anim_spider_net_bg1_pos|anim_spider_net_bg1_play</Name>
+			<Lox>joint</Lox>
+			<Parent>EF9B91EF-4B55-CD08-9733-509131CA10AA</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.5 0.2 0.3</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D3ED0ACC-41AF-131D-485C-5692B835F381</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B5EAB4A6-48D6-1582-8CA3-6B8E25F2AC7F</Uuid>
+			<Name>|controller_ship_offset|controller_ship|offset_pos|controller_ship_v2|sublevel_locator_hide|anim_spider_net_bg1_pos|anim_spider_net_bg1_play|spider_net_bg1</Name>
+			<Lox>bg</Lox>
+			<Parent>C792DDA7-4237-BD49-AA6A-2E9DF6D39278</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 0.807943 0</Position>
+				<Scale type="Vector3">2.25 2.25 2.25</Scale>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.667, 1.0, 1.0], "emissiveColor": [1.0, 1.0, 1.0]}]</OdxMaterial>
+				<Odx type="String">spider_net</Odx>
+				<Animation type="String">monster_cave_event_broken_net_ship_idle</Animation>
+				<HasCollision type="Bool">false</HasCollision>
+				<Sequencer type="Sequencer">[{"anim": "monster_cave_event_broken_net_ship", "link": "DE3F0CF5-493A-AE82-96AE-99A0CA417983", "delay": 0.0, "duration": 0.0}]</Sequencer>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/bg/odx/spider_net</Odx>
+		<Lox>bg</Lox>
+		<Lox>joint</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>spider_net:monster_cave_event_broken_net_ship</OdxAnim>
+		<OdxAnim>spider_net:monster_cave_event_broken_net_ship_idle</OdxAnim>
+	</References>
+</Level>

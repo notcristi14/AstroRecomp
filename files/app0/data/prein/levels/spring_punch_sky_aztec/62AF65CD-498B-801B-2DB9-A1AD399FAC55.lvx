@@ -1,0 +1,3644 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>6724358B-40AC-C957-1D6A-5993CDEE4753</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-2.596481 1.601575 -2.589646</Position>
+				<Rotation type="Quat">0 0.785398 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>450B8EAE-438A-7EB4-124B-99A67F906FFF</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|wildlife_wall5</Name>
+			<Lox>wildlife_wall</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.973439 0.256876 0.180674</Position>
+				<Rotation type="Quat">1.570796 0 2.094395 0</Rotation>
+				<Scale type="Vector3">0.12 0.12 0.12</Scale>
+				<Odx type="String">wildlife_salamander</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">false</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<WayPoints cmp="wildlife_waypoints" type="Component">
+					<WayPoints type="Link">E1AF021B-4CC9-63CC-0A7D-EE9A01033289,199E4B04-4555-8CF5-9D32-30B6C3F299D5,63C8AFCE-42AF-E692-D44B-15BE90952F63</WayPoints>
+					<WayPointDistance type="Float">3</WayPointDistance>
+					<UseInitialPosition type="Bool">true</UseInitialPosition>
+				</WayPoints>
+				<Move cmp="wildlife_move" type="Component">
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<CheckEdge type="Bool">false</CheckEdge>
+					<DirRotFilter type="Float">-1</DirRotFilter>
+					<LandMaxSpeedY type="Float">-1</LandMaxSpeedY>
+					<LandTiltAngle type="Float">-1</LandTiltAngle>
+					<WaterFloatingOffsetY type="Float">0</WaterFloatingOffsetY>
+					<Type type="Enum">0</Type>
+				</Move>
+				<LookAt cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAt>
+				<Damage cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</Damage>
+				<Pair cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</Pair>
+				<Spawn cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</Spawn>
+				<AnimationIdle1 type="String">idle</AnimationIdle1>
+				<AnimationIdle2 type="String" />
+				<AnimationIdle3 type="String" />
+				<AnimationMove1 type="String">move</AnimationMove1>
+				<AnimationMove2 type="String" />
+				<AnimationMove3 type="String" />
+				<AnimationMoveStart type="String">move_start</AnimationMoveStart>
+				<AnimationMoveStop type="String">move_end</AnimationMoveStop>
+				<AnimationRunaway type="String" />
+				<AnimationTurn180Left type="String">turn180_l</AnimationTurn180Left>
+				<AnimationTurn180Right type="String">turn180_r</AnimationTurn180Right>
+				<AnimationDamage type="String">damage_fast</AnimationDamage>
+				<AnimationSleep type="String" />
+				<AnimationWake type="String" />
+				<IdleDuration type="Float">-1</IdleDuration>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Speed type="Float">1</Speed>
+				<RunAwaySpeed type="Float">1.5</RunAwaySpeed>
+				<RunAwayDistance type="Float">3</RunAwayDistance>
+				<RunAwayDuration type="Float">0.5</RunAwayDuration>
+				<RunAwayType type="Enum">0</RunAwayType>
+				<RunAwayDuringMini type="Bool">false</RunAwayDuringMini>
+				<IdleType type="Enum">0</IdleType>
+				<EndDistance type="Float">-1</EndDistance>
+				<DoNotMoveWhenAttacked type="Bool">false</DoNotMoveWhenAttacked>
+				<MoveRateWhenAttacked type="Float">1</MoveRateWhenAttacked>
+				<ContinuousMovingOnWaypoint type="Bool">false</ContinuousMovingOnWaypoint>
+				<WaterEffect type="Bool">false</WaterEffect>
+				<WallWayPoints cmp="wildlife_waypoints" type="Component">
+					<WayPoints type="Link">82887DC3-454D-EEE6-FE79-83AA172CEC98,837C3816-4C63-B0F1-6574-27911C446807</WayPoints>
+					<WayPointDistance type="Float">3</WayPointDistance>
+					<UseInitialPosition type="Bool">true</UseInitialPosition>
+				</WallWayPoints>
+				<WallMove cmp="wildlife_wallmove" type="Component">
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<DirRotInterpCoef type="Float">-1</DirRotInterpCoef>
+					<MoveEndDistance type="Float">-1</MoveEndDistance>
+				</WallMove>
+				<AnimationWallIdle type="String">idle_wall</AnimationWallIdle>
+				<AnimationWallMove type="String">move</AnimationWallMove>
+				<AnimationWallMoveStart type="String">move_start</AnimationWallMoveStart>
+				<AnimationWallMoveStop type="String">move_end</AnimationWallMoveStop>
+				<AnimationWallTurn180Left type="String">turn180_l</AnimationWallTurn180Left>
+				<AnimationWallTurn180Right type="String">turn180_r</AnimationWallTurn180Right>
+				<AnimationWallDamage type="String">damage</AnimationWallDamage>
+				<WallIdleDuration type="Float">-1</WallIdleDuration>
+				<AnimationWallIdleStartTime type="Float">0</AnimationWallIdleStartTime>
+				<WallSpeed type="Float">1</WallSpeed>
+				<WallRunAwaySpeed type="Float">1.2</WallRunAwaySpeed>
+				<WallRunAwayDistance type="Float">1</WallRunAwayDistance>
+				<WallRunAwayDuration type="Float">0.5</WallRunAwayDuration>
+				<WallRunAwayType type="Enum">0</WallRunAwayType>
+				<WallIdleType type="Enum">0</WallIdleType>
+				<ContinuousMovingOnWallWaypoint type="Bool">false</ContinuousMovingOnWallWaypoint>
+				<SwitchGroundTypeWhenAttacked type="Bool">true</SwitchGroundTypeWhenAttacked>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7942985E-4209-BDBA-C34C-68A4E3653621</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|wildlife_wall6</Name>
+			<Lox>wildlife_wall</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.816748 0.295188 0.171414</Position>
+				<Rotation type="Quat">1.570796 0 0.523599 0</Rotation>
+				<Scale type="Vector3">0.12 0.12 0.12</Scale>
+				<Odx type="String">wildlife_salamander</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">false</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<WayPoints cmp="wildlife_waypoints" type="Component">
+					<WayPoints type="Link">6C6C6ADF-43C6-D3E3-B055-38B3092D5E0E,A292665E-46DC-8F2A-06D8-6DA4CC8C8A38,088CFF73-4E91-7533-11B1-968871AFFBA4</WayPoints>
+					<WayPointDistance type="Float">3</WayPointDistance>
+					<UseInitialPosition type="Bool">true</UseInitialPosition>
+				</WayPoints>
+				<Move cmp="wildlife_move" type="Component">
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<CheckEdge type="Bool">false</CheckEdge>
+					<DirRotFilter type="Float">-1</DirRotFilter>
+					<LandMaxSpeedY type="Float">-1</LandMaxSpeedY>
+					<LandTiltAngle type="Float">-1</LandTiltAngle>
+					<WaterFloatingOffsetY type="Float">0</WaterFloatingOffsetY>
+					<Type type="Enum">0</Type>
+				</Move>
+				<LookAt cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAt>
+				<Damage cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</Damage>
+				<Pair cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</Pair>
+				<Spawn cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</Spawn>
+				<AnimationIdle1 type="String">idle</AnimationIdle1>
+				<AnimationIdle2 type="String" />
+				<AnimationIdle3 type="String" />
+				<AnimationMove1 type="String">move</AnimationMove1>
+				<AnimationMove2 type="String" />
+				<AnimationMove3 type="String" />
+				<AnimationMoveStart type="String">move_start</AnimationMoveStart>
+				<AnimationMoveStop type="String">move_end</AnimationMoveStop>
+				<AnimationRunaway type="String" />
+				<AnimationTurn180Left type="String">turn180_l</AnimationTurn180Left>
+				<AnimationTurn180Right type="String">turn180_r</AnimationTurn180Right>
+				<AnimationDamage type="String">damage_fast</AnimationDamage>
+				<AnimationSleep type="String" />
+				<AnimationWake type="String" />
+				<IdleDuration type="Float">-1</IdleDuration>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Speed type="Float">1</Speed>
+				<RunAwaySpeed type="Float">1.5</RunAwaySpeed>
+				<RunAwayDistance type="Float">3</RunAwayDistance>
+				<RunAwayDuration type="Float">0.5</RunAwayDuration>
+				<RunAwayType type="Enum">0</RunAwayType>
+				<RunAwayDuringMini type="Bool">false</RunAwayDuringMini>
+				<IdleType type="Enum">0</IdleType>
+				<EndDistance type="Float">-1</EndDistance>
+				<DoNotMoveWhenAttacked type="Bool">false</DoNotMoveWhenAttacked>
+				<MoveRateWhenAttacked type="Float">1</MoveRateWhenAttacked>
+				<ContinuousMovingOnWaypoint type="Bool">false</ContinuousMovingOnWaypoint>
+				<WaterEffect type="Bool">false</WaterEffect>
+				<WallWayPoints cmp="wildlife_waypoints" type="Component">
+					<WayPoints type="Link">99E610AA-4D34-802A-F54B-79B9D9E61E7E,1D909A12-41E0-FD25-A71E-88AF19062AEE</WayPoints>
+					<WayPointDistance type="Float">3</WayPointDistance>
+					<UseInitialPosition type="Bool">true</UseInitialPosition>
+				</WallWayPoints>
+				<WallMove cmp="wildlife_wallmove" type="Component">
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<DirRotInterpCoef type="Float">-1</DirRotInterpCoef>
+					<MoveEndDistance type="Float">-1</MoveEndDistance>
+				</WallMove>
+				<AnimationWallIdle type="String">idle_wall</AnimationWallIdle>
+				<AnimationWallMove type="String">move</AnimationWallMove>
+				<AnimationWallMoveStart type="String">move_start</AnimationWallMoveStart>
+				<AnimationWallMoveStop type="String">move_end</AnimationWallMoveStop>
+				<AnimationWallTurn180Left type="String">turn180_l</AnimationWallTurn180Left>
+				<AnimationWallTurn180Right type="String">turn180_r</AnimationWallTurn180Right>
+				<AnimationWallDamage type="String">damage</AnimationWallDamage>
+				<WallIdleDuration type="Float">-1</WallIdleDuration>
+				<AnimationWallIdleStartTime type="Float">0</AnimationWallIdleStartTime>
+				<WallSpeed type="Float">1</WallSpeed>
+				<WallRunAwaySpeed type="Float">1.2</WallRunAwaySpeed>
+				<WallRunAwayDistance type="Float">1</WallRunAwayDistance>
+				<WallRunAwayDuration type="Float">0.5</WallRunAwayDuration>
+				<WallRunAwayType type="Enum">0</WallRunAwayType>
+				<WallIdleType type="Enum">0</WallIdleType>
+				<ContinuousMovingOnWallWaypoint type="Bool">false</ContinuousMovingOnWallWaypoint>
+				<SwitchGroundTypeWhenAttacked type="Bool">true</SwitchGroundTypeWhenAttacked>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>82887DC3-454D-EEE6-FE79-83AA172CEC98</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|joint_waypoint9</Name>
+			<Lox>joint</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.017832 0.555676 0.151545</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>837C3816-4C63-B0F1-6574-27911C446807</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|joint_waypoint</Name>
+			<Lox>joint</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.952656 -0.068594 0.206037</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>99E610AA-4D34-802A-F54B-79B9D9E61E7E</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|joint_waypoint8</Name>
+			<Lox>joint</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<Position type="Vector3">0.940478 -0.035147 0.227452</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1D909A12-41E0-FD25-A71E-88AF19062AEE</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|joint_waypoint18</Name>
+			<Lox>joint</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<Position type="Vector3">0.971074 0.572266 0.209023</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E1AF021B-4CC9-63CC-0A7D-EE9A01033289</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|joint2</Name>
+			<Lox>joint</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.682676 -0.626255 1.730503</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>199E4B04-4555-8CF5-9D32-30B6C3F299D5</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|joint26</Name>
+			<Lox>joint</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.322342 -0.626255 1.045681</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>63C8AFCE-42AF-E692-D44B-15BE90952F63</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|joint27</Name>
+			<Lox>joint</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.919413 -0.626255 0.94855</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6C6C6ADF-43C6-D3E3-B055-38B3092D5E0E</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|joint28</Name>
+			<Lox>joint</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<Position type="Vector3">0.73123 -0.626255 1.730503</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A292665E-46DC-8F2A-06D8-6DA4CC8C8A38</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|joint29</Name>
+			<Lox>joint</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<Position type="Vector3">0.475157 -0.626255 0.714222</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>088CFF73-4E91-7533-11B1-968871AFFBA4</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|salamander2|joint30</Name>
+			<Lox>joint</Lox>
+			<Parent>6724358B-40AC-C957-1D6A-5993CDEE4753</Parent>
+			<Attributes>
+				<Position type="Vector3">0.23342 -0.626255 1.414937</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E44ED7C0-40EB-9F99-2B02-31A955D90B21</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|platformer_camera_2d3</Name>
+			<Lox>platformer_camera_2d</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.13005 1.921008 -0.137573</Position>
+				<Rotation type="Quat">0 3.92699 0 0</Rotation>
+				<Scale type="Vector3">3.0 2.0 0.7</Scale>
+				<Shape type="Enum">0</Shape>
+				<Target type="Enum">0</Target>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<TargetType type="Enum">0</TargetType>
+				<Activated type="Bool">true</Activated>
+				<Priority type="Int">0</Priority>
+				<DeactivateIfActivateTriggerIsNotTriggering type="Bool">false</DeactivateIfActivateTriggerIsNotTriggering>
+				<TransitionFilter type="Float">0.98</TransitionFilter>
+				<NearClip type="Float">-1</NearClip>
+				<FarClip type="Float">-1</FarClip>
+				<FovNear type="Float">60</FovNear>
+				<FovFar type="Float">50</FovFar>
+				<OffsetNear type="Vector3">0 0.28 0</OffsetNear>
+				<OffsetFar type="Vector3">0 0.5 0</OffsetFar>
+				<RadiusNear type="Float">0.8</RadiusNear>
+				<RadiusFar type="Float">2</RadiusFar>
+				<RadiusExtraMax type="Float">1</RadiusExtraMax>
+				<PitchMin type="Float">-40</PitchMin>
+				<PitchMax type="Float">80</PitchMax>
+				<TargetPitch type="Bool">true</TargetPitch>
+				<TargetPitchAngle type="Float">20</TargetPitchAngle>
+				<TargetPitchDuration type="Float">2</TargetPitchDuration>
+				<YawSpeed type="Float">90</YawSpeed>
+				<PitchSpeed type="Float">80</PitchSpeed>
+				<PositionFilterXZ type="Float">0.85</PositionFilterXZ>
+				<PositionFilterY type="Float">0.95</PositionFilterY>
+				<RotationFilter type="Float">0.86</RotationFilter>
+				<RotationByMove type="Bool">true</RotationByMove>
+				<RotationSpeedByMove type="Float">60</RotationSpeedByMove>
+				<RotationFilterByMove type="Float">0.8</RotationFilterByMove>
+				<DistanceControlType type="Enum">0</DistanceControlType>
+				<TargetPitchType type="Enum">0</TargetPitchType>
+				<TargetDirectionDuration type="Float">1</TargetDirectionDuration>
+				<TargetDirectionType type="Enum">0</TargetDirectionType>
+				<TargetPositionDuration type="Float">1</TargetPositionDuration>
+				<IsTargetPositionBlendCancelable type="Bool">false</IsTargetPositionBlendCancelable>
+				<YawLimit type="Bool">false</YawLimit>
+				<YawLimitMin type="Float">-90</YawLimitMin>
+				<YawLimitMax type="Float">90</YawLimitMax>
+				<YawRange type="Float">150</YawRange>
+				<YawLimitCancelable type="Bool">false</YawLimitCancelable>
+				<YawLimitRestartTrigger type="Enum">0</YawLimitRestartTrigger>
+				<YawLimitRestartDelay type="Float">1</YawLimitRestartDelay>
+				<PitchLimit type="Bool">false</PitchLimit>
+				<Is2D type="Bool">true</Is2D>
+				<Duration2D type="Float">2</Duration2D>
+				<IsSlider type="Bool">false</IsSlider>
+				<RotateByPlatform type="Bool">false</RotateByPlatform>
+				<RotateByObject type="Bool">false</RotateByObject>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4C12A212-461A-6E13-CAD1-3FB88A68EC0B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|platformer_camera_3d2</Name>
+			<Lox>platformer_camera_3d</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.438197 1.921008 -1.44572</Position>
+				<Rotation type="Quat">0 0.785398 0 0</Rotation>
+				<Scale type="Vector3">3.0 2.0 3.0</Scale>
+				<Shape type="Enum">0</Shape>
+				<Target type="Enum">0</Target>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<TargetType type="Enum">0</TargetType>
+				<DeactivateTrigger type="Link">6F8D4B7F-4979-51B8-5A53-4194572612BB</DeactivateTrigger>
+				<Activated type="Bool">true</Activated>
+				<Priority type="Int">0</Priority>
+				<DeactivateIfActivateTriggerIsNotTriggering type="Bool">false</DeactivateIfActivateTriggerIsNotTriggering>
+				<TransitionFilter type="Float">0.98</TransitionFilter>
+				<NearClip type="Float">-1</NearClip>
+				<FarClip type="Float">-1</FarClip>
+				<FovNear type="Float">60</FovNear>
+				<FovFar type="Float">50</FovFar>
+				<OffsetNear type="Vector3">0 0.28 0</OffsetNear>
+				<OffsetFar type="Vector3">0 0.5 0</OffsetFar>
+				<RadiusNear type="Float">0.8</RadiusNear>
+				<RadiusFar type="Float">2</RadiusFar>
+				<RadiusExtraMax type="Float">1</RadiusExtraMax>
+				<PitchMin type="Float">-40</PitchMin>
+				<PitchMax type="Float">80</PitchMax>
+				<TargetPitch type="Bool">true</TargetPitch>
+				<TargetPitchAngle type="Float">20</TargetPitchAngle>
+				<TargetPitchDuration type="Float">2</TargetPitchDuration>
+				<YawSpeed type="Float">90</YawSpeed>
+				<PitchSpeed type="Float">80</PitchSpeed>
+				<PositionFilterXZ type="Float">0.85</PositionFilterXZ>
+				<PositionFilterY type="Float">0.95</PositionFilterY>
+				<RotationFilter type="Float">0.86</RotationFilter>
+				<RotationByMove type="Bool">false</RotationByMove>
+				<RotationSpeedByMove type="Float">60</RotationSpeedByMove>
+				<RotationFilterByMove type="Float">0.8</RotationFilterByMove>
+				<DistanceControlType type="Enum">0</DistanceControlType>
+				<TargetPitchType type="Enum">0</TargetPitchType>
+				<TargetDirectionDuration type="Float">1</TargetDirectionDuration>
+				<TargetDirectionType type="Enum">0</TargetDirectionType>
+				<TargetPositionDuration type="Float">1</TargetPositionDuration>
+				<IsTargetPositionBlendCancelable type="Bool">false</IsTargetPositionBlendCancelable>
+				<YawLimit type="Bool">true</YawLimit>
+				<YawLimitMin type="Float">0</YawLimitMin>
+				<YawLimitMax type="Float">0</YawLimitMax>
+				<YawRange type="Float">360</YawRange>
+				<YawLimitCancelable type="Bool">false</YawLimitCancelable>
+				<YawLimitRestartTrigger type="Enum">0</YawLimitRestartTrigger>
+				<YawLimitRestartDelay type="Float">1</YawLimitRestartDelay>
+				<PitchLimit type="Bool">false</PitchLimit>
+				<Is2D type="Bool">false</Is2D>
+				<Duration2D type="Float">2</Duration2D>
+				<IsSlider type="Bool">false</IsSlider>
+				<RotateByPlatform type="Bool">false</RotateByPlatform>
+				<RotateByObject type="Bool">false</RotateByObject>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9EE10D61-492D-4794-55BC-E49C589E4A00</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|platformer_camera2</Name>
+			<Lox>platformer_camera</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.438197 1.921008 -1.44572</Position>
+				<Rotation type="Quat">0 0.785398 0 0</Rotation>
+				<Scale type="Vector3">3.0 2.0 3.0</Scale>
+				<Shape type="Enum">0</Shape>
+				<Target type="Enum">0</Target>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<TargetType type="Enum">0</TargetType>
+				<ActivateTrigger type="Link">6F8D4B7F-4979-51B8-5A53-4194572612BB</ActivateTrigger>
+				<Activated type="Bool">false</Activated>
+				<Priority type="Int">0</Priority>
+				<DeactivateIfActivateTriggerIsNotTriggering type="Bool">false</DeactivateIfActivateTriggerIsNotTriggering>
+				<TransitionFilter type="Float">0.98</TransitionFilter>
+				<NearClip type="Float">-1</NearClip>
+				<FarClip type="Float">-1</FarClip>
+				<FovNear type="Float">60</FovNear>
+				<FovFar type="Float">50</FovFar>
+				<OffsetNear type="Vector3">0 0.28 0</OffsetNear>
+				<OffsetFar type="Vector3">0 0.5 0</OffsetFar>
+				<RadiusNear type="Float">0.8</RadiusNear>
+				<RadiusFar type="Float">2</RadiusFar>
+				<RadiusExtraMax type="Float">1</RadiusExtraMax>
+				<PitchMin type="Float">-40</PitchMin>
+				<PitchMax type="Float">80</PitchMax>
+				<TargetPitch type="Bool">true</TargetPitch>
+				<TargetPitchAngle type="Float">15</TargetPitchAngle>
+				<TargetPitchDuration type="Float">2</TargetPitchDuration>
+				<YawSpeed type="Float">90</YawSpeed>
+				<PitchSpeed type="Float">80</PitchSpeed>
+				<PositionFilterXZ type="Float">0.85</PositionFilterXZ>
+				<PositionFilterY type="Float">0.85</PositionFilterY>
+				<RotationFilter type="Float">0.86</RotationFilter>
+				<RotationByMove type="Bool">true</RotationByMove>
+				<RotationSpeedByMove type="Float">60</RotationSpeedByMove>
+				<RotationFilterByMove type="Float">0.8</RotationFilterByMove>
+				<DistanceControlType type="Enum">0</DistanceControlType>
+				<TargetPitchType type="Enum">0</TargetPitchType>
+				<TargetDirectionDuration type="Float">1</TargetDirectionDuration>
+				<TargetDirectionType type="Enum">0</TargetDirectionType>
+				<TargetPositionDuration type="Float">1</TargetPositionDuration>
+				<IsTargetPositionBlendCancelable type="Bool">false</IsTargetPositionBlendCancelable>
+				<YawLimit type="Bool">true</YawLimit>
+				<YawLimitMin type="Float">0</YawLimitMin>
+				<YawLimitMax type="Float">0</YawLimitMax>
+				<YawRange type="Float">360</YawRange>
+				<YawLimitCancelable type="Bool">false</YawLimitCancelable>
+				<YawLimitRestartTrigger type="Enum">0</YawLimitRestartTrigger>
+				<YawLimitRestartDelay type="Float">1</YawLimitRestartDelay>
+				<PitchLimit type="Bool">false</PitchLimit>
+				<Is2D type="Bool">false</Is2D>
+				<Duration2D type="Float">2</Duration2D>
+				<IsSlider type="Bool">false</IsSlider>
+				<RotateByPlatform type="Bool">false</RotateByPlatform>
+				<RotateByObject type="Bool">false</RotateByObject>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0E2CE9A5-428C-407F-C413-0A809217E02B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|platformer_camera_2d21</Name>
+			<Lox>platformer_camera_2d</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.633139 1.921008 -3.49179</Position>
+				<Rotation type="Quat">0 2.44346 0 0</Rotation>
+				<Scale type="Vector3">1.432279 2.0 0.987138</Scale>
+				<Shape type="Enum">0</Shape>
+				<Target type="Enum">0</Target>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<TargetType type="Enum">0</TargetType>
+				<Activated type="Bool">true</Activated>
+				<Priority type="Int">1</Priority>
+				<DeactivateIfActivateTriggerIsNotTriggering type="Bool">false</DeactivateIfActivateTriggerIsNotTriggering>
+				<TransitionFilter type="Float">0.98</TransitionFilter>
+				<NearClip type="Float">-1</NearClip>
+				<FarClip type="Float">-1</FarClip>
+				<FovNear type="Float">60</FovNear>
+				<FovFar type="Float">50</FovFar>
+				<OffsetNear type="Vector3">0 0.28 0</OffsetNear>
+				<OffsetFar type="Vector3">0 0.5 0</OffsetFar>
+				<RadiusNear type="Float">0.5</RadiusNear>
+				<RadiusFar type="Float">1.5</RadiusFar>
+				<RadiusExtraMax type="Float">1</RadiusExtraMax>
+				<PitchMin type="Float">-40</PitchMin>
+				<PitchMax type="Float">80</PitchMax>
+				<TargetPitch type="Bool">true</TargetPitch>
+				<TargetPitchAngle type="Float">15</TargetPitchAngle>
+				<TargetPitchDuration type="Float">2</TargetPitchDuration>
+				<YawSpeed type="Float">90</YawSpeed>
+				<PitchSpeed type="Float">80</PitchSpeed>
+				<PositionFilterXZ type="Float">0.85</PositionFilterXZ>
+				<PositionFilterY type="Float">0.95</PositionFilterY>
+				<RotationFilter type="Float">0.86</RotationFilter>
+				<RotationByMove type="Bool">true</RotationByMove>
+				<RotationSpeedByMove type="Float">60</RotationSpeedByMove>
+				<RotationFilterByMove type="Float">0.8</RotationFilterByMove>
+				<DistanceControlType type="Enum">0</DistanceControlType>
+				<TargetPitchType type="Enum">0</TargetPitchType>
+				<TargetDirectionDuration type="Float">1</TargetDirectionDuration>
+				<TargetDirectionType type="Enum">0</TargetDirectionType>
+				<TargetPositionDuration type="Float">1</TargetPositionDuration>
+				<IsTargetPositionBlendCancelable type="Bool">false</IsTargetPositionBlendCancelable>
+				<YawLimit type="Bool">false</YawLimit>
+				<YawLimitMin type="Float">-90</YawLimitMin>
+				<YawLimitMax type="Float">90</YawLimitMax>
+				<YawRange type="Float">100</YawRange>
+				<YawLimitCancelable type="Bool">false</YawLimitCancelable>
+				<YawLimitRestartTrigger type="Enum">0</YawLimitRestartTrigger>
+				<YawLimitRestartDelay type="Float">1</YawLimitRestartDelay>
+				<PitchLimit type="Bool">false</PitchLimit>
+				<Is2D type="Bool">true</Is2D>
+				<Duration2D type="Float">2</Duration2D>
+				<IsSlider type="Bool">false</IsSlider>
+				<RotateByPlatform type="Bool">false</RotateByPlatform>
+				<RotateByObject type="Bool">false</RotateByObject>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5A52E486-4C5B-56F3-5F26-8DBA772E3843</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|platformer_camera_3d</Name>
+			<Lox>platformer_camera_3d</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">2.317827 2.621008 -4.0469</Position>
+				<Rotation type="Quat">0 -0.349066 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Shape type="Enum">0</Shape>
+				<Target type="Enum">0</Target>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<TargetType type="Enum">0</TargetType>
+				<Activated type="Bool">true</Activated>
+				<Priority type="Int">0</Priority>
+				<DeactivateIfActivateTriggerIsNotTriggering type="Bool">false</DeactivateIfActivateTriggerIsNotTriggering>
+				<TransitionFilter type="Float">0.98</TransitionFilter>
+				<NearClip type="Float">-1</NearClip>
+				<FarClip type="Float">-1</FarClip>
+				<FovNear type="Float">60</FovNear>
+				<FovFar type="Float">50</FovFar>
+				<OffsetNear type="Vector3">0 0.28 0</OffsetNear>
+				<OffsetFar type="Vector3">0 0.5 0</OffsetFar>
+				<RadiusNear type="Float">0.4</RadiusNear>
+				<RadiusFar type="Float">1.5</RadiusFar>
+				<RadiusExtraMax type="Float">1</RadiusExtraMax>
+				<PitchMin type="Float">-40</PitchMin>
+				<PitchMax type="Float">80</PitchMax>
+				<TargetPitch type="Bool">true</TargetPitch>
+				<TargetPitchAngle type="Float">5</TargetPitchAngle>
+				<TargetPitchDuration type="Float">2</TargetPitchDuration>
+				<YawSpeed type="Float">90</YawSpeed>
+				<PitchSpeed type="Float">80</PitchSpeed>
+				<PositionFilterXZ type="Float">0.85</PositionFilterXZ>
+				<PositionFilterY type="Float">0.95</PositionFilterY>
+				<RotationFilter type="Float">0.86</RotationFilter>
+				<RotationByMove type="Bool">true</RotationByMove>
+				<RotationSpeedByMove type="Float">60</RotationSpeedByMove>
+				<RotationFilterByMove type="Float">0.8</RotationFilterByMove>
+				<DistanceControlType type="Enum">0</DistanceControlType>
+				<TargetPitchType type="Enum">0</TargetPitchType>
+				<TargetDirectionDuration type="Float">1</TargetDirectionDuration>
+				<TargetDirectionType type="Enum">0</TargetDirectionType>
+				<TargetPositionDuration type="Float">1</TargetPositionDuration>
+				<IsTargetPositionBlendCancelable type="Bool">false</IsTargetPositionBlendCancelable>
+				<YawLimit type="Bool">true</YawLimit>
+				<YawLimitMin type="Float">0</YawLimitMin>
+				<YawLimitMax type="Float">0</YawLimitMax>
+				<YawRange type="Float">360</YawRange>
+				<YawLimitCancelable type="Bool">false</YawLimitCancelable>
+				<YawLimitRestartTrigger type="Enum">0</YawLimitRestartTrigger>
+				<YawLimitRestartDelay type="Float">1</YawLimitRestartDelay>
+				<PitchLimit type="Bool">false</PitchLimit>
+				<Is2D type="Bool">false</Is2D>
+				<Duration2D type="Float">2</Duration2D>
+				<IsSlider type="Bool">false</IsSlider>
+				<RotateByPlatform type="Bool">false</RotateByPlatform>
+				<RotateByObject type="Bool">false</RotateByObject>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>CE6C7F97-49F7-B361-88B7-D7A7B0E7E72C</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|coin_set</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.052275 1.627052 -2.871411</Position>
+				<Rotation type="Quat">0 -0.698132 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>23CA1D0A-48FD-4819-9FDD-6B869D148562</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|coin_set|coin_big2</Name>
+			<Lox>coin_big</Lox>
+			<Parent>CE6C7F97-49F7-B361-88B7-D7A7B0E7E72C</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0.0 0.8 -0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Odx type="String">coin_big</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">6F8D4B7F-4979-51B8-5A53-4194572612BB</SpawnTrigger>
+				<SpawnDelay type="Float">0.6</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">0.2</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>54A48579-4259-F18C-B44A-2FB2F0F44FBE</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|coin_set|coin1</Name>
+			<Lox>coin</Lox>
+			<Parent>CE6C7F97-49F7-B361-88B7-D7A7B0E7E72C</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.0 0 0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">coin</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">6F8D4B7F-4979-51B8-5A53-4194572612BB</SpawnTrigger>
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">0.2</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0D160C17-493F-A073-DC38-8A88DBB3A00B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|coin_set|coin251</Name>
+			<Lox>coin</Lox>
+			<Parent>CE6C7F97-49F7-B361-88B7-D7A7B0E7E72C</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.0 0.25 -0.0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">coin</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">6F8D4B7F-4979-51B8-5A53-4194572612BB</SpawnTrigger>
+				<SpawnDelay type="Float">0.2</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">0.2</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>30958BF4-4C8B-ACD0-350D-4ABC4DB5E323</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|coin_set|coin252</Name>
+			<Lox>coin</Lox>
+			<Parent>CE6C7F97-49F7-B361-88B7-D7A7B0E7E72C</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.0 0.5 -0.0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">coin</Odx>
+				<SpawnType type="Enum">1</SpawnType>
+				<SpawnTrigger type="Link">6F8D4B7F-4979-51B8-5A53-4194572612BB</SpawnTrigger>
+				<SpawnDelay type="Float">0.4</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetRadius type="Float">0.2</GetRadius>
+				<IsSpawnFromTrigger type="Bool">false</IsSpawnFromTrigger>
+				<SpawnFromTriggerOffsetPos type="Vector3">0 0 0</SpawnFromTriggerOffsetPos>
+				<UseMayaRotation type="Bool">false</UseMayaRotation>
+				<EnableDecalShadow type="Bool">false</EnableDecalShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BA8A51EA-4E88-BA67-2FA9-3DAE390EDC3A</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|checkpoint6</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Prefab>
+				<Belongs>checkpoint</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>BA8A51EA-4E88-BA67-2FA9-3DAE390EDC3A</RootUuid>
+				<CreateTime>1670384083.9911964</CreateTime>
+				<Source>038173F6-4621-350A-2A8E-548A03EFC4C6</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">-0.145052 1.11 -0.112873</Position>
+				<Rotation type="Quat">0 0.785398 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>37185217-4974-E246-E663-AFA6485ACD6B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|checkpoint6|respawn_marker5</Name>
+			<Lox>respawn_marker</Lox>
+			<Parent>BA8A51EA-4E88-BA67-2FA9-3DAE390EDC3A</Parent>
+			<Prefab>
+				<Belongs>checkpoint</Belongs>
+				<RootUuid>BA8A51EA-4E88-BA67-2FA9-3DAE390EDC3A</RootUuid>
+				<CreateTime>1670384083.9911964</CreateTime>
+				<Source>845DFA9E-4F01-1A67-D0B7-9C9329DB00CF</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">1.25 0.015179 -0.0</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Odx type="String">respawn_marker</Odx>
+				<BossMidCheckpoint type="Bool">false</BossMidCheckpoint>
+				<Locator type="Link">D4CD2B6B-4F46-4013-F05D-C989E7B3C914</Locator>
+				<Trigger type="Link">0861EC45-4ADD-FB5F-621C-258EBA512F8D</Trigger>
+				<TriggerType type="Enum">1</TriggerType>
+				<Invisible type="Bool">false</Invisible>
+				<BossMode type="Bool">false</BossMode>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>14DD45FD-4070-2F86-13F4-09A515739961</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|checkpoint6|respawn_marker5|scifi_metal_baseblock_cylinderflat8</Name>
+			<Lox>bg</Lox>
+			<Parent>37185217-4974-E246-E663-AFA6485ACD6B</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 -0.0415 0</Position>
+				<Scale type="Vector3">0.276717 0.276717 0.276717</Scale>
+				<Odx type="String">scifi_metal_baseblock_cylinderflat</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0861EC45-4ADD-FB5F-621C-258EBA512F8D</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|checkpoint6|trigger11</Name>
+			<Lox>trigger</Lox>
+			<Parent>BA8A51EA-4E88-BA67-2FA9-3DAE390EDC3A</Parent>
+			<Prefab>
+				<Belongs>checkpoint</Belongs>
+				<RootUuid>BA8A51EA-4E88-BA67-2FA9-3DAE390EDC3A</RootUuid>
+				<CreateTime>1670384083.9911964</CreateTime>
+				<Source>3A2E9A2C-42AE-2F2B-0160-5895928B5F4E</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0.0 0.45 -0.0</Position>
+				<Scale type="Vector3">3 1 0.7</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D4019E0C-4D9F-1E7F-8E4E-AF8F1518CEC5</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|checkpoint6|debug_move_locator10</Name>
+			<Lox>debug_move_locator</Lox>
+			<Parent>BA8A51EA-4E88-BA67-2FA9-3DAE390EDC3A</Parent>
+			<Prefab>
+				<Belongs>checkpoint</Belongs>
+				<RootUuid>BA8A51EA-4E88-BA67-2FA9-3DAE390EDC3A</RootUuid>
+				<CreateTime>1670384083.9911964</CreateTime>
+				<Source>A7BB434A-49C5-6271-8531-339FE6C6D71B</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D4CD2B6B-4F46-4013-F05D-C989E7B3C914</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|checkpoint6|respawn_locator</Name>
+			<Lox>joint</Lox>
+			<Parent>BA8A51EA-4E88-BA67-2FA9-3DAE390EDC3A</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.53033 0.05 0.035355</Position>
+				<Rotation type="Quat">0 -0.436332 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9DB708B8-4167-5407-9EAE-0CB04AA7BA56</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|checkpoint5</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Prefab>
+				<Belongs>checkpoint</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>9DB708B8-4167-5407-9EAE-0CB04AA7BA56</RootUuid>
+				<CreateTime>1670384083.9911964</CreateTime>
+				<Source>038173F6-4621-350A-2A8E-548A03EFC4C6</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">-0.758997 1.85 -3.194696</Position>
+				<Rotation type="Quat">0 -0.698132 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>089C7835-4A07-676B-FBD2-E8A738A23A95</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|checkpoint5|respawn_marker5</Name>
+			<Lox>respawn_marker</Lox>
+			<Parent>9DB708B8-4167-5407-9EAE-0CB04AA7BA56</Parent>
+			<Prefab>
+				<Belongs>checkpoint</Belongs>
+				<RootUuid>9DB708B8-4167-5407-9EAE-0CB04AA7BA56</RootUuid>
+				<CreateTime>1670384083.9911964</CreateTime>
+				<Source>845DFA9E-4F01-1A67-D0B7-9C9329DB00CF</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.610415 0.025252 -0.140254</Position>
+				<Rotation type="Quat">0 1.047197 0 0</Rotation>
+				<Odx type="String">respawn_marker</Odx>
+				<BossMidCheckpoint type="Bool">false</BossMidCheckpoint>
+				<Locator type="Link">9DB708B8-4167-5407-9EAE-0CB04AA7BA56</Locator>
+				<Trigger type="Link">137F5817-40B1-5111-5812-3880830D6373</Trigger>
+				<TriggerType type="Enum">1</TriggerType>
+				<Invisible type="Bool">false</Invisible>
+				<BossMode type="Bool">false</BossMode>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BA165962-47C8-D424-E645-FF8FC53AEC2B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|checkpoint5|respawn_marker5|scifi_metal_baseblock_cylinderflat7</Name>
+			<Lox>bg</Lox>
+			<Parent>089C7835-4A07-676B-FBD2-E8A738A23A95</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.0415 0.0</Position>
+				<Scale type="Vector3">0.276717 0.276717 0.276717</Scale>
+				<Odx type="String">scifi_metal_baseblock_cylinderflat</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>137F5817-40B1-5111-5812-3880830D6373</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|checkpoint5|trigger11</Name>
+			<Lox>trigger</Lox>
+			<Parent>9DB708B8-4167-5407-9EAE-0CB04AA7BA56</Parent>
+			<Prefab>
+				<Belongs>checkpoint</Belongs>
+				<RootUuid>9DB708B8-4167-5407-9EAE-0CB04AA7BA56</RootUuid>
+				<CreateTime>1670384083.9911964</CreateTime>
+				<Source>3A2E9A2C-42AE-2F2B-0160-5895928B5F4E</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0.0 0.45 -0.35</Position>
+				<Scale type="Vector3">1.8 1 1</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5D536E87-4B63-5C68-3232-B9A637F9142E</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|checkpoint5|debug_move_locator10</Name>
+			<Lox>debug_move_locator</Lox>
+			<Parent>9DB708B8-4167-5407-9EAE-0CB04AA7BA56</Parent>
+			<Prefab>
+				<Belongs>checkpoint</Belongs>
+				<RootUuid>9DB708B8-4167-5407-9EAE-0CB04AA7BA56</RootUuid>
+				<CreateTime>1670384083.9911964</CreateTime>
+				<Source>A7BB434A-49C5-6271-8531-339FE6C6D71B</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7205BAB4-4A3C-A414-BFAB-54914102D12E</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|enemy_set_1</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-2.103007 0.981008 -2.035438</Position>
+				<Rotation type="Quat">0 0.785398 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6F8D4B7F-4979-51B8-5A53-4194572612BB</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|enemy_set_1|enemy_matryoshka</Name>
+			<Lox>enemy_matryoshka</Lox>
+			<Parent>7205BAB4-4A3C-A414-BFAB-54914102D12E</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.0 0.0 -0.3</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">enemy_matryoshka_01_art</Odx>
+				<UseQuickSpawn type="Bool">true</UseQuickSpawn>
+				<SpawnTrigger type="Link">629CD6F9-4D4D-1143-BD0D-25AABEC42649</SpawnTrigger>
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<UseSpawnJump type="Bool">false</UseSpawnJump>
+				<SpawnJumpHeight type="Float">0.5</SpawnJumpHeight>
+				<ChaseArea type="Link">9976A0BA-4230-6032-3396-A6A26D796554</ChaseArea>
+				<ChaseStartTrigger type="Link">9976A0BA-4230-6032-3396-A6A26D796554</ChaseStartTrigger>
+				<ChaseStartDelay type="Float">0</ChaseStartDelay>
+				<NumberOfLayers type="Int">3</NumberOfLayers>
+				<ShellHp type="Float">-1</ShellHp>
+				<InnerChangeMode type="Enum">0</InnerChangeMode>
+				<IsDebug type="Bool">false</IsDebug>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A461A0C6-4BC2-F757-1BA4-5A850D9E246C</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|enemy_set_1|delay_trigger_matryoshka_dead</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>7205BAB4-4A3C-A414-BFAB-54914102D12E</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0 -0.3</Position>
+				<Rotation type="Quat">0 -1.134464 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Trigger type="Link">6F8D4B7F-4979-51B8-5A53-4194572612BB</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9976A0BA-4230-6032-3396-A6A26D796554</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|enemy_set_1|chase_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>7205BAB4-4A3C-A414-BFAB-54914102D12E</Parent>
+			<Attributes>
+				<Position type="Vector3">0.08239 0.146044 0.862638</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">3.0 1.0 3.0</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>629CD6F9-4D4D-1143-BD0D-25AABEC42649</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|enemy_set_1|spawn_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>7205BAB4-4A3C-A414-BFAB-54914102D12E</Parent>
+			<Attributes>
+				<Position type="Vector3">-2.381218 0.65 4.92439</Position>
+				<Rotation type="Quat">0 -0.523599 0 0</Rotation>
+				<Scale type="Vector3">7.555365 2.814706 3.087763</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5F8A5AC3-4B71-A932-B7AF-9F9CF341578B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|enemy_set_2</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">1.126945 2.228508 -5.608995</Position>
+				<Rotation type="Quat">0 -0.349066 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F743520F-4E20-FFD6-6C42-FCB1395BDF13</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|enemy_set_2|delay_trigger_defeat</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>5F8A5AC3-4B71-A932-B7AF-9F9CF341578B</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Trigger type="Link">0798B70C-41D8-43BE-CBA9-4C929B412D31,7726E86D-43C5-C445-8A1D-B38032F3375F</Trigger>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>83EEECA5-48D4-CAB0-2BCF-168270612AE1</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|enemy_set_2|chase_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>5F8A5AC3-4B71-A932-B7AF-9F9CF341578B</Parent>
+			<Attributes>
+				<Position type="Vector3">0.120325 0.65 1.156771</Position>
+				<Rotation type="Quat">0 -0.349066 0 0</Rotation>
+				<Scale type="Vector3">3.2 2 3.5</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0798B70C-41D8-43BE-CBA9-4C929B412D31</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|enemy_set_2|enemy_spiky15</Name>
+			<Lox>enemy_spiky</Lox>
+			<Parent>5F8A5AC3-4B71-A932-B7AF-9F9CF341578B</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.4 0 0.15</Position>
+				<Scale type="Vector3">1.2 1.2 1.2</Scale>
+				<Odx type="String">enemy_spiky</Odx>
+				<ModeType type="Enum">0</ModeType>
+				<IdleType type="Enum">1</IdleType>
+				<StaticIdleAnim type="String" />
+				<StaticIdleAnimStartTime type="Float">0</StaticIdleAnimStartTime>
+				<SpawnJumpDelay type="Float">0</SpawnJumpDelay>
+				<SpawnJumpHeight type="Float">0.5</SpawnJumpHeight>
+				<SpawnJumpLookAt type="Bool">false</SpawnJumpLookAt>
+				<ChaseArea type="Link">83EEECA5-48D4-CAB0-2BCF-168270612AE1</ChaseArea>
+				<ChaseStartTrigger type="Link">83EEECA5-48D4-CAB0-2BCF-168270612AE1</ChaseStartTrigger>
+				<ChaseStartDelay type="Float">0</ChaseStartDelay>
+				<Is2DMode type="Bool">false</Is2DMode>
+				<AttachModel1 type="String" />
+				<AttachNode1 type="String" />
+				<AttachModel2 type="String" />
+				<AttachNode2 type="String" />
+				<NoCoin type="Bool">false</NoCoin>
+				<StayBeforeSpawn type="Bool">false</StayBeforeSpawn>
+				<IgnoreChaseDistance type="Bool">false</IgnoreChaseDistance>
+				<UseFarMode type="Bool">false</UseFarMode>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7726E86D-43C5-C445-8A1D-B38032F3375F</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|enemy_set_2|enemy_spiky16</Name>
+			<Lox>enemy_spiky</Lox>
+			<Parent>5F8A5AC3-4B71-A932-B7AF-9F9CF341578B</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.3 0 0.15</Position>
+				<Scale type="Vector3">1.2 1.2 1.2</Scale>
+				<Odx type="String">enemy_spiky</Odx>
+				<ModeType type="Enum">0</ModeType>
+				<IdleType type="Enum">1</IdleType>
+				<StaticIdleAnim type="String" />
+				<StaticIdleAnimStartTime type="Float">0</StaticIdleAnimStartTime>
+				<SpawnJumpDelay type="Float">0</SpawnJumpDelay>
+				<SpawnJumpHeight type="Float">0.5</SpawnJumpHeight>
+				<SpawnJumpLookAt type="Bool">false</SpawnJumpLookAt>
+				<ChaseArea type="Link">83EEECA5-48D4-CAB0-2BCF-168270612AE1</ChaseArea>
+				<ChaseStartTrigger type="Link">83EEECA5-48D4-CAB0-2BCF-168270612AE1</ChaseStartTrigger>
+				<ChaseStartDelay type="Float">0.4</ChaseStartDelay>
+				<Is2DMode type="Bool">false</Is2DMode>
+				<AttachModel1 type="String" />
+				<AttachNode1 type="String" />
+				<AttachModel2 type="String" />
+				<AttachNode2 type="String" />
+				<NoCoin type="Bool">false</NoCoin>
+				<StayBeforeSpawn type="Bool">false</StayBeforeSpawn>
+				<IgnoreChaseDistance type="Bool">false</IgnoreChaseDistance>
+				<UseFarMode type="Bool">false</UseFarMode>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>35ECC071-4C90-F764-778A-0A9C5CDE20E8</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_7</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">1.541509 3.458038 -5.618892</Position>
+				<Rotation type="Quat">0 -0.261799 0 0</Rotation>
+				<Scale type="Vector3">0.6 0.6 0.6</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0FA2EABE-4CD0-4A0A-B261-67AE0DB0E6FB</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_7|ninja_torch1</Name>
+			<Lox>breakable_object</Lox>
+			<Parent>35ECC071-4C90-F764-778A-0A9C5CDE20E8</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Odx type="String">aztek_torch</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String" />
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">2</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">false</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">true</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">true</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">false</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">false</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">false</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">false</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">false</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">true</IsBreakableByDropAttack>
+				<BreakTrigger type="Link">217F9812-493C-9A4F-F5C4-A4B9656F194A</BreakTrigger>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakDirection type="Link">5A01CD33-418A-B533-6616-D9BA1C2F69EF</BreakDirection>
+				<BreakForce type="Float">500</BreakForce>
+				<BreakRandomForce type="Float">80</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">60</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">2</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpBoosterHitLargeAttack type="Bool">false</PowerUpBoosterHitLargeAttack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<OverrdeInertiaRadius type="Float">0</OverrdeInertiaRadius>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<PlayHapticsAlways type="Bool">false</PlayHapticsAlways>
+				<DoNotPlayHapticsWhenBrokenByTrigger type="Bool">false</DoNotPlayHapticsWhenBrokenByTrigger>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2B783D97-4BB8-E906-7367-E290A871FE44</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_7|hero_stopper_set</Name>
+			<Lox>joint</Lox>
+			<Parent>35ECC071-4C90-F764-778A-0A9C5CDE20E8</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.1 0</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">1.666667 1.666667 1.666667</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8DC928AC-4D56-9147-72B9-FEAE79CBB350</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_7|hero_stopper_set|hero_stopper</Name>
+			<Lox>hero_stopper</Lox>
+			<Parent>2B783D97-4BB8-E906-7367-E290A871FE44</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<HasGiMesh type="Bool">false</HasGiMesh>
+				<Type type="Enum">0</Type>
+				<HeroJumpToLocatorAnimType type="Enum">0</HeroJumpToLocatorAnimType>
+				<StartTrigger type="Link">FB46F4C9-47A0-21FD-26FE-A4971F5A2320</StartTrigger>
+				<StartDelay type="Float">0</StartDelay>
+				<StopDelay type="Float">0</StopDelay>
+				<Height type="Float">0.1</Height>
+				<JumpLocator type="Link">F4ACBC74-40E9-3628-0E14-5DB88FA00E63</JumpLocator>
+				<JumpHeight type="Float">-1</JumpHeight>
+				<JumpGravity type="Float">-1</JumpGravity>
+				<CheckLand type="Bool">true</CheckLand>
+				<Velocity type="Vector3">0 0 0</Velocity>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F4ACBC74-40E9-3628-0E14-5DB88FA00E63</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_7|hero_stopper_set|hero_stopper_locator</Name>
+			<Lox>joint</Lox>
+			<Parent>2B783D97-4BB8-E906-7367-E290A871FE44</Parent>
+			<Attributes>
+				<Position type="Vector3">0.9 -1.3 0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AD3FCBA6-4DD4-3599-B88A-94ACB003C3F3</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_7|hero_stopper_set|anim_disappear</Name>
+			<Lox>joint</Lox>
+			<Parent>2B783D97-4BB8-E906-7367-E290A871FE44</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0.0</Position>
+				<Scale type="Vector3">1 1.0 1</Scale>
+				<StartTrigger type="Link">0FA2EABE-4CD0-4A0A-B261-67AE0DB0E6FB</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FB46F4C9-47A0-21FD-26FE-A4971F5A2320</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_7|hero_stopper_set|anim_disappear|hero_stopper_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>AD3FCBA6-4DD4-3599-B88A-94ACB003C3F3</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>10DE86E7-4476-9409-D8F5-CDB04F655B4A</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_7|sublevel_locator1</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>35ECC071-4C90-F764-778A-0A9C5CDE20E8</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<SuspendTrigger type="Link">217F9812-493C-9A4F-F5C4-A4B9656F194A,0FA2EABE-4CD0-4A0A-B261-67AE0DB0E6FB</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>428F7527-4169-27B5-E0E6-0CA8D506DB2B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_8</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">0.953257 3.458038 -5.781808</Position>
+				<Rotation type="Quat">0 -0.261799 0 0</Rotation>
+				<Scale type="Vector3">0.6 0.6 0.6</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BA28BF93-482D-0F30-D5AB-96ABA2FCEB4B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_8|ninja_torch1</Name>
+			<Lox>breakable_object</Lox>
+			<Parent>428F7527-4169-27B5-E0E6-0CA8D506DB2B</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Odx type="String">aztek_torch</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String" />
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">2</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">false</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">true</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">true</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">false</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">false</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">false</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">false</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">false</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">true</IsBreakableByDropAttack>
+				<BreakTrigger type="Link">9C3A30AE-4B63-D1E5-3E2D-85A1B2DBDA5E</BreakTrigger>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakDirection type="Link">13BF32C9-4682-983E-7DCA-758F245B7D6F</BreakDirection>
+				<BreakForce type="Float">500</BreakForce>
+				<BreakRandomForce type="Float">80</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">60</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">2</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpBoosterHitLargeAttack type="Bool">false</PowerUpBoosterHitLargeAttack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<OverrdeInertiaRadius type="Float">0</OverrdeInertiaRadius>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<PlayHapticsAlways type="Bool">false</PlayHapticsAlways>
+				<DoNotPlayHapticsWhenBrokenByTrigger type="Bool">false</DoNotPlayHapticsWhenBrokenByTrigger>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A3B902F0-4C22-BC92-20D6-ABA51D419B05</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_8|hero_stopper_set</Name>
+			<Lox>joint</Lox>
+			<Parent>428F7527-4169-27B5-E0E6-0CA8D506DB2B</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0.100418 0</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">1.666667 1.666667 1.666667</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4CBEFFEE-4BB0-1623-B1AE-E1AEB6FF8973</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_8|hero_stopper_set|hero_stopper</Name>
+			<Lox>hero_stopper</Lox>
+			<Parent>A3B902F0-4C22-BC92-20D6-ABA51D419B05</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<HasGiMesh type="Bool">false</HasGiMesh>
+				<Type type="Enum">0</Type>
+				<HeroJumpToLocatorAnimType type="Enum">0</HeroJumpToLocatorAnimType>
+				<StartTrigger type="Link">1C91A639-40D3-523F-0B03-5285B44A2AE9</StartTrigger>
+				<StartDelay type="Float">0</StartDelay>
+				<StopDelay type="Float">0</StopDelay>
+				<Height type="Float">0.1</Height>
+				<JumpLocator type="Link">82341109-4FE4-E9F1-3D1D-24B868A54C53</JumpLocator>
+				<JumpHeight type="Float">-1</JumpHeight>
+				<JumpGravity type="Float">-1</JumpGravity>
+				<CheckLand type="Bool">true</CheckLand>
+				<Velocity type="Vector3">0 0 0</Velocity>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>82341109-4FE4-E9F1-3D1D-24B868A54C53</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_8|hero_stopper_set|hero_stopper_locator</Name>
+			<Lox>joint</Lox>
+			<Parent>A3B902F0-4C22-BC92-20D6-ABA51D419B05</Parent>
+			<Attributes>
+				<Position type="Vector3">0.9 -1.3 0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>75EE6734-47CF-9E9E-1E7A-36A895FBFD44</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_8|hero_stopper_set|anim_disappear</Name>
+			<Lox>joint</Lox>
+			<Parent>A3B902F0-4C22-BC92-20D6-ABA51D419B05</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1</Scale>
+				<StartTrigger type="Link">BA28BF93-482D-0F30-D5AB-96ABA2FCEB4B</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1C91A639-40D3-523F-0B03-5285B44A2AE9</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_8|hero_stopper_set|anim_disappear|hero_stopper_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>75EE6734-47CF-9E9E-1E7A-36A895FBFD44</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>02F6DA76-4146-BF79-1718-1F8D003E4735</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_8|sublevel_locator1</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>428F7527-4169-27B5-E0E6-0CA8D506DB2B</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.100418 0</Position>
+				<Scale type="Vector3">1 1 1.0</Scale>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<SuspendTrigger type="Link">BA28BF93-482D-0F30-D5AB-96ABA2FCEB4B,9C3A30AE-4B63-D1E5-3E2D-85A1B2DBDA5E</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D0179D13-4FBB-6697-83CB-8592F9FCF9EC</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_9</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.928569 3.54535 -4.068845</Position>
+				<Rotation type="Quat">0 1.047197 0 0</Rotation>
+				<Scale type="Vector3">0.6 0.6 0.6</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>42773A11-4524-761F-8E53-A9A47BD47686</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_9|ninja_torch1</Name>
+			<Lox>breakable_object</Lox>
+			<Parent>D0179D13-4FBB-6697-83CB-8592F9FCF9EC</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 -0.1 0.0</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Odx type="String">aztek_torch</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String" />
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">1</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">false</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">true</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">true</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">false</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">false</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">false</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">false</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">false</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">true</IsBreakableByDropAttack>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakForce type="Float">100</BreakForce>
+				<BreakRandomForce type="Float">80</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">60</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">0.1</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpBoosterHitLargeAttack type="Bool">false</PowerUpBoosterHitLargeAttack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<OverrdeInertiaRadius type="Float">0</OverrdeInertiaRadius>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<PlayHapticsAlways type="Bool">false</PlayHapticsAlways>
+				<DoNotPlayHapticsWhenBrokenByTrigger type="Bool">false</DoNotPlayHapticsWhenBrokenByTrigger>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DF26528F-423C-8E47-1149-348666D6423E</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_9|hero_stopper_set</Name>
+			<Lox>joint</Lox>
+			<Parent>D0179D13-4FBB-6697-83CB-8592F9FCF9EC</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.0 -0.0</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">1.666667 1.666667 1.666667</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>79FDD200-4DD5-A289-ADAA-B98072B24959</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_9|hero_stopper_set|hero_stopper</Name>
+			<Lox>hero_stopper</Lox>
+			<Parent>DF26528F-423C-8E47-1149-348666D6423E</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<HasGiMesh type="Bool">false</HasGiMesh>
+				<Type type="Enum">0</Type>
+				<HeroJumpToLocatorAnimType type="Enum">0</HeroJumpToLocatorAnimType>
+				<StartTrigger type="Link">E142B8F5-4E62-9113-3BEF-F2B7E1FBB1AB</StartTrigger>
+				<StartDelay type="Float">0</StartDelay>
+				<StopDelay type="Float">0</StopDelay>
+				<Height type="Float">0</Height>
+				<JumpLocator type="Link">952B1C9F-4E3C-CE6C-BB33-FDBCED068292</JumpLocator>
+				<JumpHeight type="Float">-1</JumpHeight>
+				<JumpGravity type="Float">-1</JumpGravity>
+				<CheckLand type="Bool">true</CheckLand>
+				<Velocity type="Vector3">0 0 0</Velocity>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>952B1C9F-4E3C-CE6C-BB33-FDBCED068292</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_9|hero_stopper_set|hero_stopper_locator</Name>
+			<Lox>joint</Lox>
+			<Parent>DF26528F-423C-8E47-1149-348666D6423E</Parent>
+			<Attributes>
+				<Position type="Vector3">0.75 -1.35 -0.35</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>CD29C9AD-4A9F-75B9-7B87-C8811A21AF28</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_9|hero_stopper_set|anim_disappear</Name>
+			<Lox>joint</Lox>
+			<Parent>DF26528F-423C-8E47-1149-348666D6423E</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<StartTrigger type="Link">42773A11-4524-761F-8E53-A9A47BD47686</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E142B8F5-4E62-9113-3BEF-F2B7E1FBB1AB</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_9|hero_stopper_set|anim_disappear|hero_stopper_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>CD29C9AD-4A9F-75B9-7B87-C8811A21AF28</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>EF8A213D-42B4-C6C9-C900-2AAE10354A52</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|torch_9|sublevel_locator1</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>D0179D13-4FBB-6697-83CB-8592F9FCF9EC</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<SuspendTrigger type="Link">42773A11-4524-761F-8E53-A9A47BD47686</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3F80E89B-4E6E-E7A8-EB3D-63B8E6E5B8C6</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-4.137322 1.3 -4.08691</Position>
+				<Rotation type="Quat">0 0.785398 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate</Name>
+			<Lox>joint</Lox>
+			<Parent>3F80E89B-4E6E-E7A8-EB3D-63B8E6E5B8C6</Parent>
+			<Attributes>
+				<Position type="Vector3">0.002506 0.6 2.397589</Position>
+				<Scale type="Vector3">1 1.0 1</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9A5D2E80-458E-DCA8-0C55-4EB3C62E7F72</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_3</Name>
+			<Lox>joint</Lox>
+			<Parent>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.794677 -0.65 -0.009996</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">0.6 0.6 0.6</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6DBBC954-4293-3D6C-C8B8-E49DA978B6DB</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_3|ninja_torch1</Name>
+			<Lox>breakable_object</Lox>
+			<Parent>9A5D2E80-458E-DCA8-0C55-4EB3C62E7F72</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 -0.1 0.0</Position>
+				<Odx type="String">aztek_torch</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String" />
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">1</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">false</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">true</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">true</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">false</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">false</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">false</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">false</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">false</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">true</IsBreakableByDropAttack>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakForce type="Float">100</BreakForce>
+				<BreakRandomForce type="Float">80</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">60</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">0.1</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpBoosterHitLargeAttack type="Bool">false</PowerUpBoosterHitLargeAttack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<OverrdeInertiaRadius type="Float">0</OverrdeInertiaRadius>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<PlayHapticsAlways type="Bool">false</PlayHapticsAlways>
+				<DoNotPlayHapticsWhenBrokenByTrigger type="Bool">false</DoNotPlayHapticsWhenBrokenByTrigger>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AE09ABC9-4D25-2712-83DE-C5AD489AB0C0</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_3|hero_stopper_set</Name>
+			<Lox>joint</Lox>
+			<Parent>9A5D2E80-458E-DCA8-0C55-4EB3C62E7F72</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<Scale type="Vector3">1.666667 1.666667 1.666667</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>87D7EB06-4564-A457-13F4-F19E590CCA3E</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_3|hero_stopper_set|hero_stopper</Name>
+			<Lox>hero_stopper</Lox>
+			<Parent>AE09ABC9-4D25-2712-83DE-C5AD489AB0C0</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<HasGiMesh type="Bool">false</HasGiMesh>
+				<Type type="Enum">0</Type>
+				<HeroJumpToLocatorAnimType type="Enum">0</HeroJumpToLocatorAnimType>
+				<StartTrigger type="Link">E0FF7DF3-459F-C8CA-DA44-509786D806D3</StartTrigger>
+				<StartDelay type="Float">0</StartDelay>
+				<StopDelay type="Float">0</StopDelay>
+				<Height type="Float">0.1</Height>
+				<JumpLocator type="Link">134857BF-4A09-030F-8211-47AE6534D9F4</JumpLocator>
+				<JumpHeight type="Float">-1</JumpHeight>
+				<JumpGravity type="Float">-1</JumpGravity>
+				<CheckLand type="Bool">true</CheckLand>
+				<Velocity type="Vector3">0 0 0</Velocity>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>134857BF-4A09-030F-8211-47AE6534D9F4</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_3|hero_stopper_set|hero_stopper_locator</Name>
+			<Lox>joint</Lox>
+			<Parent>AE09ABC9-4D25-2712-83DE-C5AD489AB0C0</Parent>
+			<Attributes>
+				<Position type="Vector3">0.8 -0.3 0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AFBC2536-4409-D1C0-CAFB-2E8A55E1F0A1</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_3|hero_stopper_set|anim_disappear</Name>
+			<Lox>joint</Lox>
+			<Parent>AE09ABC9-4D25-2712-83DE-C5AD489AB0C0</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<StartTrigger type="Link">6DBBC954-4293-3D6C-C8B8-E49DA978B6DB</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E0FF7DF3-459F-C8CA-DA44-509786D806D3</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_3|hero_stopper_set|anim_disappear|hero_stopper_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>AFBC2536-4409-D1C0-CAFB-2E8A55E1F0A1</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3FBC4EA3-41EE-3CD7-D5DF-688161C9E91B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_3|sublevel_locator1</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>9A5D2E80-458E-DCA8-0C55-4EB3C62E7F72</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<SuspendTrigger type="Link">6DBBC954-4293-3D6C-C8B8-E49DA978B6DB</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E4EBB817-43EA-C6ED-825B-A7AD0CAF18E4</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_4</Name>
+			<Lox>joint</Lox>
+			<Parent>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Parent>
+			<Attributes>
+				<Position type="Vector3">0.805323 -0.65 -0.009996</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">0.6 0.6 0.6</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7F22EB25-44A5-219F-F8E5-19A3AD1C97F0</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_4|ninja_torch1</Name>
+			<Lox>breakable_object</Lox>
+			<Parent>E4EBB817-43EA-C6ED-825B-A7AD0CAF18E4</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 -0.1 0.0</Position>
+				<Odx type="String">aztek_torch</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String" />
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">1</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">false</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">true</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">true</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">false</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">false</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">false</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">false</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">false</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">true</IsBreakableByDropAttack>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakForce type="Float">100</BreakForce>
+				<BreakRandomForce type="Float">80</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">60</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">0.1</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpBoosterHitLargeAttack type="Bool">false</PowerUpBoosterHitLargeAttack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<OverrdeInertiaRadius type="Float">0</OverrdeInertiaRadius>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<PlayHapticsAlways type="Bool">false</PlayHapticsAlways>
+				<DoNotPlayHapticsWhenBrokenByTrigger type="Bool">false</DoNotPlayHapticsWhenBrokenByTrigger>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>729C88B3-4DDE-9E32-AA16-37B656EF6C43</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_4|hero_stopper_set</Name>
+			<Lox>joint</Lox>
+			<Parent>E4EBB817-43EA-C6ED-825B-A7AD0CAF18E4</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<Scale type="Vector3">1.666667 1.666667 1.666667</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>442EC114-4F7C-DBFD-0CAC-F29CCB87FF6B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_4|hero_stopper_set|hero_stopper</Name>
+			<Lox>hero_stopper</Lox>
+			<Parent>729C88B3-4DDE-9E32-AA16-37B656EF6C43</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<HasGiMesh type="Bool">false</HasGiMesh>
+				<Type type="Enum">0</Type>
+				<HeroJumpToLocatorAnimType type="Enum">0</HeroJumpToLocatorAnimType>
+				<StartTrigger type="Link">76F8D9B2-4790-6475-D510-08812FEEFE17</StartTrigger>
+				<StartDelay type="Float">0</StartDelay>
+				<StopDelay type="Float">0</StopDelay>
+				<Height type="Float">0.1</Height>
+				<JumpLocator type="Link">18A29B7C-4940-95BB-E593-34B25C8DCA63</JumpLocator>
+				<JumpHeight type="Float">-1</JumpHeight>
+				<JumpGravity type="Float">-1</JumpGravity>
+				<CheckLand type="Bool">true</CheckLand>
+				<Velocity type="Vector3">0 0 0</Velocity>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>18A29B7C-4940-95BB-E593-34B25C8DCA63</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_4|hero_stopper_set|hero_stopper_locator</Name>
+			<Lox>joint</Lox>
+			<Parent>729C88B3-4DDE-9E32-AA16-37B656EF6C43</Parent>
+			<Attributes>
+				<Position type="Vector3">0.8 -0.3 0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AFE5FFCF-42B0-FE2C-C649-69810627282B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_4|hero_stopper_set|anim_disappear</Name>
+			<Lox>joint</Lox>
+			<Parent>729C88B3-4DDE-9E32-AA16-37B656EF6C43</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<StartTrigger type="Link">7F22EB25-44A5-219F-F8E5-19A3AD1C97F0</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>76F8D9B2-4790-6475-D510-08812FEEFE17</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_4|hero_stopper_set|anim_disappear|hero_stopper_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>AFE5FFCF-42B0-FE2C-C649-69810627282B</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>81685986-4E39-A686-8E52-DEB4993E9086</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_4|sublevel_locator1</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>E4EBB817-43EA-C6ED-825B-A7AD0CAF18E4</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<SuspendTrigger type="Link">7F22EB25-44A5-219F-F8E5-19A3AD1C97F0</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>291735B5-4598-E02B-F4CE-9C849E0FF322</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_5</Name>
+			<Lox>joint</Lox>
+			<Parent>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Parent>
+			<Attributes>
+				<Position type="Vector3">0.805323 0.35 -0.009996</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>09C8E03D-4DB5-51B7-9C8C-12A4AC22FD8F</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_5|torch_5</Name>
+			<Lox>joint</Lox>
+			<Parent>291735B5-4598-E02B-F4CE-9C849E0FF322</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.6 0.6 0.6</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C90E1147-473A-E106-2FBB-038DB1416399</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_5|torch_5|ninja_torch1</Name>
+			<Lox>breakable_object</Lox>
+			<Parent>09C8E03D-4DB5-51B7-9C8C-12A4AC22FD8F</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 -0.1 0.0</Position>
+				<Odx type="String">aztek_torch</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String" />
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">1</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">false</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">true</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">true</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">false</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">false</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">false</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">false</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">false</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">true</IsBreakableByDropAttack>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakForce type="Float">100</BreakForce>
+				<BreakRandomForce type="Float">80</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">60</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">0.1</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpBoosterHitLargeAttack type="Bool">false</PowerUpBoosterHitLargeAttack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<OverrdeInertiaRadius type="Float">0</OverrdeInertiaRadius>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<PlayHapticsAlways type="Bool">false</PlayHapticsAlways>
+				<DoNotPlayHapticsWhenBrokenByTrigger type="Bool">false</DoNotPlayHapticsWhenBrokenByTrigger>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5F9F4A62-41A9-9479-E032-B8AB06C88D77</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_5|torch_5|hero_stopper_set</Name>
+			<Lox>joint</Lox>
+			<Parent>09C8E03D-4DB5-51B7-9C8C-12A4AC22FD8F</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 0</Position>
+				<Scale type="Vector3">1.666667 1.666667 1.666667</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4595B412-48EF-8C93-35F1-C781F59CC0B7</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_5|torch_5|hero_stopper_set|hero_stopper</Name>
+			<Lox>hero_stopper</Lox>
+			<Parent>5F9F4A62-41A9-9479-E032-B8AB06C88D77</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<HasGiMesh type="Bool">false</HasGiMesh>
+				<Type type="Enum">0</Type>
+				<HeroJumpToLocatorAnimType type="Enum">0</HeroJumpToLocatorAnimType>
+				<StartTrigger type="Link">50863486-4B2C-E0E2-73D0-86A4C34F948F</StartTrigger>
+				<StartDelay type="Float">0</StartDelay>
+				<StopDelay type="Float">0</StopDelay>
+				<Height type="Float">0.1</Height>
+				<JumpLocator type="Link">61D293D5-45C1-CDDE-C3D7-9E9DBDE973B0</JumpLocator>
+				<JumpHeight type="Float">-1</JumpHeight>
+				<JumpGravity type="Float">-1</JumpGravity>
+				<CheckLand type="Bool">true</CheckLand>
+				<Velocity type="Vector3">0 0 0</Velocity>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>61D293D5-45C1-CDDE-C3D7-9E9DBDE973B0</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_5|torch_5|hero_stopper_set|hero_stopper_locator</Name>
+			<Lox>joint</Lox>
+			<Parent>5F9F4A62-41A9-9479-E032-B8AB06C88D77</Parent>
+			<Attributes>
+				<Position type="Vector3">0.8 -1.3 0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>913E8E12-4456-708D-BA84-9A85116DB524</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_5|torch_5|hero_stopper_set|anim_disappear</Name>
+			<Lox>joint</Lox>
+			<Parent>5F9F4A62-41A9-9479-E032-B8AB06C88D77</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0 -0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<StartTrigger type="Link">C90E1147-473A-E106-2FBB-038DB1416399</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>50863486-4B2C-E0E2-73D0-86A4C34F948F</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_5|torch_5|hero_stopper_set|anim_disappear|hero_stopper_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>913E8E12-4456-708D-BA84-9A85116DB524</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>765B8CC6-48D8-18B4-11E3-C6813AC40A1C</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_5|torch_5|sublevel_locator1</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>09C8E03D-4DB5-51B7-9C8C-12A4AC22FD8F</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<SuspendTrigger type="Link">C90E1147-473A-E106-2FBB-038DB1416399</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>97DA3A08-4F89-24D3-1028-7EB0C9A9938B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_6</Name>
+			<Lox>joint</Lox>
+			<Parent>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.794677 0.35 -0.009996</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>57E917A1-4C91-C3FF-8348-EB934746E7AD</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_6|torch_6</Name>
+			<Lox>joint</Lox>
+			<Parent>97DA3A08-4F89-24D3-1028-7EB0C9A9938B</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.6 0.6 0.6</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>57B45DEB-4B87-2C50-F5E1-75B318A3587D</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_6|torch_6|ninja_torch1</Name>
+			<Lox>breakable_object</Lox>
+			<Parent>57E917A1-4C91-C3FF-8348-EB934746E7AD</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 -0.1 0.0</Position>
+				<Odx type="String">aztek_torch</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String" />
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">1</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">false</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">true</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">true</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">false</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">false</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">false</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">false</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">false</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">true</IsBreakableByDropAttack>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakForce type="Float">100</BreakForce>
+				<BreakRandomForce type="Float">80</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">60</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">0.1</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpBoosterHitLargeAttack type="Bool">false</PowerUpBoosterHitLargeAttack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<OverrdeInertiaRadius type="Float">0</OverrdeInertiaRadius>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<PlayHapticsAlways type="Bool">false</PlayHapticsAlways>
+				<DoNotPlayHapticsWhenBrokenByTrigger type="Bool">false</DoNotPlayHapticsWhenBrokenByTrigger>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D8EF1AAE-44B2-7940-C4E3-4F82583DD0E2</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_6|torch_6|hero_stopper_set</Name>
+			<Lox>joint</Lox>
+			<Parent>57E917A1-4C91-C3FF-8348-EB934746E7AD</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<Scale type="Vector3">1.666667 1.666667 1.666667</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DA97B124-4DF2-E856-C822-E7823558A609</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_6|torch_6|hero_stopper_set|hero_stopper</Name>
+			<Lox>hero_stopper</Lox>
+			<Parent>D8EF1AAE-44B2-7940-C4E3-4F82583DD0E2</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<HasGiMesh type="Bool">false</HasGiMesh>
+				<Type type="Enum">0</Type>
+				<HeroJumpToLocatorAnimType type="Enum">0</HeroJumpToLocatorAnimType>
+				<StartTrigger type="Link">C60A53FD-4D6D-6024-DE39-7BB855B87DDF</StartTrigger>
+				<StartDelay type="Float">0</StartDelay>
+				<StopDelay type="Float">0</StopDelay>
+				<Height type="Float">0.1</Height>
+				<JumpLocator type="Link">0FE12A69-4135-B27F-9B10-6EB0399B1324</JumpLocator>
+				<JumpHeight type="Float">-1</JumpHeight>
+				<JumpGravity type="Float">-1</JumpGravity>
+				<CheckLand type="Bool">true</CheckLand>
+				<Velocity type="Vector3">0 0 0</Velocity>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0FE12A69-4135-B27F-9B10-6EB0399B1324</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_6|torch_6|hero_stopper_set|hero_stopper_locator</Name>
+			<Lox>joint</Lox>
+			<Parent>D8EF1AAE-44B2-7940-C4E3-4F82583DD0E2</Parent>
+			<Attributes>
+				<Position type="Vector3">0.8 -1.3 0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>70CAAAF3-4693-49AC-A3D6-A48D26FC87D6</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_6|torch_6|hero_stopper_set|anim_disappear</Name>
+			<Lox>joint</Lox>
+			<Parent>D8EF1AAE-44B2-7940-C4E3-4F82583DD0E2</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<StartTrigger type="Link">57B45DEB-4B87-2C50-F5E1-75B318A3587D</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C60A53FD-4D6D-6024-DE39-7BB855B87DDF</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_6|torch_6|hero_stopper_set|anim_disappear|hero_stopper_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>70CAAAF3-4693-49AC-A3D6-A48D26FC87D6</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.2 0.0</Position>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">1</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2D52FE78-477D-28C0-D0BB-D39BC6721A38</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|torch_6|torch_6|sublevel_locator1</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>57E917A1-4C91-C3FF-8348-EB934746E7AD</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<SuspendTrigger type="Link">57B45DEB-4B87-2C50-F5E1-75B318A3587D</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>43AC7606-4675-5B6F-BD52-8C87A49389D5</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_l</Name>
+			<Lox>joint</Lox>
+			<Parent>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Scale type="Vector3">1 1.0 1</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4C7C2271-4A00-02E4-C17E-299F1C27F3B3</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_l|anim_open</Name>
+			<Lox>joint</Lox>
+			<Parent>43AC7606-4675-5B6F-BD52-8C87A49389D5</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -0.0 -0.0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B765D149-42F7-6F50-47AD-978F52089CA8</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>44FBEAAC-4521-F331-633A-F8AD9DBC3EDD</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_l|anim_open|aztec_monkey_statue_25</Name>
+			<Lox>bg</Lox>
+			<Parent>4C7C2271-4A00-02E4-C17E-299F1C27F3B3</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.3 0.35 -0.35</Position>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<Odx type="String">aztec_monkey_statue_01</Odx>
+				<Animation type="String">glow_off_idle</Animation>
+				<Sequencer type="Sequencer">[{"anim": "glow_on", "link": "B765D149-42F7-6F50-47AD-978F52089CA8", "delay": 0.2, "duration": 0.0}]</Sequencer>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>15FB52DE-4235-628E-F45C-6CB3F09405F4</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_l|anim_open|aztec_monkey_statue_26</Name>
+			<Lox>bg</Lox>
+			<Parent>4C7C2271-4A00-02E4-C17E-299F1C27F3B3</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.3 -0.3 -0.35</Position>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<Odx type="String">aztec_monkey_statue_01</Odx>
+				<Animation type="String">glow_off_idle</Animation>
+				<Sequencer type="Sequencer">[{"anim": "glow_on", "link": "B765D149-42F7-6F50-47AD-978F52089CA8", "delay": 0.3, "duration": 0.0}]</Sequencer>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9906BDB2-48A8-A6EC-24F8-3F88C5231F12</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_l|anim_open|aztek_stone_trim_b164</Name>
+			<Lox>bg</Lox>
+			<Parent>4C7C2271-4A00-02E4-C17E-299F1C27F3B3</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.646693 0.335023 -0.045244</Position>
+				<Rotation type="Quat">-1.570796 0 1.570796 0</Rotation>
+				<Scale type="Vector3">0.505614 0.447082 0.447082</Scale>
+				<OdxVariation type="Enum">rock_mossy</OdxVariation>
+				<Odx type="String">aztek_stone_trim_b~rock_mossy</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>11413D42-4A12-6C37-B5FA-9DA22A3DC1FC</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_l|anim_open|aztek_stone_trim_b165</Name>
+			<Lox>bg</Lox>
+			<Parent>4C7C2271-4A00-02E4-C17E-299F1C27F3B3</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.646693 -0.3 -0.045244</Position>
+				<Rotation type="Quat">-1.570796 0 1.570796 0</Rotation>
+				<Scale type="Vector3">0.505614 0.447082 0.447082</Scale>
+				<OdxVariation type="Enum">rock_mossy</OdxVariation>
+				<Odx type="String">aztek_stone_trim_b~rock_mossy</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3C7304ED-4FE6-F6CB-8132-E09EFBB0CF17</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_l|shake_camera_l_door</Name>
+			<Lox>shake_camera_event</Lox>
+			<Parent>43AC7606-4675-5B6F-BD52-8C87A49389D5</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.587845 -0.0 -0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Trigger type="Link">B765D149-42F7-6F50-47AD-978F52089CA8</Trigger>
+				<ShakeType type="Enum">1</ShakeType>
+				<BlendType type="Enum">0</BlendType>
+				<Amplitude type="Float">0.01</Amplitude>
+				<Duration type="Float">0.15</Duration>
+				<Damping type="Float">8</Damping>
+				<Delay type="Float">2.8</Delay>
+				<PlayerDistance type="Float">10</PlayerDistance>
+				<OneShot type="Bool">false</OneShot>
+				<DisabledByTimeStop type="Bool">false</DisabledByTimeStop>
+				<Omega type="Float">-1</Omega>
+				<Frequency type="Float">13</Frequency>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AEA1F770-4909-809E-011C-5D827BAF4CA0</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_l|shake_camera_activate</Name>
+			<Lox>shake_camera_event</Lox>
+			<Parent>43AC7606-4675-5B6F-BD52-8C87A49389D5</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.015538 -0.0 -0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Trigger type="Link">B765D149-42F7-6F50-47AD-978F52089CA8</Trigger>
+				<ShakeType type="Enum">1</ShakeType>
+				<BlendType type="Enum">0</BlendType>
+				<Amplitude type="Float">0.015</Amplitude>
+				<Duration type="Float">0.2</Duration>
+				<Damping type="Float">8</Damping>
+				<Delay type="Float">0</Delay>
+				<PlayerDistance type="Float">10</PlayerDistance>
+				<OneShot type="Bool">false</OneShot>
+				<DisabledByTimeStop type="Bool">false</DisabledByTimeStop>
+				<Omega type="Float">-1</Omega>
+				<Frequency type="Float">13</Frequency>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>448FF7DB-441F-1709-FD29-19B8A242BCB3</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_l|shake_camera_simple</Name>
+			<Lox>shake_camera_event</Lox>
+			<Parent>43AC7606-4675-5B6F-BD52-8C87A49389D5</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.015538 -0.0 -0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Trigger type="Link">B765D149-42F7-6F50-47AD-978F52089CA8</Trigger>
+				<ShakeType type="Enum">1</ShakeType>
+				<BlendType type="Enum">0</BlendType>
+				<Amplitude type="Float">0.001</Amplitude>
+				<Duration type="Float">3</Duration>
+				<Damping type="Float">0</Damping>
+				<Delay type="Float">0</Delay>
+				<PlayerDistance type="Float">10</PlayerDistance>
+				<OneShot type="Bool">false</OneShot>
+				<DisabledByTimeStop type="Bool">false</DisabledByTimeStop>
+				<Omega type="Float">-1</Omega>
+				<Frequency type="Float">14</Frequency>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DF968B1C-4745-4ABF-51DB-358009EC98BE</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_r</Name>
+			<Lox>joint</Lox>
+			<Parent>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Scale type="Vector3">1 1.0 1</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F257A096-4693-F2A5-A493-809D7091E027</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_r|anim_open</Name>
+			<Lox>joint</Lox>
+			<Parent>DF968B1C-4745-4ABF-51DB-358009EC98BE</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 -0.0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B765D149-42F7-6F50-47AD-978F52089CA8</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A48566D3-4BC5-D816-C615-AA86601E93C7</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_r|anim_open|aztec_monkey_statue_23</Name>
+			<Lox>bg</Lox>
+			<Parent>F257A096-4693-F2A5-A493-809D7091E027</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.3 0.35 -0.35</Position>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<Odx type="String">aztec_monkey_statue_01</Odx>
+				<Animation type="String">glow_off_idle</Animation>
+				<Sequencer type="Sequencer">[{"anim": "glow_on", "link": "B765D149-42F7-6F50-47AD-978F52089CA8", "delay": 0.1, "duration": 0.0}]</Sequencer>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A9E80408-41AA-BA7B-F5CC-1AAF25866C81</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_r|anim_open|aztec_monkey_statue_24</Name>
+			<Lox>bg</Lox>
+			<Parent>F257A096-4693-F2A5-A493-809D7091E027</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.3 -0.3 -0.35</Position>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<Odx type="String">aztec_monkey_statue_01</Odx>
+				<Animation type="String">glow_off_idle</Animation>
+				<Sequencer type="Sequencer">[{"anim": "glow_on", "link": "B765D149-42F7-6F50-47AD-978F52089CA8", "delay": 0.0, "duration": 0.0}]</Sequencer>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>33227798-481A-CA19-7C50-F6A41EE69A5C</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_r|anim_open|aztek_stone_trim_b166</Name>
+			<Lox>bg</Lox>
+			<Parent>F257A096-4693-F2A5-A493-809D7091E027</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.653595 -0.3 -0.045244</Position>
+				<Rotation type="Quat">0 0 1.570796 0</Rotation>
+				<Scale type="Vector3">0.505614 0.447082 0.447082</Scale>
+				<OdxVariation type="Enum">rock_mossy</OdxVariation>
+				<Odx type="String">aztek_stone_trim_b~rock_mossy</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0B3E6606-43A6-2C65-A1AE-C89CA6B37C0D</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_r|anim_open|aztek_stone_trim_b167</Name>
+			<Lox>bg</Lox>
+			<Parent>F257A096-4693-F2A5-A493-809D7091E027</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.653595 0.335023 -0.045244</Position>
+				<Rotation type="Quat">0 0 1.570796 0</Rotation>
+				<Scale type="Vector3">0.505614 0.447082 0.447082</Scale>
+				<OdxVariation type="Enum">rock_mossy</OdxVariation>
+				<Odx type="String">aztek_stone_trim_b~rock_mossy</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>461E932B-466C-F368-D57D-DFA6B735A185</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|gate_r|shake_camera_r_door</Name>
+			<Lox>shake_camera_event</Lox>
+			<Parent>DF968B1C-4745-4ABF-51DB-358009EC98BE</Parent>
+			<Attributes>
+				<Position type="Vector3">0.382299 -0.0 0.568462</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Trigger type="Link">B765D149-42F7-6F50-47AD-978F52089CA8</Trigger>
+				<ShakeType type="Enum">1</ShakeType>
+				<BlendType type="Enum">0</BlendType>
+				<Amplitude type="Float">0.01</Amplitude>
+				<Duration type="Float">0.15</Duration>
+				<Damping type="Float">8</Damping>
+				<Delay type="Float">2.7</Delay>
+				<PlayerDistance type="Float">10</PlayerDistance>
+				<OneShot type="Bool">false</OneShot>
+				<DisabledByTimeStop type="Bool">false</DisabledByTimeStop>
+				<Omega type="Float">-1</Omega>
+				<Frequency type="Float">13</Frequency>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>80389017-4ADE-7B16-5BBC-789B165EA648</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|wind_trigger</Name>
+			<Lox>joint</Lox>
+			<Parent>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.0 1.4</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8D7FDB08-4BF4-8ADE-D9FF-37B2131B1998</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|wind_trigger|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>80389017-4ADE-7B16-5BBC-789B165EA648</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -100 0.0</Position>
+				<Scale type="Vector3">1 1.0 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B765D149-42F7-6F50-47AD-978F52089CA8</StartTrigger>
+				<Delay type="Float">0.8</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BB2C7CAF-4F1E-801D-40B2-3799B8300FC7</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|wind_trigger|anim_appear|trigger14</Name>
+			<Lox>trigger</Lox>
+			<Parent>8D7FDB08-4BF4-8ADE-D9FF-37B2131B1998</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.0 -1.4</Position>
+				<Scale type="Vector3">3.0 2.0 5</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B765D149-42F7-6F50-47AD-978F52089CA8</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|delay_trigger_for_open</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Scale type="Vector3">1 1.0 1</Scale>
+				<Trigger type="Link">6DBBC954-4293-3D6C-C8B8-E49DA978B6DB,57B45DEB-4B87-2C50-F5E1-75B318A3587D,C90E1147-473A-E106-2FBB-038DB1416399,7F22EB25-44A5-219F-F8E5-19A3AD1C97F0,:1</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">true</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">true</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6BBD96D5-479C-E8F2-910B-21BA96ECA388</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|wind</Name>
+			<Lox>wind</Lox>
+			<Parent>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.3 -0.2</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<WeatherOdx type="String">weather_wind</WeatherOdx>
+				<Activation type="Enum">1</Activation>
+				<Intensity type="Enum">0</Intensity>
+				<ActivationTrigger type="Link">BB2C7CAF-4F1E-801D-40B2-3799B8300FC7</ActivationTrigger>
+				<AffectedArea type="Link">BB2C7CAF-4F1E-801D-40B2-3799B8300FC7</AffectedArea>
+				<IsFollowing type="Bool">false</IsFollowing>
+				<IsAlwaysStrong type="Bool">false</IsAlwaysStrong>
+				<IsVisible type="Bool">true</IsVisible>
+				<KillParticlesAtRespawn type="Bool">false</KillParticlesAtRespawn>
+				<GenerateFlyingObject type="Bool">false</GenerateFlyingObject>
+				<AffectHeroMovement type="Bool">true</AffectHeroMovement>
+				<EnableWindGenerator type="Bool">true</EnableWindGenerator>
+				<WindCycle type="Float">0.5</WindCycle>
+				<WindSpeed type="Float">4</WindSpeed>
+				<WindCycleH type="Float">1.6</WindCycleH>
+				<WindAmpH type="Float">0.8</WindAmpH>
+				<WindPower type="Float">1</WindPower>
+				<WindPowerMax type="Float">2</WindPowerMax>
+				<WindPowerCycle type="Float">0.5</WindPowerCycle>
+				<WindPowerMin type="Float">1</WindPowerMin>
+				<WindBlendRatio type="Float">0.75</WindBlendRatio>
+				<WindEdgeFade type="Float">0.1</WindEdgeFade>
+				<WindForceRatioForManyObjects type="Float">50</WindForceRatioForManyObjects>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4BD5A3F0-4508-D18B-BDC3-9B9C9FF9B3CE</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|many_objects_volume_gaussian_4</Name>
+			<Lox>many_objects_volume_gaussian</Lox>
+			<Parent>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.002506 0.3 -1.747589</Position>
+				<Scale type="Vector3">0.479743 0.600161 0.479743</Scale>
+				<ModelOdx type="String">fallen_leaf_a~fallen_leaf_c</ModelOdx>
+				<ModelOdx2 type="String">fallen_leaf_b~fallen_leaf_h</ModelOdx2>
+				<ModelOdx3 type="String">fallen_leaf_a~fallen_leaf_k</ModelOdx3>
+				<ModelOdx4 type="String" />
+				<ModelOdxRatio1 type="Float">1</ModelOdxRatio1>
+				<ModelOdxRatio2 type="Float">1</ModelOdxRatio2>
+				<ModelOdxRatio3 type="Float">1</ModelOdxRatio3>
+				<ModelOdxRatio4 type="Float">1</ModelOdxRatio4>
+				<Type type="Enum">4</Type>
+				<Mass type="Float">1</Mass>
+				<OverridePhysicsParameters type="Bool">false</OverridePhysicsParameters>
+				<Friction type="Float">0.6</Friction>
+				<Restitution type="Float">0.2</Restitution>
+				<MaxAngularVelocity type="Float">-1</MaxAngularVelocity>
+				<LinearDamping type="Float">-1</LinearDamping>
+				<Gravity type="Float">-1.5</Gravity>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<ZeroGravityDamping type="Float">-1</ZeroGravityDamping>
+				<ZeroGravityAngularDamping type="Float">-1</ZeroGravityAngularDamping>
+				<ModelScale type="Float">1</ModelScale>
+				<AttackForce type="Float">1000</AttackForce>
+				<AttackRandomForce type="Float">0</AttackRandomForce>
+				<AttackRandomUpperForce type="Float">200</AttackRandomUpperForce>
+				<AttackRandomTorque type="Float">-1</AttackRandomTorque>
+				<ActivateTrigger type="Link">B765D149-42F7-6F50-47AD-978F52089CA8</ActivateTrigger>
+				<RemoveOutsideValidArea type="Bool">false</RemoveOutsideValidArea>
+				<WindForceRatio type="Float">0.6</WindForceRatio>
+				<PunchWindForceScale type="Float">1</PunchWindForceScale>
+				<ChargeAttackWindForceScale type="Float">1</ChargeAttackWindForceScale>
+				<FloatOnWater type="Bool">false</FloatOnWater>
+				<OnWaterOffsetY type="Float">0</OnWaterOffsetY>
+				<StabilizeOnWater type="Bool">true</StabilizeOnWater>
+				<StabilizeOnWaterDirection type="Vector3">0 1 0</StabilizeOnWaterDirection>
+				<ActivatePhysicsForciblyOnWater type="Bool">false</ActivatePhysicsForciblyOnWater>
+				<RemoveDistance type="Float">-1</RemoveDistance>
+				<DisableLODSleep type="Bool">false</DisableLODSleep>
+				<HideWhenDeactivated type="Bool">false</HideWhenDeactivated>
+				<IgnoreDynamicCollisionTime type="Float">0</IgnoreDynamicCollisionTime>
+				<BreakableForceScale type="Float">-1</BreakableForceScale>
+				<DitherDistanceScale type="Float">-1</DitherDistanceScale>
+				<UseGenericHitEffect type="Bool">true</UseGenericHitEffect>
+				<InitAngularVelocityScale type="Float">-1</InitAngularVelocityScale>
+				<IsLimitingCollisionAcceleration type="Bool">false</IsLimitingCollisionAcceleration>
+				<IsUnderWater type="Bool">false</IsUnderWater>
+				<UseMainObjectPhysicsMaterial type="Bool">false</UseMainObjectPhysicsMaterial>
+				<GridMargin type="Vector3">0 0 0</GridMargin>
+				<EnableOffset type="Bool">false</EnableOffset>
+				<RandomOffsetPos type="Vector3">0 0 0</RandomOffsetPos>
+				<RandomOffsetAngle type="Vector3">0 0 0</RandomOffsetAngle>
+				<PrepareBeforeActivate type="Bool">true</PrepareBeforeActivate>
+				<StandByType type="Enum">0</StandByType>
+				<UnitNum type="Int">800</UnitNum>
+				<KeepInCylinder type="Bool">false</KeepInCylinder>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DD87C431-4EC8-4A7D-5527-A1B5C088620C</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_gate|object_attacker3</Name>
+			<Lox>object_attacker</Lox>
+			<Parent>D55E4511-46FC-95AB-1AF6-F0B16F6C1590</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.65 -2.4</Position>
+				<Scale type="Vector3">2 2 2</Scale>
+				<Shape type="Enum">1</Shape>
+				<Trigger type="Link">179A191E-49F2-5FEA-E7E6-958092D75FE0</Trigger>
+				<TriggerType type="Enum">4</TriggerType>
+				<IsOnce type="Bool">false</IsOnce>
+				<IsLoop type="Bool">false</IsLoop>
+				<Delay type="Float">0.2</Delay>
+				<Duration type="Float">0.1</Duration>
+				<ForceDirection type="Enum">1</ForceDirection>
+				<Force type="Float">400</Force>
+				<RandomForce type="Float">0</RandomForce>
+				<RandomUpperForce type="Float">0</RandomUpperForce>
+				<RandomTorque type="Float">0</RandomTorque>
+				<AttackDynamicObject type="Bool">true</AttackDynamicObject>
+				<AttackManyObjects type="Bool">true</AttackManyObjects>
+				<AttackVoxelObject type="Bool">true</AttackVoxelObject>
+				<AttackInteractiveWater type="Bool">true</AttackInteractiveWater>
+				<UseAabbQuery type="Bool">true</UseAabbQuery>
+				<IsChangeScale type="Bool">false</IsChangeScale>
+				<VoxelAttackScale type="Float">0.5</VoxelAttackScale>
+				<IsWind type="Bool">false</IsWind>
+				<ApplyCoolDownForDynamic type="Bool">false</ApplyCoolDownForDynamic>
+				<PlayAttackedSound type="Bool">true</PlayAttackedSound>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2A287EDA-4E89-A8CD-D6D7-33A0522D3AFB</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_exit</Name>
+			<Lox>secret_exit</Lox>
+			<Parent>3F80E89B-4E6E-E7A8-EB3D-63B8E6E5B8C6</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0.002506 0.925 -0.09986</Position>
+				<Scale type="Vector3">0.22 0.22 0.22</Scale>
+				<Odx type="String">secret_exit</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<BrokenModelOdx type="String" />
+				<BlackholeModelOdx type="String">secret_exit_wormhole</BlackholeModelOdx>
+				<BandModelOdx type="String">secret_exit_band</BandModelOdx>
+				<BlackholeTrigger type="Link">179A191E-49F2-5FEA-E7E6-958092D75FE0</BlackholeTrigger>
+				<BlackholeScale type="Float">3.5</BlackholeScale>
+				<BlackholeOffset type="Vector3">0 -0.15 0</BlackholeOffset>
+				<Goal type="Link">78188F1E-4F2D-262B-C718-4B9D917F10FC</Goal>
+				<HeroKnockbackDestination type="Link">76670C74-4CCE-6BB7-123D-9BA2C9AFF66B</HeroKnockbackDestination>
+				<HeroKnockbackHeight type="Float">0.3</HeroKnockbackHeight>
+				<OnlyMiniAstro type="Bool">false</OnlyMiniAstro>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>179A191E-49F2-5FEA-E7E6-958092D75FE0</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_exit|pull_fuse_ceiling</Name>
+			<Lox>pull_fuse_ceiling</Lox>
+			<Parent>2A287EDA-4E89-A8CD-D6D7-33A0522D3AFB</Parent>
+			<ParentJoint>jnt_root</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.0 -1 0</Position>
+				<Rotation type="Quat">-3.141592 1.570796 0 0</Rotation>
+				<Odx type="String">fuse_a_base</Odx>
+				<Type type="Enum">0</Type>
+				<FuseOdx type="String">fuse_a_plug</FuseOdx>
+				<SpawnTime type="Float">-1</SpawnTime>
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<PullLength type="Float">0.5</PullLength>
+				<AutoRemoveFuseBase type="Bool">true</AutoRemoveFuseBase>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>78188F1E-4F2D-262B-C718-4B9D917F10FC</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|secret_exit_goal</Name>
+			<Lox>secret_exit_goal</Lox>
+			<Parent>3F80E89B-4E6E-E7A8-EB3D-63B8E6E5B8C6</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0.002506 -0.029993 -0.09986</Position>
+				<Scale type="Vector3">0.6 0.6 0.6</Scale>
+				<OdxVariation type="Enum">~~gold</OdxVariation>
+				<Odx type="String">goal_base~~~gold</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>76670C74-4CCE-6BB7-123D-9BA2C9AFF66B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|knockback_locator</Name>
+			<Lox>joint</Lox>
+			<Parent>3F80E89B-4E6E-E7A8-EB3D-63B8E6E5B8C6</Parent>
+			<Attributes>
+				<Position type="Vector3">0.002506 0.027641 0.955905</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BAB4F6E2-4CEB-91F1-ECDD-3CAD18B87AB3</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|hero_idle_animation_change_area</Name>
+			<Lox>hero_idle_animation_change_area</Lox>
+			<Parent>3F80E89B-4E6E-E7A8-EB3D-63B8E6E5B8C6</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0.45 0.35</Position>
+				<Scale type="Vector3">2 1 2.8</Scale>
+				<Target type="Enum">0</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Type type="Enum">1</Type>
+				<Priority type="Enum">1</Priority>
+				<EnterDelay type="Float">0</EnterDelay>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<DummyAstro type="String">astro</DummyAstro>
+				<AnimationStart type="String" />
+				<Animation type="String">idle_vr</Animation>
+				<ActivateTriggerType type="Enum">0</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">0</DeactivateTriggerType>
+				<CheckDirection type="Bool">true</CheckDirection>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>02392B7C-40A6-8F57-1C4B-E0931D1B4AF8</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|light_spot5</Name>
+			<Lox>light_spot</Lox>
+			<Parent>3F80E89B-4E6E-E7A8-EB3D-63B8E6E5B8C6</Parent>
+			<Attributes>
+				<Position type="Vector3">0.002506 1.265533 1.747406</Position>
+				<Rotation type="Quat">-0.989986 0 0 0</Rotation>
+				<Scale type="Vector3">300 300 300</Scale>
+				<EnableTrigger type="Bool">true</EnableTrigger>
+				<triggerPriority type="Int">0</triggerPriority>
+				<triggerDelay type="Float">0</triggerDelay>
+				<transitionTime type="Float">0</transitionTime>
+				<isSwitch type="Bool">false</isSwitch>
+				<UseTriggerEdge type="Bool">false</UseTriggerEdge>
+				<Color type="Vector3">1 1 1</Color>
+				<Intensity type="Float">10</Intensity>
+				<ConeAngle type="Float">2</ConeAngle>
+				<PenumbraAngle type="Float">83.705</PenumbraAngle>
+				<UseDepthMapShadows type="Bool">true</UseDepthMapShadows>
+				<ShadowOffset type="Float">0</ShadowOffset>
+				<UseAOMask type="Bool">true</UseAOMask>
+				<UseContactShadowMask type="Bool">false</UseContactShadowMask>
+				<FalloffStart type="Float">1</FalloffStart>
+				<FalloffEnd type="Float">3</FalloffEnd>
+				<SpecularScale type="Float">1</SpecularScale>
+				<ShadowFadeDelta type="Float">0.0333</ShadowFadeDelta>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>575CE696-4976-96EE-1295-9DB1A5CAE2DF</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|secret_exit_set|platformer_camera_2d2</Name>
+			<Lox>platformer_camera_2d</Lox>
+			<Parent>3F80E89B-4E6E-E7A8-EB3D-63B8E6E5B8C6</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0.6 0.65</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<Scale type="Vector3">2 1.5 3.2</Scale>
+				<Shape type="Enum">0</Shape>
+				<Target type="Enum">0</Target>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<TargetType type="Enum">0</TargetType>
+				<Activated type="Bool">true</Activated>
+				<Priority type="Int">0</Priority>
+				<DeactivateIfActivateTriggerIsNotTriggering type="Bool">false</DeactivateIfActivateTriggerIsNotTriggering>
+				<TransitionFilter type="Float">0.98</TransitionFilter>
+				<NearClip type="Float">-1</NearClip>
+				<FarClip type="Float">-1</FarClip>
+				<FovNear type="Float">60</FovNear>
+				<FovFar type="Float">50</FovFar>
+				<OffsetNear type="Vector3">0 0.3 0</OffsetNear>
+				<OffsetFar type="Vector3">0 0.5 0</OffsetFar>
+				<RadiusNear type="Float">1.2</RadiusNear>
+				<RadiusFar type="Float">1.2</RadiusFar>
+				<RadiusExtraMax type="Float">1</RadiusExtraMax>
+				<PitchMin type="Float">-10</PitchMin>
+				<PitchMax type="Float">20</PitchMax>
+				<TargetPitch type="Bool">true</TargetPitch>
+				<TargetPitchAngle type="Float">15</TargetPitchAngle>
+				<TargetPitchDuration type="Float">2</TargetPitchDuration>
+				<YawSpeed type="Float">90</YawSpeed>
+				<PitchSpeed type="Float">80</PitchSpeed>
+				<PositionFilterXZ type="Float">0.85</PositionFilterXZ>
+				<PositionFilterY type="Float">0.95</PositionFilterY>
+				<RotationFilter type="Float">0.86</RotationFilter>
+				<RotationByMove type="Bool">true</RotationByMove>
+				<RotationSpeedByMove type="Float">60</RotationSpeedByMove>
+				<RotationFilterByMove type="Float">0.8</RotationFilterByMove>
+				<DistanceControlType type="Enum">0</DistanceControlType>
+				<TargetPitchType type="Enum">0</TargetPitchType>
+				<TargetDirectionDuration type="Float">1</TargetDirectionDuration>
+				<TargetDirectionType type="Enum">0</TargetDirectionType>
+				<TargetPositionDuration type="Float">1</TargetPositionDuration>
+				<IsTargetPositionBlendCancelable type="Bool">false</IsTargetPositionBlendCancelable>
+				<YawLimit type="Bool">false</YawLimit>
+				<YawLimitMin type="Float">-90</YawLimitMin>
+				<YawLimitMax type="Float">90</YawLimitMax>
+				<YawRange type="Float">150</YawRange>
+				<YawLimitCancelable type="Bool">false</YawLimitCancelable>
+				<YawLimitRestartTrigger type="Enum">0</YawLimitRestartTrigger>
+				<YawLimitRestartDelay type="Float">1</YawLimitRestartDelay>
+				<PitchLimit type="Bool">false</PitchLimit>
+				<Is2D type="Bool">true</Is2D>
+				<Duration2D type="Float">2</Duration2D>
+				<IsSlider type="Bool">false</IsSlider>
+				<RotateByPlatform type="Bool">false</RotateByPlatform>
+				<RotateByObject type="Bool">false</RotateByObject>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7145DDBF-40C9-06E0-F83A-F99FB3387AEC</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|punch_wall_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">2.519265 2.525926 -3.978924</Position>
+				<Rotation type="Quat">0 4.363322 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A1564FCD-4090-34BB-6263-C6A1383DF249</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|punch_wall_pos|punch_target_object_door</Name>
+			<Lox>punch_target_object</Lox>
+			<Parent>7145DDBF-40C9-06E0-F83A-F99FB3387AEC</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 0.0 0.0</Position>
+				<Scale type="Vector3">0.648179 0.648179 0.648179</Scale>
+				<Odx type="String">rocket_punch_metal_wall</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<BrokenAnim type="String" />
+				<BrokenModel type="String" />
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">4</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">false</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">false</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">false</IsBreakableByHeroHover>
+				<IsBreakableByThrownObject type="Bool">false</IsBreakableByThrownObject>
+				<InfiniteHitPoint type="Bool">false</InfiniteHitPoint>
+				<IsBreakableByWeapon type="Bool">false</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">false</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">false</IsBreakableByDropAttack>
+				<IsThrownTarget type="Bool">false</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakDirection type="Link">3CFC634B-4755-4DB5-F976-ED9834A6625F</BreakDirection>
+				<BreakForce type="Float">700</BreakForce>
+				<BreakRandomForce type="Float">0</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">0</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">200</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">0.2</BreakCollisionDelay>
+				<NumCoins type="Int">0</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<NumCoinsPerDamage type="Int">0</NumCoinsPerDamage>
+				<HitPoints type="Int">7</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<TriggerOnFirstHit type="Bool">false</TriggerOnFirstHit>
+				<DamageCooldownTime type="Float">0.08</DamageCooldownTime>
+				<KnockbackTimes type="Int">1</KnockbackTimes>
+				<KnockbackCurveType type="Enum">1</KnockbackCurveType>
+				<KnockbackBoost type="Float">1</KnockbackBoost>
+				<KnockbackReturningDelay type="Float">1</KnockbackReturningDelay>
+				<KnockbackReturningAccel type="Float">1</KnockbackReturningAccel>
+				<KnockbackReturningSpeedLimit type="Float">1</KnockbackReturningSpeedLimit>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3CFC634B-4755-4DB5-F976-ED9834A6625F</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|punch_wall_pos|break_dir</Name>
+			<Lox>joint</Lox>
+			<Parent>7145DDBF-40C9-06E0-F83A-F99FB3387AEC</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.0 -0.3</Position>
+				<Rotation type="Quat">-0.523599 3.141592 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>00538130-48BF-A99D-8A76-EBA9CB476D16</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|invisible_collision25</Name>
+			<Lox>invisible_collision</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.249661 1.435883 -0.401707</Position>
+				<Rotation type="Quat">0 0.785398 0 0</Rotation>
+				<Scale type="Vector3">3.0 1.0 0.2</Scale>
+				<Shape type="Enum">0</Shape>
+				<Activated type="Bool">true</Activated>
+				<HitPlayer type="Bool">false</HitPlayer>
+				<HitEnemy type="Bool">true</HitEnemy>
+				<HitObject type="Bool">false</HitObject>
+				<HitCamera type="Bool">false</HitCamera>
+				<HitCrewBot type="Bool">false</HitCrewBot>
+				<HitFluid type="Bool">false</HitFluid>
+				<HitSound type="Bool">false</HitSound>
+				<HitAll type="Bool">false</HitAll>
+				<IsLandable type="Bool">false</IsLandable>
+				<IsCameraYBlock type="Bool">false</IsCameraYBlock>
+				<IsAimBlock type="Bool">false</IsAimBlock>
+				<IsAttackable type="Bool">false</IsAttackable>
+				<IsHoverTarget type="Bool">false</IsHoverTarget>
+				<IsLevelCollision type="Bool">false</IsLevelCollision>
+				<Material type="Enum">-1169713452</Material>
+				<ArrowReaction type="Enum">0</ArrowReaction>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>16FCF4D2-424B-D5D7-2128-B1A2578DAA94</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|trigger_light_on</Name>
+			<Lox>trigger</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.276943 0.964672 -0.345665</Position>
+				<Rotation type="Quat">0 -0.261799 0 0</Rotation>
+				<Scale type="Vector3">2.920185 0.924611 2.187947</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3B68CAC9-4EC8-60D0-B47A-87A0DE3AAD68</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|trigger_enemy_appear</Name>
+			<Lox>trigger</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">0.080738 2.331008 -3.377735</Position>
+				<Rotation type="Quat">0 -0.698132 0 0</Rotation>
+				<Scale type="Vector3">2.491872 1.0 1.653451</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5B2D1819-4AF3-10D4-C411-48BD39158F55</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|trigger_glue_deactive2</Name>
+			<Lox>trigger</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.404397 1.424148 -0.854105</Position>
+				<Rotation type="Quat">-1.570796 0 -1.570796 0</Rotation>
+				<Scale type="Vector3">1.0 2.108526 1.198757</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D6AB8192-47FE-AC58-DDCE-9984928B4209</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|trigger_glue_deactive1</Name>
+			<Lox>trigger</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.204397 1.424148 -0.604105</Position>
+				<Rotation type="Quat">0 0 -1.570796 0</Rotation>
+				<Scale type="Vector3">1.0 2.108526 1.198757</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7D1BA4C8-4294-8782-8982-339CE48A044C</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|trigger_glue_deactive5</Name>
+			<Lox>trigger</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">0.445603 1.424148 -0.604105</Position>
+				<Rotation type="Quat">-1.570796 0 -1.570796 0</Rotation>
+				<Scale type="Vector3">1.0 2.108526 1.198757</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5602CB71-47A0-6230-A304-0685B7861057</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1</Name>
+			<Lox>joint</Lox>
+			<Parent>62AF65CD-498B-801B-2DB9-A1AD399FAC55</Parent>
+			<Attributes>
+				<Position type="Vector3">0.085508 0.727052 -1.801918</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>85D2D85F-4EB4-7AEB-A04E-D8A4AD1C1036</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1|pull_head_2</Name>
+			<Lox>joint</Lox>
+			<Parent>5602CB71-47A0-6230-A304-0685B7861057</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.13606 0.472948 -1.129033</Position>
+				<Rotation type="Quat">0 -0.698132 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9B1A69B8-4F91-4219-36C6-57A2D73A86A4</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1|pull_head_2|pull_glue2</Name>
+			<Lox>joint</Lox>
+			<Parent>85D2D85F-4EB4-7AEB-A04E-D8A4AD1C1036</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -0.075 -0.05</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1F4731CC-4225-C125-3B11-5EBD80D34C0A</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1|pull_head_2|pull_glue2|anim_disappear_glue6</Name>
+			<Lox>joint</Lox>
+			<Parent>9B1A69B8-4F91-4219-36C6-57A2D73A86A4</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 -0.048826</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">77334D6B-464A-C7E8-E795-6B9D04B2FC9B</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>77334D6B-464A-C7E8-E795-6B9D04B2FC9B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1|pull_head_2|pull_glue2|anim_disappear_glue6|punch_target_glue_tile3</Name>
+			<Lox>punch_target_glue_tile</Lox>
+			<Parent>1F4731CC-4225-C125-3B11-5EBD80D34C0A</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 0.00705 -0.097495</Position>
+				<Rotation type="Quat">1.570796 0 0 0</Rotation>
+				<Scale type="Vector3">0.323102 0.314944 0.323102</Scale>
+				<Odx type="String">glue_tile_01_proto</Odx>
+				<UsageType type="Enum">0</UsageType>
+				<Pairing type="Enum">0</Pairing>
+				<AutoAimEnablingTrigger type="Link">1FF6C685-48FF-4E57-40F2-B685C66ACC53</AutoAimEnablingTrigger>
+				<ReleaseStickingObjAfterFinished type="Bool">true</ReleaseStickingObjAfterFinished>
+				<ReleaseStickingObjectDelayTime type="Float">0</ReleaseStickingObjectDelayTime>
+				<OverridePullbackJump type="Bool">false</OverridePullbackJump>
+				<JumpDistToVeloScaleXZ type="Float">1.8</JumpDistToVeloScaleXZ>
+				<JumpVelocityY type="Float">3.2</JumpVelocityY>
+				<JumpHeightForDestination type="Float">1</JumpHeightForDestination>
+				<OverrideReach type="Bool">true</OverrideReach>
+				<PullbackStartPosBlendDuration type="Float">1.5</PullbackStartPosBlendDuration>
+				<PullbackStartPosBlendCloseRange type="Float">0.1</PullbackStartPosBlendCloseRange>
+				<AutoDeactivateAfterPulledOut type="Bool">true</AutoDeactivateAfterPulledOut>
+				<RemoveCollisionWhileDeactivated type="Bool">false</RemoveCollisionWhileDeactivated>
+				<TriggerTiming type="Enum">1</TriggerTiming>
+				<PullDistanceFactorForTriggering type="Float">0</PullDistanceFactorForTriggering>
+				<JumpOverrideGravity type="Bool">false</JumpOverrideGravity>
+				<JumpGravity type="Float">8.1</JumpGravity>
+				<HasCollision type="Bool">true</HasCollision>
+				<DestinationAutoAimCameraYOffset type="Float">0</DestinationAutoAimCameraYOffset>
+				<DestinationUseAutoAimCamera type="Bool">true</DestinationUseAutoAimCamera>
+				<OverrideReachDistanceLimit type="Float">1</OverrideReachDistanceLimit>
+				<OverrideReachAngleLimit type="Float">60</OverrideReachAngleLimit>
+				<MinimumTensionForSlingshot type="Float">0.7</MinimumTensionForSlingshot>
+				<OverridePullback type="Bool">false</OverridePullback>
+				<ResetTriggeringStateOnEveryRespawn type="Bool">true</ResetTriggeringStateOnEveryRespawn>
+				<CheckStickInputWhileBeingPulled type="Bool">false</CheckStickInputWhileBeingPulled>
+				<IgnoreObstructionOnCoil type="Bool">false</IgnoreObstructionOnCoil>
+				<FlashEffectWhileIdling type="Bool">false</FlashEffectWhileIdling>
+				<OverrideUpperHeightLimit type="Float">0.8</OverrideUpperHeightLimit>
+				<OverrideLowerHeightLimit type="Float">-1</OverrideLowerHeightLimit>
+				<IgnoreWhenOutOfView type="Bool">true</IgnoreWhenOutOfView>
+				<VisibilityCheckRadiusScale type="Float">0.5</VisibilityCheckRadiusScale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>697F8EE6-460B-6CA5-1370-C9B97BA7B4B5</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1|pull_head_2|statue_for_punch_glue7</Name>
+			<Lox>statue_for_punch_glue</Lox>
+			<Parent>85D2D85F-4EB4-7AEB-A04E-D8A4AD1C1036</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 0.1 -0.45</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<Scale type="Vector3">0.723027 0.723027 0.723027</Scale>
+				<Odx type="String">aztec_monkey_statue_01</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<PunchTargetGlue type="Link">77334D6B-464A-C7E8-E795-6B9D04B2FC9B</PunchTargetGlue>
+				<GimmickOnArea type="Link">A461A0C6-4BC2-F757-1BA4-5A850D9E246C,:1</GimmickOnArea>
+				<EnableShiver type="Bool">false</EnableShiver>
+				<IsLightOnBeginning type="Bool">false</IsLightOnBeginning>
+				<IsRemovePunchTargetGlue type="Bool">true</IsRemovePunchTargetGlue>
+				<GimmickOffDelayDuration type="Float">0</GimmickOffDelayDuration>
+				<StartPulledDelayDuration type="Float">0.1</StartPulledDelayDuration>
+				<CloseDoorDelayDuration type="Float">0</CloseDoorDelayDuration>
+				<IsKeepGimmickOn type="Bool">true</IsKeepGimmickOn>
+				<UseDoorCollision type="Bool">false</UseDoorCollision>
+				<OverrideAnimationIdle type="String">glue_close_mouth_idle</OverrideAnimationIdle>
+				<OverrideAnimationGimmickOn type="String">glue_open_mouth</OverrideAnimationGimmickOn>
+				<OverrideAnimationGimmickOff type="String">glue_idle_off_to_close_mouth</OverrideAnimationGimmickOff>
+				<OverrideAnimationWaitPunchGlue type="String">glue_idle_off</OverrideAnimationWaitPunchGlue>
+				<OverrideAnimationCancelPunchGlue type="String" />
+				<OverrideAnimationJustPulling type="String">glue_pull</OverrideAnimationJustPulling>
+				<OverrideAnimationPullLoop type="String">glue_pull_loop</OverrideAnimationPullLoop>
+				<OverrideAnimationPulled type="String">glue_leave_2_close_mouth</OverrideAnimationPulled>
+				<OverrideAnimationFinish type="String">glue_idle_on_2_close_mouth</OverrideAnimationFinish>
+				<OverrideAnimationClosingDoor type="String" />
+				<OverrideAnimationClosedDoor type="String" />
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F8670737-4413-5214-4C21-EA92B2DAA3CA</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1|pull_head_2|statue_for_punch_glue7|cave_rock_baseblock_cubeflat1</Name>
+			<Lox>bg</Lox>
+			<Parent>697F8EE6-460B-6CA5-1370-C9B97BA7B4B5</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.2 -0.2</Position>
+				<Rotation type="Quat">1.570796 0 0 0</Rotation>
+				<Scale type="Vector3">0.5 0.5 0.5</Scale>
+				<Odx type="String">cave_rock_baseblock_cubeflat</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1A18049D-4793-4727-B167-7BA88A96175B</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1|pull_head_2|sublevel_locator3</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>85D2D85F-4EB4-7AEB-A04E-D8A4AD1C1036</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.25 0.05</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<ResumeTrigger type="Link">77334D6B-464A-C7E8-E795-6B9D04B2FC9B</ResumeTrigger>
+				<SuspendTrigger type="Link">2DA5DAD2-436C-0BCA-789D-26AB201B61F2</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>78906A8E-4416-184C-6F41-11AD6920AD3E</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1|pull_head_2|shake_camera_event1</Name>
+			<Lox>shake_camera_event</Lox>
+			<Parent>85D2D85F-4EB4-7AEB-A04E-D8A4AD1C1036</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Trigger type="Link">77334D6B-464A-C7E8-E795-6B9D04B2FC9B</Trigger>
+				<ShakeType type="Enum">1</ShakeType>
+				<BlendType type="Enum">0</BlendType>
+				<Amplitude type="Float">0.015</Amplitude>
+				<Duration type="Float">0.3</Duration>
+				<Damping type="Float">8</Damping>
+				<Delay type="Float">0</Delay>
+				<PlayerDistance type="Float">15</PlayerDistance>
+				<OneShot type="Bool">false</OneShot>
+				<DisabledByTimeStop type="Bool">false</DisabledByTimeStop>
+				<Omega type="Float">-1</Omega>
+				<Frequency type="Float">13</Frequency>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B83C0C72-4538-6346-71DF-FDABC40850D5</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1|bumper_trigger2</Name>
+			<Lox>joint</Lox>
+			<Parent>5602CB71-47A0-6230-A304-0685B7861057</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.52028 0.4 0.318198</Position>
+				<Rotation type="Quat">0 0.785398 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C5EE5ECC-4BB2-4D75-F35E-94B6406EE622</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1|bumper_trigger2|anim_appear1</Name>
+			<Lox>joint</Lox>
+			<Parent>B83C0C72-4538-6346-71DF-FDABC40850D5</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -100 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">6F8D4B7F-4979-51B8-5A53-4194572612BB</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1FF6C685-48FF-4E57-40F2-B685C66ACC53</Uuid>
+			<Name>|level_main|level_cave|gameplay|sublevel_locator|pull_head_03_tentomushi1|bumper_trigger2|anim_appear1|bumper_trigger3</Name>
+			<Lox>trigger</Lox>
+			<Parent>C5EE5ECC-4BB2-4D75-F35E-94B6406EE622</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0.0</Position>
+				<Scale type="Vector3">3.0 1.0 3.0</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/bg/odx/aztec_monkey_statue_01</Odx>
+		<Odx>prein/bg/odx/aztek_stone_trim_b~rock_mossy</Odx>
+		<Odx>prein/bg/odx/aztek_torch</Odx>
+		<Odx>prein/bg/odx/cave_rock_baseblock_cubeflat</Odx>
+		<Odx>prein/bg/odx/fallen_leaf_a~fallen_leaf_c</Odx>
+		<Odx>prein/bg/odx/fallen_leaf_a~fallen_leaf_k</Odx>
+		<Odx>prein/bg/odx/fallen_leaf_b~fallen_leaf_h</Odx>
+		<Odx>prein/bg/odx/glue_tile_01_proto</Odx>
+		<Odx>prein/bg/odx/rocket_punch_metal_wall</Odx>
+		<Odx>prein/bg/odx/scifi_metal_baseblock_cylinderflat</Odx>
+		<Odx>prein/characters/odx/astro</Odx>
+		<Odx>prein/characters/odx/enemy_matryoshka_01_art</Odx>
+		<Odx>prein/characters/odx/enemy_spiky</Odx>
+		<Odx>prein/characters/odx/wildlife_salamander</Odx>
+		<Odx>prein/common/odx/coin</Odx>
+		<Odx>prein/common/odx/coin_big</Odx>
+		<Odx>prein/common/odx/fuse_a_base</Odx>
+		<Odx>prein/common/odx/fuse_a_plug</Odx>
+		<Odx>prein/common/odx/goal_base~~~gold</Odx>
+		<Odx>prein/common/odx/respawn_marker</Odx>
+		<Odx>prein/common/odx/secret_exit</Odx>
+		<Odx>prein/common/odx/secret_exit_band</Odx>
+		<Odx>prein/common/odx/weather_wind</Odx>
+		<Odx>prein/effects/odx/secret_exit_wormhole</Odx>
+		<Odx>prein/effects/odx/surface_effect_breakable</Odx>
+		<Prefab>prein/prefab/checkpoint</Prefab>
+		<Lox>bg</Lox>
+		<Lox>breakable_object</Lox>
+		<Lox>coin</Lox>
+		<Lox>coin_big</Lox>
+		<Lox>debug_move_locator</Lox>
+		<Lox>delay_trigger</Lox>
+		<Lox>enemy_matryoshka</Lox>
+		<Lox>enemy_spiky</Lox>
+		<Lox>hero_idle_animation_change_area</Lox>
+		<Lox>hero_stopper</Lox>
+		<Lox>invisible_collision</Lox>
+		<Lox>joint</Lox>
+		<Lox>light_spot</Lox>
+		<Lox>many_objects_volume_gaussian</Lox>
+		<Lox>object_attacker</Lox>
+		<Lox>platformer_camera</Lox>
+		<Lox>platformer_camera_2d</Lox>
+		<Lox>platformer_camera_3d</Lox>
+		<Lox>pull_fuse_ceiling</Lox>
+		<Lox>punch_target_glue_tile</Lox>
+		<Lox>punch_target_object</Lox>
+		<Lox>respawn_marker</Lox>
+		<Lox>secret_exit</Lox>
+		<Lox>secret_exit_goal</Lox>
+		<Lox>shake_camera_event</Lox>
+		<Lox>statue_for_punch_glue</Lox>
+		<Lox>sublevel_locator</Lox>
+		<Lox>trigger</Lox>
+		<Lox>wildlife_wall</Lox>
+		<Lox>wind</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>astro:idle_vr</OdxAnim>
+		<OdxAnim>aztec_monkey_statue_01:glow_off_idle</OdxAnim>
+		<OdxAnim>aztec_monkey_statue_01:glow_on</OdxAnim>
+		<OdxAnim>aztec_monkey_statue_01:glue_close_mouth_idle</OdxAnim>
+		<OdxAnim>aztec_monkey_statue_01:glue_idle_off</OdxAnim>
+		<OdxAnim>aztec_monkey_statue_01:glue_idle_off_to_close_mouth</OdxAnim>
+		<OdxAnim>aztec_monkey_statue_01:glue_idle_on_2_close_mouth</OdxAnim>
+		<OdxAnim>aztec_monkey_statue_01:glue_leave_2_close_mouth</OdxAnim>
+		<OdxAnim>aztec_monkey_statue_01:glue_open_mouth</OdxAnim>
+		<OdxAnim>aztec_monkey_statue_01:glue_pull</OdxAnim>
+		<OdxAnim>aztec_monkey_statue_01:glue_pull_loop</OdxAnim>
+		<OdxAnim>wildlife_salamander:damage</OdxAnim>
+		<OdxAnim>wildlife_salamander:damage_fast</OdxAnim>
+		<OdxAnim>wildlife_salamander:idle</OdxAnim>
+		<OdxAnim>wildlife_salamander:idle_wall</OdxAnim>
+		<OdxAnim>wildlife_salamander:move</OdxAnim>
+		<OdxAnim>wildlife_salamander:move_end</OdxAnim>
+		<OdxAnim>wildlife_salamander:move_start</OdxAnim>
+		<OdxAnim>wildlife_salamander:turn180_l</OdxAnim>
+		<OdxAnim>wildlife_salamander:turn180_r</OdxAnim>
+	</References>
+</Level>

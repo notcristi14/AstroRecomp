@@ -1,0 +1,66 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>D71ABEE8-45AE-EF3E-BEFA-7E86A274024C</Uuid>
+			<Name>|outro_new|offset_goal|event_set_new|sublevel_locator_bg|anim_natural_cave_big_mushroom_b_pos3</Name>
+			<Lox>joint</Lox>
+			<Parent>05FA8F5C-48E2-F1BE-E605-2ABECA79D1E0</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.364224 -0.343281 0.86839</Position>
+				<Rotation type="Quat">0.03871 0.610667 0.022205 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2B5AA62E-46BC-28B1-C389-D5A8A2FBB2B3</Uuid>
+			<Name>|outro_new|offset_goal|event_set_new|sublevel_locator_bg|anim_natural_cave_big_mushroom_b_pos3|anim_natural_cave_big_mushroom_b_move</Name>
+			<Lox>joint</Lox>
+			<Parent>D71ABEE8-45AE-EF3E-BEFA-7E86A274024C</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -0.032384 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>ED875F56-432C-861B-649F-41BE2E246EB7</Uuid>
+			<Name>|outro_new|offset_goal|event_set_new|sublevel_locator_bg|anim_natural_cave_big_mushroom_b_pos3|anim_natural_cave_big_mushroom_b_move|anim_natural_cave_big_mushroom_b_rot</Name>
+			<Lox>joint</Lox>
+			<Parent>2B5AA62E-46BC-28B1-C389-D5A8A2FBB2B3</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1EB5C61C-4A41-E183-2453-E99DE04A3FCC</Uuid>
+			<Name>|outro_new|offset_goal|event_set_new|sublevel_locator_bg|anim_natural_cave_big_mushroom_b_pos3|anim_natural_cave_big_mushroom_b_move|anim_natural_cave_big_mushroom_b_rot|natural_cave_big_mushroom_a3</Name>
+			<Lox>bg</Lox>
+			<Parent>ED875F56-432C-861B-649F-41BE2E246EB7</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.1 0.1 0.1</Scale>
+				<Odx type="String">natural_cave_big_mushroom_a</Odx>
+				<Animation type="String">idle_01</Animation>
+				<HasCollision type="Bool">false</HasCollision>
+				<Sequencer type="Sequencer">[{"anim": "monster_cave_goal", "link": "B72B5127-4C1C-44EB-9F4D-029080BA8A17", "delay": 0.0, "duration": 0.0}]</Sequencer>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/bg/odx/natural_cave_big_mushroom_a</Odx>
+		<Lox>bg</Lox>
+		<Lox>joint</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>natural_cave_big_mushroom_a:idle_01</OdxAnim>
+		<OdxAnim>natural_cave_big_mushroom_a:monster_cave_goal</OdxAnim>
+	</References>
+</Level>

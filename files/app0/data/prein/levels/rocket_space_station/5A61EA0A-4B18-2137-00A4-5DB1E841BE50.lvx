@@ -1,0 +1,62 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>CC0B1F3D-40E0-7FF0-839E-45818E271F6E</Uuid>
+			<Name>|level_all|area_controller_ship|controller_ship_set|path_set|blue_print_event|anim_enemy_ufo2_pos|anim_enemy_ufo2_move|anim_enemy_ufo2_rot|sublevel_locator_suspend|enemy_ufo</Name>
+			<Lox>bg</Lox>
+			<Parent>5A61EA0A-4B18-2137-00A4-5DB1E841BE50</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<Scale type="Vector3">2.6 2.6 2.6</Scale>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "ufo_mt", "name": "incidenceMax0", "value": 6.0}, {"target": "ufo_mt", "name": "incidenceMin0", "value": 3.0}]}</ModelAttribute>
+				<Odx type="String">enemy_ufo</Odx>
+				<Animation type="String">idle_undiscovered</Animation>
+				<HasCollision type="Bool">false</HasCollision>
+				<Sequencer type="Sequencer">[{"anim": "space_station_event_seq", "link": "875E3F52-4ED9-8C2A-E218-25B0706D5B86", "delay": 0.0, "duration": 0.2}, {"anim": "surprise", "link": "221CF25D-44D6-3A45-313E-9BBED6AAE316", "delay": 0.0, "duration": 0.2}]</Sequencer>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FB2B8616-4886-5393-C777-7393E69E709F</Uuid>
+			<Name>|level_all|area_controller_ship|controller_ship_set|path_set|blue_print_event|anim_enemy_ufo2_pos|anim_enemy_ufo2_move|anim_enemy_ufo2_rot|sublevel_locator_suspend|enemy_ufo|bg_effect5</Name>
+			<Lox>bg_effect</Lox>
+			<Parent>CC0B1F3D-40E0-7FF0-839E-45818E271F6E</Parent>
+			<ParentJoint>joint_body</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/effects</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.2 1.2 1.2</Scale>
+				<Odx type="String">enemy_ufo_light_cone</Odx>
+				<Animation type="String">thief</Animation>
+				<TriggerType type="Enum">0</TriggerType>
+				<Delay type="Float">0</Delay>
+				<StopAnimation type="String" />
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<IsOnce type="Bool">false</IsOnce>
+				<ColorMul type="Vector3">1 1 1</ColorMul>
+				<AlphaMul type="Float">1</AlphaMul>
+				<SpawnMul type="Float">1</SpawnMul>
+				<TimeMul type="Float">1</TimeMul>
+				<RepeatType type="Enum">0</RepeatType>
+				<IntervalMin type="Float">0</IntervalMin>
+				<IntervalMax type="Float">1</IntervalMax>
+				<SpawnMulMin type="Float">0</SpawnMulMin>
+				<SpawnMulMax type="Float">1</SpawnMulMax>
+				<InheritVisibility type="Bool">true</InheritVisibility>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/enemy_ufo</Odx>
+		<Odx>prein/effects/odx/enemy_ufo_light_cone</Odx>
+		<Lox>bg</Lox>
+		<Lox>bg_effect</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>enemy_ufo:idle_undiscovered</OdxAnim>
+		<OdxAnim>enemy_ufo:space_station_event_seq</OdxAnim>
+		<OdxAnim>enemy_ufo:surprise</OdxAnim>
+		<OdxAnim>enemy_ufo_light_cone:thief</OdxAnim>
+	</References>
+</Level>

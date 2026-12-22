@@ -1,0 +1,68 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>BE091CAE-4833-1632-F1BD-DE929A46DEA3</Uuid>
+			<Name>|level_all|area_group_1|tower|joint26|pull_chain_set|anim_appear|sublevel_locator3|cloud_platform_electric_tile19</Name>
+			<Lox>bg</Lox>
+			<Parent>BDCC7049-4AB0-E902-2AD6-99B4DC541381</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 0.0</Position>
+				<Rotation type="Quat">0 0.488494 0 0</Rotation>
+				<Scale type="Vector3">2.357767 1.724046 2.357767</Scale>
+				<OdxVariation type="Enum">~~circle</OdxVariation>
+				<Odx type="String">cloud_platform_electric_tile~~~circle</Odx>
+				<Sequencer type="Sequencer">[{"anim": "idle_on", "link": "", "delay": 0.0, "duration": 0.0}, {"anim": "idle_off", "link": "BCB8CD14-43F2-6C72-2F08-19B977D4A9F2", "delay": 0.0, "duration": 0.0}]</Sequencer>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>259A5F2C-4301-5646-7F78-7498E360EAE6</Uuid>
+			<Name>|level_all|area_group_1|tower|joint26|pull_chain_set|anim_appear|sublevel_locator3|damage_collision7</Name>
+			<Lox>damage_collision</Lox>
+			<Parent>BDCC7049-4AB0-E902-2AD6-99B4DC541381</Parent>
+			<Attributes>
+				<Position type="Vector3">0.027802 0.009857 -0.007967</Position>
+				<Scale type="Vector3">1.399758 0.336827 1.399758</Scale>
+				<Shape type="Enum">2</Shape>
+				<ActivateTriggerType type="Enum">1</ActivateTriggerType>
+				<DeactivateTrigger type="Link">37EE70E5-4BDD-07CB-6D10-F0B6055D4637</DeactivateTrigger>
+				<DeactivateTriggerType type="Enum">1</DeactivateTriggerType>
+				<KillPlayer type="Bool">true</KillPlayer>
+				<KillEnemy type="Bool">true</KillEnemy>
+				<KillPhysicalObject type="Bool">true</KillPhysicalObject>
+				<KillEnemyWithEject type="Bool">false</KillEnemyWithEject>
+				<DeathType type="Enum">4</DeathType>
+				<UseAabbQuery type="Bool">false</UseAabbQuery>
+				<HeroHitFeedbackName type="String" />
+				<EnemyHitFeedbackName type="String" />
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>37EE70E5-4BDD-07CB-6D10-F0B6055D4637</Uuid>
+			<Name>|level_all|area_group_1|tower|joint26|pull_chain_set|anim_appear|sublevel_locator3|damage_collision7|delay_trigger1</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>259A5F2C-4301-5646-7F78-7498E360EAE6</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0 -0.0</Position>
+				<Scale type="Vector3">0.714409 2.968882 0.714409</Scale>
+				<Trigger type="Link">BCB8CD14-43F2-6C72-2F08-19B977D4A9F2</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/bg/odx/cloud_platform_electric_tile~~~circle</Odx>
+		<Lox>bg</Lox>
+		<Lox>damage_collision</Lox>
+		<Lox>delay_trigger</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>cloud_platform_electric_tile~~~circle:idle_off</OdxAnim>
+		<OdxAnim>cloud_platform_electric_tile~~~circle:idle_on</OdxAnim>
+	</References>
+</Level>

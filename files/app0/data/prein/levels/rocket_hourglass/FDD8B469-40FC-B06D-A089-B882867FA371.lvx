@@ -1,0 +1,1992 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>C3CE30A4-46F7-FC85-491C-F6BBB7582100</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_01</Name>
+			<Lox>joint</Lox>
+			<Parent>FDD8B469-40FC-B06D-A089-B882867FA371</Parent>
+			<Attributes>
+				<Position type="Vector3">0.311019 -5.35 -54.083465</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>28656370-4382-0CAC-1AD2-1F971AD544C5</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_01|wildlife_meerkat17</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>C3CE30A4-46F7-FC85-491C-F6BBB7582100</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.860835 4.899292 0.914186</Position>
+				<Rotation type="Quat">0.087266 0 0.174533 0</Rotation>
+				<Scale type="Vector3">0.55 0.55 0.55</Scale>
+				<OdxVariation type="Enum">~3v</OdxVariation>
+				<Odx type="String">wildlife_meerkat~~3v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">idle</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<AnimLodEnabled type="Bool">true</AnimLodEnabled>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">B2A4CC5A-4280-8655-1A19-F6BBB0B9DE1B</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">disappear_fast</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F4760B58-434A-4DCC-A020-F594230D0174</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_01|wildlife_meerkat18</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>C3CE30A4-46F7-FC85-491C-F6BBB7582100</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.603062 4.82786 0.788594</Position>
+				<Rotation type="Quat">0.087266 1.047197 0.174533 0</Rotation>
+				<Scale type="Vector3">0.55 0.55 0.55</Scale>
+				<OdxVariation type="Enum">~2v</OdxVariation>
+				<Odx type="String">wildlife_meerkat~~2v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">idle3</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0.661493</AnimationIdleStartTime>
+				<AnimLodEnabled type="Bool">true</AnimLodEnabled>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">B2A4CC5A-4280-8655-1A19-F6BBB0B9DE1B</Trigger>
+						<TriggerDelay type="Float">0.1</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">disappear_fast</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>380ADBD6-4200-33C0-F48A-FBA2B735DC36</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_01|wildlife_meerkat19</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>C3CE30A4-46F7-FC85-491C-F6BBB7582100</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">1.125024 5.151406 0.830157</Position>
+				<Rotation type="Quat">0.087266 -0.436332 0.174533 0</Rotation>
+				<Scale type="Vector3">0.55 0.55 0.55</Scale>
+				<OdxVariation type="Enum">~2v</OdxVariation>
+				<Odx type="String">wildlife_meerkat~~2v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">idle2</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0.089171</AnimationIdleStartTime>
+				<AnimLodEnabled type="Bool">true</AnimLodEnabled>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">B2A4CC5A-4280-8655-1A19-F6BBB0B9DE1B</Trigger>
+						<TriggerDelay type="Float">0.13</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">disappear_fast</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7CB16A96-4121-41D1-BDD9-59ABAC844206</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_01|break_dir</Name>
+			<Lox>joint</Lox>
+			<Parent>C3CE30A4-46F7-FC85-491C-F6BBB7582100</Parent>
+			<Attributes>
+				<Position type="Vector3">0.838578 5.207904 0.7</Position>
+				<Rotation type="Quat">-0.523599 2.879793 0 0</Rotation>
+				<Scale type="Vector3">1 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>00769416-419C-C5F1-F8C6-A68AD1F175DC</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_01|box_set</Name>
+			<Lox>joint</Lox>
+			<Parent>C3CE30A4-46F7-FC85-491C-F6BBB7582100</Parent>
+			<Attributes>
+				<Position type="Vector3">0.838578 5.207904 0.7</Position>
+				<Rotation type="Quat">0 0 1.308997 0</Rotation>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BDFC6940-4470-0DE4-9D06-B0B7455F0ED8</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_01|box_set|trigger_box</Name>
+			<Lox>trigger</Lox>
+			<Parent>00769416-419C-C5F1-F8C6-A68AD1F175DC</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.077926 0.054257</Position>
+				<Rotation type="Quat">0 0 -0.277414 0</Rotation>
+				<Scale type="Vector3">0.485257 0.901347 0.485257</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>87CB0C0F-4573-450A-E6C4-FE83DF01FD87</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_01|box_set|treasure_box2</Name>
+			<Lox>treasure_box</Lox>
+			<Parent>00769416-419C-C5F1-F8C6-A68AD1F175DC</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.014561 -0.020136 0</Position>
+				<Rotation type="Quat">0 0 0.092 0</Rotation>
+				<Scale type="Vector3">1.4 1.4 1.4</Scale>
+				<Odx type="String">treasure_box_blue</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String">treasure_box_blue_break</BrokenModel>
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">1</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">true</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">true</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">true</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">true</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">true</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">true</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">true</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">true</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">false</IsBreakableByDropAttack>
+				<BreakTrigger type="Link">BDFC6940-4470-0DE4-9D06-B0B7455F0ED8</BreakTrigger>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakDirection type="Link">7CB16A96-4121-41D1-BDD9-59ABAC844206</BreakDirection>
+				<BreakForce type="Float">300</BreakForce>
+				<BreakRandomForce type="Float">150</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">50</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">-1</BreakCollisionDelay>
+				<NumCoins type="Int">10</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<RandomAnim type="Bool">false</RandomAnim>
+				<Color type="Enum">1</Color>
+				<TransparencyModel type="Bool">false</TransparencyModel>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B3E98EA7-4FA3-ACEE-4FBB-CFBDFBD57CD3</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_01|box_set|shake_camera_event</Name>
+			<Lox>shake_camera_event</Lox>
+			<Parent>00769416-419C-C5F1-F8C6-A68AD1F175DC</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1</Scale>
+				<Trigger type="Link">87CB0C0F-4573-450A-E6C4-FE83DF01FD87</Trigger>
+				<ShakeType type="Enum">0</ShakeType>
+				<BlendType type="Enum">0</BlendType>
+				<Amplitude type="Float">0.01</Amplitude>
+				<Duration type="Float">0.3</Duration>
+				<Damping type="Float">1</Damping>
+				<Delay type="Float">0</Delay>
+				<PlayerDistance type="Float">3</PlayerDistance>
+				<OneShot type="Bool">true</OneShot>
+				<DisabledByTimeStop type="Bool">false</DisabledByTimeStop>
+				<Omega type="Float">-1</Omega>
+				<Frequency type="Float">1</Frequency>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B2A4CC5A-4280-8655-1A19-F6BBB0B9DE1B</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_01|trigger_hide_meerkat</Name>
+			<Lox>trigger</Lox>
+			<Parent>C3CE30A4-46F7-FC85-491C-F6BBB7582100</Parent>
+			<Attributes>
+				<Position type="Vector3">0.344792 5.000206 3.777301</Position>
+				<Scale type="Vector3">6.17501 4.17614 1</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>14B80032-4F78-B80E-A190-EBA1A69CEEBC</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02</Name>
+			<Lox>joint</Lox>
+			<Parent>FDD8B469-40FC-B06D-A089-B882867FA371</Parent>
+			<Attributes>
+				<Position type="Vector3">-2.8 -11.2 -59.9</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E97488C0-4A39-F32C-BB44-77A2FB86254C</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_treasure_box2_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>14B80032-4F78-B80E-A190-EBA1A69CEEBC</Parent>
+			<Attributes>
+				<Position type="Vector3">1.79578 10.944992 0.180186</Position>
+				<Rotation type="Quat">0 0 0.0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6321D6D5-46BE-313C-6517-C4B3C67D3E02</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_treasure_box2_pos|trigger_break_treasure_box</Name>
+			<Lox>trigger</Lox>
+			<Parent>E97488C0-4A39-F32C-BB44-77A2FB86254C</Parent>
+			<Attributes>
+				<Position type="Vector3">0.178769 0.138465 0.02344</Position>
+				<Rotation type="Quat">0 0 -0.087266 0</Rotation>
+				<Scale type="Vector3">0.590348 1.0 0.997496</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>038B168E-4522-C499-E27D-57BC6BD47731</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_treasure_box2_pos|treasure_box3</Name>
+			<Lox>treasure_box</Lox>
+			<Parent>E97488C0-4A39-F32C-BB44-77A2FB86254C</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0.17 0.1 -0.03</Position>
+				<Scale type="Vector3">1.4 1.4 1.4</Scale>
+				<Odx type="String">treasure_box_blue</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String">treasure_box_blue_break</BrokenModel>
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">1</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">true</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">true</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">true</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">true</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">true</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">true</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">true</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">true</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">false</IsBreakableByDropAttack>
+				<BreakTrigger type="Link">6321D6D5-46BE-313C-6517-C4B3C67D3E02</BreakTrigger>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakDirection type="Link">913033D7-48C1-2850-B0D4-E9BA0BC9E69F</BreakDirection>
+				<BreakForce type="Float">300</BreakForce>
+				<BreakRandomForce type="Float">150</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">50</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">-1</BreakCollisionDelay>
+				<NumCoins type="Int">10</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<RandomAnim type="Bool">false</RandomAnim>
+				<Color type="Enum">2</Color>
+				<TransparencyModel type="Bool">false</TransparencyModel>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DD227CD4-46D2-C41F-3F12-9CA81AE065E7</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_treasure_box2_pos|treasure_box4</Name>
+			<Lox>treasure_box</Lox>
+			<Parent>E97488C0-4A39-F32C-BB44-77A2FB86254C</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0.17 0.37 -0.03</Position>
+				<Scale type="Vector3">1.4 1.4 1.4</Scale>
+				<Odx type="String">treasure_box_blue</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnim type="String" />
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<TriggerAnim type="String" />
+				<AnimationTriggerType type="Enum">0</AnimationTriggerType>
+				<BrokenAnim type="String" />
+				<BrokenModel type="String">treasure_box_blue_break</BrokenModel>
+				<InheritMaterialTweaks type="Bool">false</InheritMaterialTweaks>
+				<BrokenDelay type="Float">0</BrokenDelay>
+				<BrokenDuration type="Float">1</BrokenDuration>
+				<OverrideDisappearDuration type="Bool">false</OverrideDisappearDuration>
+				<DisappearDuration type="Float">1</DisappearDuration>
+				<IsBreakableByAny type="Bool">true</IsBreakableByAny>
+				<IsBreakableByHeroPunch type="Bool">true</IsBreakableByHeroPunch>
+				<IsBreakableByHeroHover type="Bool">true</IsBreakableByHeroHover>
+				<IsBreakableByHeroSpinDrill type="Bool">true</IsBreakableByHeroSpinDrill>
+				<IsBreakableByHeroFallKick type="Bool">true</IsBreakableByHeroFallKick>
+				<IsBreakableByThrownObject type="Bool">true</IsBreakableByThrownObject>
+				<IsBreakableBySwingObject type="Bool">true</IsBreakableBySwingObject>
+				<IsBreakableByWeapon type="Bool">true</IsBreakableByWeapon>
+				<IsBreakableByPowerup type="Bool">true</IsBreakableByPowerup>
+				<IsBreakableByGadget type="Bool">true</IsBreakableByGadget>
+				<IsBreakableByEnemy type="Bool">false</IsBreakableByEnemy>
+				<IsBreakableByDropAttack type="Bool">false</IsBreakableByDropAttack>
+				<BreakTrigger type="Link">6321D6D5-46BE-313C-6517-C4B3C67D3E02</BreakTrigger>
+				<BreakTriggerTiming type="Enum">0</BreakTriggerTiming>
+				<IsThrownTarget type="Bool">true</IsThrownTarget>
+				<ApplyForce type="Bool">true</ApplyForce>
+				<BreakDirection type="Link">913033D7-48C1-2850-B0D4-E9BA0BC9E69F</BreakDirection>
+				<BreakForce type="Float">300</BreakForce>
+				<BreakRandomForce type="Float">150</BreakRandomForce>
+				<BreakRandomUpperForce type="Float">50</BreakRandomUpperForce>
+				<BreakRandomTorque type="Float">20</BreakRandomTorque>
+				<BreakForceDecay type="Float">0</BreakForceDecay>
+				<BreakCollisionDelay type="Float">-1</BreakCollisionDelay>
+				<NumCoins type="Int">10</NumCoins>
+				<BigCoin type="Bool">false</BigCoin>
+				<HitPoints type="Int">1</HitPoints>
+				<IsPartialBreak type="Bool">false</IsPartialBreak>
+				<NumPartialBreakRigidBodies type="Int">3</NumPartialBreakRigidBodies>
+				<HierarchicalPartialBreak type="Bool">false</HierarchicalPartialBreak>
+				<PartialBreakByDamagedCollision type="Bool">false</PartialBreakByDamagedCollision>
+				<IsZeroGravity type="Bool">false</IsZeroGravity>
+				<Respawn type="Bool">false</Respawn>
+				<RespawnDelay type="Float">0</RespawnDelay>
+				<RespawnTriggerType type="Enum">0</RespawnTriggerType>
+				<AutoResize type="Bool">false</AutoResize>
+				<ControlChildren type="Bool">false</ControlChildren>
+				<DisappearChildrenImmediately type="Bool">false</DisappearChildrenImmediately>
+				<IsHighPriorityTarget type="Bool">false</IsHighPriorityTarget>
+				<IsLandableOnBrokenModel type="Bool">false</IsLandableOnBrokenModel>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<PowerUpBoosterBounceBack type="Bool">false</PowerUpBoosterBounceBack>
+				<PowerUpSpringPunchCrashThrough type="Bool">false</PowerUpSpringPunchCrashThrough>
+				<IgnoreAttackPower type="Bool">false</IgnoreAttackPower>
+				<RotateEffectToAttackDir type="Bool">false</RotateEffectToAttackDir>
+				<DetectWater type="Bool">true</DetectWater>
+				<NoWaterSplashEffect type="Bool">false</NoWaterSplashEffect>
+				<MaxWaterSplashEffect type="Int">5</MaxWaterSplashEffect>
+				<SetDitherAfterBreak type="Bool">true</SetDitherAfterBreak>
+				<EmissiveMaterialName type="String" />
+				<EmissiveScaleDay type="Float">1</EmissiveScaleDay>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<SurfaceEffectOdx type="String">surface_effect_breakable</SurfaceEffectOdx>
+				<RandomAnim type="Bool">false</RandomAnim>
+				<Color type="Enum">0</Color>
+				<TransparencyModel type="Bool">false</TransparencyModel>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2A8ECEE3-4BCC-3586-A532-F886CF6D4731</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_treasure_box2_pos|anim_treasure_box2_fall</Name>
+			<Lox>joint</Lox>
+			<Parent>E97488C0-4A39-F32C-BB44-77A2FB86254C</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D9DEF4D9-49D7-14F6-8051-70B07642A07A</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_treasure_box2_pos|shake_camera_event9</Name>
+			<Lox>shake_camera_event</Lox>
+			<Parent>E97488C0-4A39-F32C-BB44-77A2FB86254C</Parent>
+			<Attributes>
+				<Position type="Vector3">0.152563 0 0</Position>
+				<Trigger type="Link">038B168E-4522-C499-E27D-57BC6BD47731,DD227CD4-46D2-C41F-3F12-9CA81AE065E7</Trigger>
+				<ShakeType type="Enum">0</ShakeType>
+				<BlendType type="Enum">0</BlendType>
+				<Amplitude type="Float">0.01</Amplitude>
+				<Duration type="Float">0.3</Duration>
+				<Damping type="Float">1</Damping>
+				<Delay type="Float">0</Delay>
+				<PlayerDistance type="Float">3</PlayerDistance>
+				<OneShot type="Bool">true</OneShot>
+				<DisabledByTimeStop type="Bool">false</DisabledByTimeStop>
+				<Omega type="Float">-1</Omega>
+				<Frequency type="Float">1</Frequency>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>913033D7-48C1-2850-B0D4-E9BA0BC9E69F</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_treasure_box2_pos|break_dir</Name>
+			<Lox>joint</Lox>
+			<Parent>E97488C0-4A39-F32C-BB44-77A2FB86254C</Parent>
+			<Attributes>
+				<Position type="Vector3">0.177976 0.187542 0</Position>
+				<Rotation type="Quat">-0.523599 3.403391 0 0</Rotation>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3C1026BA-4B2A-3215-E6F7-24A7D9114D9A</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|sand_03</Name>
+			<Lox>joint</Lox>
+			<Parent>14B80032-4F78-B80E-A190-EBA1A69CEEBC</Parent>
+			<Attributes>
+				<Position type="Vector3">-2.979134 -0.3 -0.823102</Position>
+				<Rotation type="Quat">0 -0.087266 0 0</Rotation>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>359321F0-41B5-D90B-1951-188F2B02DB92</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|sand_09</Name>
+			<Lox>joint</Lox>
+			<Parent>14B80032-4F78-B80E-A190-EBA1A69CEEBC</Parent>
+			<Attributes>
+				<Position type="Vector3">1.098168 1.433805 1.283049</Position>
+				<Rotation type="Quat">3.141592 0.349066 2.879793 0</Rotation>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F548CAB9-49C6-C162-A25D-79970D3F82C3</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|sand_13</Name>
+			<Lox>joint</Lox>
+			<Parent>14B80032-4F78-B80E-A190-EBA1A69CEEBC</Parent>
+			<Attributes>
+				<Position type="Vector3">7.011019 3.8 -3.133465</Position>
+				<Rotation type="Quat">0 0.0 0 0</Rotation>
+				<Scale type="Vector3">0.5 0.5 0.5</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6188560F-4E44-DE50-0680-72B2A627429A</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec5_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>14B80032-4F78-B80E-A190-EBA1A69CEEBC</Parent>
+			<Attributes>
+				<Position type="Vector3">1.42398 11.74632 0.38725</Position>
+				<Rotation type="Quat">0 1.22173 0 0</Rotation>
+				<Scale type="Vector3">1 1.00103 0.998971</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F6F6FE95-40D3-6965-0CC9-AFB4C514C990</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec5_pos|anim_wildlife_fennec5_move</Name>
+			<Lox>joint</Lox>
+			<Parent>6188560F-4E44-DE50-0680-72B2A627429A</Parent>
+			<Attributes>
+				<Position type="Vector3">0.25 0 -1.05</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">2FC7518A-4A36-6269-F05A-3BACD9A30F95</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3E902888-4681-6A51-E4DF-1F93D1CAF174</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec5_pos|anim_wildlife_fennec5_move|anim_wildlife_fennec5_rot</Name>
+			<Lox>joint</Lox>
+			<Parent>F6F6FE95-40D3-6965-0CC9-AFB4C514C990</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">2FC7518A-4A36-6269-F05A-3BACD9A30F95</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2A28C576-4EE1-331A-DA99-23B54518D3E7</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec5_pos|anim_wildlife_fennec5_move|anim_wildlife_fennec5_rot|wildlife_fennec5</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>3E902888-4681-6A51-E4DF-1F93D1CAF174</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.33 0.33 0.33</Scale>
+				<Odx type="String">wildlife_fennec</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">idle_smile</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0.148227</AnimationIdleStartTime>
+				<AnimLodEnabled type="Bool">true</AnimLodEnabled>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">2FC7518A-4A36-6269-F05A-3BACD9A30F95</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">move_locomotion</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">0.25</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>859C39F5-490B-FDC6-6AB8-BD9BF40CE3A1</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec4_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>14B80032-4F78-B80E-A190-EBA1A69CEEBC</Parent>
+			<Attributes>
+				<Position type="Vector3">1.386197 11.694016 0.881238</Position>
+				<Rotation type="Quat">0 0.349066 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>986C13F7-45C7-8E4F-6D85-E1A9F8D065A8</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec4_pos|anim_wildlife_fennec4_move</Name>
+			<Lox>joint</Lox>
+			<Parent>859C39F5-490B-FDC6-6AB8-BD9BF40CE3A1</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.777427 0 -0.935329</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">2FC7518A-4A36-6269-F05A-3BACD9A30F95</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3AB35CD3-47B3-3CC0-3EF0-E2B236A11175</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec4_pos|anim_wildlife_fennec4_move|anim_wildlife_fennec4_rot</Name>
+			<Lox>joint</Lox>
+			<Parent>986C13F7-45C7-8E4F-6D85-E1A9F8D065A8</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">0 -2.70526 0 0</Rotation>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">2FC7518A-4A36-6269-F05A-3BACD9A30F95</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6C8D5235-421A-3A83-F443-28809A06C6A7</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec4_pos|anim_wildlife_fennec4_move|anim_wildlife_fennec4_rot|wildlife_fennec4</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>3AB35CD3-47B3-3CC0-3EF0-E2B236A11175</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.33 0.33 0.33</Scale>
+				<OdxVariation type="Enum">~4v</OdxVariation>
+				<Odx type="String">wildlife_fennec~~4v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">idle</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0.185998</AnimationIdleStartTime>
+				<AnimLodEnabled type="Bool">true</AnimLodEnabled>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">2FC7518A-4A36-6269-F05A-3BACD9A30F95</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">move_locomotion</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">0.25</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F3F1E311-4358-2536-CCF2-91AE25F92B2E</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec3_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>14B80032-4F78-B80E-A190-EBA1A69CEEBC</Parent>
+			<Attributes>
+				<Position type="Vector3">1.436506 11.738566 0.10034</Position>
+				<Rotation type="Quat">0.0 0.935628 0 0</Rotation>
+				<Scale type="Vector3">1.017239 1.000003 0.983051</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B1BD0F34-4BB0-8EB5-7C76-7BA2D84D9CA8</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec3_pos|anim_wildlife_fennec3_move</Name>
+			<Lox>joint</Lox>
+			<Parent>F3F1E311-4358-2536-CCF2-91AE25F92B2E</Parent>
+			<Attributes>
+				<Position type="Vector3">0.5 0 -1.2</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">2FC7518A-4A36-6269-F05A-3BACD9A30F95</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F943C192-4BB1-030B-3B85-1C8C60AC95E7</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec3_pos|anim_wildlife_fennec3_move|anim_wildlife_fennec3_rot</Name>
+			<Lox>joint</Lox>
+			<Parent>B1BD0F34-4BB0-8EB5-7C76-7BA2D84D9CA8</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">0 2.792526 0 0</Rotation>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">2FC7518A-4A36-6269-F05A-3BACD9A30F95</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C9843124-482D-CA9D-39E2-04851682CF20</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|anim_wildlife_fennec3_pos|anim_wildlife_fennec3_move|anim_wildlife_fennec3_rot|wildlife_fennec3</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>F943C192-4BB1-030B-3B85-1C8C60AC95E7</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.33 0.33 0.33</Scale>
+				<OdxVariation type="Enum">~4v</OdxVariation>
+				<Odx type="String">wildlife_fennec~~4v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">idle_around</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<AnimLodEnabled type="Bool">true</AnimLodEnabled>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">2FC7518A-4A36-6269-F05A-3BACD9A30F95</Trigger>
+						<TriggerDelay type="Float">0.1</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">move_locomotion</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2FC7518A-4A36-6269-F05A-3BACD9A30F95</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_02|trigger_wildlife_runaway</Name>
+			<Lox>trigger</Lox>
+			<Parent>14B80032-4F78-B80E-A190-EBA1A69CEEBC</Parent>
+			<Attributes>
+				<Position type="Vector3">1.25 11.1 3.6</Position>
+				<Scale type="Vector3">4.516106 1.809184 1.0</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03</Name>
+			<Lox>joint</Lox>
+			<Parent>FDD8B469-40FC-B06D-A089-B882867FA371</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.75 -8.05 -68.8</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>39EF635B-436B-E03C-59DF-C68E8ADC744E</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|blueprint_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Parent>
+			<ParentJoint>jnt_spine_1</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">1.25 9.7 -11.65</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>303F1710-4C7C-9933-7F69-4982F0A67899</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|blueprint_pos|transition_joint</Name>
+			<Lox>transition_joint</Lox>
+			<Parent>39EF635B-436B-E03C-59DF-C68E8ADC744E</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<FollowStartBeforeTrigger type="Bool">false</FollowStartBeforeTrigger>
+				<PostUpdate type="Bool">false</PostUpdate>
+				<Duration type="Float">1</Duration>
+				<Curve type="Enum">0</Curve>
+				<ApplyX type="Bool">true</ApplyX>
+				<ApplyY type="Bool">true</ApplyY>
+				<ApplyZ type="Bool">true</ApplyZ>
+				<ApplyRotation type="Bool">true</ApplyRotation>
+				<Correct1FrameDelay type="Bool">false</Correct1FrameDelay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FC517CE4-4417-33D7-428D-CA8F636D07C4</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|blueprint_pos|anim_blueprint_event</Name>
+			<Lox>joint</Lox>
+			<Parent>39EF635B-436B-E03C-59DF-C68E8ADC744E</Parent>
+			<Attributes>
+				<Position type="Vector3">0.513778 -1.65 -1.89929</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">CA6BD2E8-4200-A854-BD03-8CBDAF62CD1D</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5B63C7A5-4A08-91D5-3A9D-9B998D16CB4A</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|blueprint_pos|anim_blueprint_event|puzzle_piece</Name>
+			<Lox>blueprint</Lox>
+			<Parent>FC517CE4-4417-33D7-428D-CA8F636D07C4</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.4 1.4 1.4</Scale>
+				<Odx type="String">puzzle_piece</Odx>
+				<BlueprintId type="String">39</BlueprintId>
+				<SpawnTrigger type="Link">1E60B720-461B-D083-BD94-29810CA0993D</SpawnTrigger>
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<SpawnAnimation type="Bool">true</SpawnAnimation>
+				<GetTrigger type="Link">2D23B4B4-4896-919A-F13E-55BD3B78104E</GetTrigger>
+				<AppearFromObject type="Bool">false</AppearFromObject>
+				<AnimGet type="String">get</AnimGet>
+				<TransparentOdx type="String">puzzle_piece_transparent</TransparentOdx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2D23B4B4-4896-919A-F13E-55BD3B78104E</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|blueprint_pos|anim_blueprint_event|puzzle_piece|trigger_get1</Name>
+			<Lox>trigger</Lox>
+			<Parent>5B63C7A5-4A08-91D5-3A9D-9B998D16CB4A</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.8 0.6 0.8</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">2</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A534508B-4E95-D91E-5F6C-46AFFAF6F78C</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote</Name>
+			<Lox>joint</Lox>
+			<Parent>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">0 0 0.087266 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E423A6E2-429B-160E-6887-CEBC95875C8B</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set</Name>
+			<Lox>joint</Lox>
+			<Parent>A534508B-4E95-D91E-5F6C-46AFFAF6F78C</Parent>
+			<Attributes>
+				<Position type="Vector3">2.9 7.26 -4.4</Position>
+				<Scale type="Vector3">1.0 1 1</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>28B91574-48D0-B1C4-1A22-74BE8006B120</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2</Name>
+			<Lox>joint</Lox>
+			<Parent>E423A6E2-429B-160E-6887-CEBC95875C8B</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.955867 0.922167 1.09861</Position>
+				<Rotation type="Quat">0.261799 1.48353 -0.523599 0</Rotation>
+				<Scale type="Vector3">1.0 1 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>12F364A0-4938-944B-3389-18BC948D335B</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|wildlife_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>28B91574-48D0-B1C4-1A22-74BE8006B120</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.0 -1.444869</Position>
+				<Scale type="Vector3">1 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6244D869-4775-A784-A818-C9A5537400B0</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|wildlife_pos|anim_wildlife_run</Name>
+			<Lox>joint</Lox>
+			<Parent>12F364A0-4938-944B-3389-18BC948D335B</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0.0 6.4</Position>
+				<Scale type="Vector3">1 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">28D7C9A9-4180-7D03-F54C-B1B7EDED599F</StartTrigger>
+				<Speed type="Float">0.23</Speed>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>CAF367AF-43F4-A2D8-4783-C0B0B5A2CB0B</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|wildlife_pos|anim_wildlife_run|wildlife_fennec2</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>6244D869-4775-A784-A818-C9A5537400B0</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.156 0.0 -0.268131</Position>
+				<Scale type="Vector3">0.33 0.33 0.33</Scale>
+				<OdxVariation type="Enum">~4v</OdxVariation>
+				<Odx type="String">wildlife_fennec~~4v</Odx>
+				<HasCollision type="Bool">false</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">move_locomotion</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<AnimLodEnabled type="Bool">true</AnimLodEnabled>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>739C3CF3-40B8-0B00-1B88-2AAA23DD8C1C</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|wildlife_pos|anim_wildlife_run|wildlife_fennec</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>6244D869-4775-A784-A818-C9A5537400B0</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0.0 0.244869</Position>
+				<Scale type="Vector3">0.33 0.33 0.33</Scale>
+				<OdxVariation type="Enum">~4v</OdxVariation>
+				<Odx type="String">wildlife_fennec~~4v</Odx>
+				<HasCollision type="Bool">false</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">move_locomotion</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0.5</AnimationIdleStartTime>
+				<AnimLodEnabled type="Bool">true</AnimLodEnabled>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3016ADEA-408F-47ED-8846-0DB7784CBADC</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|wildlife_pos|anim_wildlife_run|wildlife_fennec1</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>6244D869-4775-A784-A818-C9A5537400B0</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.121 -0.05 -0.049131</Position>
+				<Scale type="Vector3">0.33 0.33 0.33</Scale>
+				<Odx type="String">wildlife_fennec</Odx>
+				<HasCollision type="Bool">false</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">move_locomotion</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">1</AnimationIdleStartTime>
+				<AnimLodEnabled type="Bool">true</AnimLodEnabled>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0B77477F-4AF8-1D38-665E-8B96E6FD59C1</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|enemy_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>28B91574-48D0-B1C4-1A22-74BE8006B120</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -2.644869</Position>
+				<Scale type="Vector3">1 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7D24A372-46E3-9C7E-0CD3-6D923C166129</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|enemy_pos|anim_enemy_run</Name>
+			<Lox>joint</Lox>
+			<Parent>0B77477F-4AF8-1D38-665E-8B96E6FD59C1</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0.44981 6.395642</Position>
+				<Rotation type="Quat">-0.174533 0 0 0</Rotation>
+				<Scale type="Vector3">1 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">28D7C9A9-4180-7D03-F54C-B1B7EDED599F</StartTrigger>
+				<StopTrigger type="Link">1E60B720-461B-D083-BD94-29810CA0993D</StopTrigger>
+				<Speed type="Float">0.23</Speed>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7963A84E-44BB-3AB0-B386-58B623AF46E4</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|enemy_pos|anim_enemy_run|sublevel_locator_effect</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>7D24A372-46E3-9C7E-0CD3-6D923C166129</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<SuspendTrigger type="Link">1E60B720-461B-D083-BD94-29810CA0993D</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>CA6BD2E8-4200-A854-BD03-8CBDAF62CD1D</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|enemy_pos|anim_enemy_run|trigger_enemy_deth</Name>
+			<Lox>trigger</Lox>
+			<Parent>7D24A372-46E3-9C7E-0CD3-6D923C166129</Parent>
+			<Attributes>
+				<Position type="Vector3">7.852964 1.020262 -2.095118</Position>
+				<Rotation type="Quat">-0.610865 0 0 0</Rotation>
+				<Scale type="Vector3">1.408175 1.408175 1.408175</Scale>
+				<Target type="Enum">5</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">true</OnceShot>
+				<Targets type="Link">FF9D1DC0-40B9-F172-F77B-ACB68F92977D</Targets>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>156B1656-40E1-2FDC-2884-B9899572B112</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|enemy_pos|anim_enemy_run|offset3</Name>
+			<Lox>joint</Lox>
+			<Parent>7D24A372-46E3-9C7E-0CD3-6D923C166129</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.0 -0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FF9D1DC0-40B9-F172-F77B-ACB68F92977D</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|enemy_pos|anim_enemy_run|offset3|anim_enemy_hit_trans</Name>
+			<Lox>joint</Lox>
+			<Parent>156B1656-40E1-2FDC-2884-B9899572B112</Parent>
+			<Attributes>
+				<Position type="Vector3">8.654878 0.45 -1.75</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">1E60B720-461B-D083-BD94-29810CA0993D</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>14086E46-4C6F-2E55-BE9D-7E811790407D</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|enemy_pos|anim_enemy_run|offset3|anim_enemy_hit_trans|anim_enemy_hit_rote</Name>
+			<Lox>joint</Lox>
+			<Parent>FF9D1DC0-40B9-F172-F77B-ACB68F92977D</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">0 5.004823 -5.347391 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">1E60B720-461B-D083-BD94-29810CA0993D</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3C2628D6-468E-558F-58FE-6E88609348FF</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|enemy_pos|anim_enemy_run|offset3|anim_enemy_hit_trans|anim_enemy_hit_rote|sublevel_locator2</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>14086E46-4C6F-2E55-BE9D-7E811790407D</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<ResumeTrigger type="Link">1E60B720-461B-D083-BD94-29810CA0993D</ResumeTrigger>
+				<SuspendTrigger type="Link">14086E46-4C6F-2E55-BE9D-7E811790407D</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>72F80108-4FDE-F586-29FD-E8AA4962CB36</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|run_event_set|offset2|enemy_pos|anim_enemy_run|shake_camera_event_hit</Name>
+			<Lox>shake_camera_event</Lox>
+			<Parent>7D24A372-46E3-9C7E-0CD3-6D923C166129</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1 1 1.0</Scale>
+				<Trigger type="Link">1E60B720-461B-D083-BD94-29810CA0993D</Trigger>
+				<ShakeType type="Enum">0</ShakeType>
+				<BlendType type="Enum">0</BlendType>
+				<Amplitude type="Float">0.015</Amplitude>
+				<Duration type="Float">0.5</Duration>
+				<Damping type="Float">0.5</Damping>
+				<Delay type="Float">0</Delay>
+				<PlayerDistance type="Float">3</PlayerDistance>
+				<OneShot type="Bool">false</OneShot>
+				<DisabledByTimeStop type="Bool">false</DisabledByTimeStop>
+				<Omega type="Float">-1</Omega>
+				<Frequency type="Float">1</Frequency>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8A8662F0-4BEF-FD2E-3FD4-948C2AC4F204</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|sand_07</Name>
+			<Lox>joint</Lox>
+			<Parent>A534508B-4E95-D91E-5F6C-46AFFAF6F78C</Parent>
+			<Attributes>
+				<Position type="Vector3">3.5 -0.0 0.0</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B049ED4D-4342-A221-CEAD-09988F840CF2</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|offset_rote|sand_11</Name>
+			<Lox>joint</Lox>
+			<Parent>A534508B-4E95-D91E-5F6C-46AFFAF6F78C</Parent>
+			<Attributes>
+				<Position type="Vector3">7.05 -0.95 -7.5</Position>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4028A1B6-48A2-8BA3-F31C-0395B254265B</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|controller_ship_camera_trigger_fit</Name>
+			<Lox>controller_ship_camera_trigger</Lox>
+			<Parent>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Parent>
+			<Attributes>
+				<Position type="Vector3">1.55 7.9 -1.5</Position>
+				<Scale type="Vector3">19.123839 12.372469 12.502267</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Reset type="Bool">false</Reset>
+				<TargetOffset type="Vector3">0 0.22 0.4</TargetOffset>
+				<EyeOffset type="Vector3">0 0.3 -0.9</EyeOffset>
+				<Fov type="Float">70</Fov>
+				<Omega type="Float">30</Omega>
+				<MoveX type="Float">1</MoveX>
+				<MoveXOmega type="Float">-1</MoveXOmega>
+				<ParamOmega type="Float">1</ParamOmega>
+				<YUpAlways type="Bool">true</YUpAlways>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>28D7C9A9-4180-7D03-F54C-B1B7EDED599F</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|trigger_wildrife_run_start</Name>
+			<Lox>trigger</Lox>
+			<Parent>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Parent>
+			<Attributes>
+				<Position type="Vector3">1.237964 6.589772 8.757023</Position>
+				<Rotation type="Quat">3.129072 0.025165 2.345589 0</Rotation>
+				<Scale type="Vector3">15.261711 7.0 1.0</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9242879D-40CB-A9AF-29C3-7FBDD107CF65</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|controller_ship_camera_trigger_land</Name>
+			<Lox>controller_ship_camera_trigger</Lox>
+			<Parent>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Parent>
+			<Attributes>
+				<Position type="Vector3">1.55 7.9 -29.0</Position>
+				<Scale type="Vector3">19.123839 12.372469 12.502267</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Reset type="Bool">false</Reset>
+				<TargetOffset type="Vector3">0 0.22 0.4</TargetOffset>
+				<EyeOffset type="Vector3">0 0.1 -0.8</EyeOffset>
+				<Fov type="Float">70</Fov>
+				<Omega type="Float">30</Omega>
+				<MoveX type="Float">1</MoveX>
+				<MoveXOmega type="Float">-1</MoveXOmega>
+				<ParamOmega type="Float">1</ParamOmega>
+				<YUpAlways type="Bool">true</YUpAlways>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6DC67231-408C-E540-8C69-7A81A7955159</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|controller_ship_camera_trigger_fit1</Name>
+			<Lox>controller_ship_camera_trigger</Lox>
+			<Parent>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Parent>
+			<Attributes>
+				<Position type="Vector3">1.55 7.9 20.35</Position>
+				<Scale type="Vector3">19.123839 12.372469 9.081563</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Reset type="Bool">false</Reset>
+				<TargetOffset type="Vector3">0 0.22 0.3</TargetOffset>
+				<EyeOffset type="Vector3">0 0.3 -1</EyeOffset>
+				<Fov type="Float">70</Fov>
+				<Omega type="Float">30</Omega>
+				<MoveX type="Float">1</MoveX>
+				<MoveXOmega type="Float">-1</MoveXOmega>
+				<ParamOmega type="Float">1</ParamOmega>
+				<YUpAlways type="Bool">true</YUpAlways>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2485ED6C-4D46-0DB0-46A1-C0B5B281F9E0</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|controller_ship_camera_trigger_fit2</Name>
+			<Lox>controller_ship_camera_trigger</Lox>
+			<Parent>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.25 7.9 9.9</Position>
+				<Scale type="Vector3">3.721512 12.372469 4.648437</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Reset type="Bool">false</Reset>
+				<TargetOffset type="Vector3">0 0.22 0.4</TargetOffset>
+				<EyeOffset type="Vector3">0.1 0.3 -0.9</EyeOffset>
+				<Fov type="Float">70</Fov>
+				<Omega type="Float">30</Omega>
+				<MoveX type="Float">1</MoveX>
+				<MoveXOmega type="Float">-1</MoveXOmega>
+				<ParamOmega type="Float">1</ParamOmega>
+				<YUpAlways type="Bool">true</YUpAlways>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F9FA2ADA-4B9A-821A-8BD8-C59DE15C47DC</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|controller_ship_move_x_trigger_1</Name>
+			<Lox>controller_ship_move_x_trigger</Lox>
+			<Parent>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Parent>
+			<Attributes>
+				<Position type="Vector3">1.898863 7.91235 22.480491</Position>
+				<Scale type="Vector3">7.571163 4.765025 1.0</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Reset type="Bool">false</Reset>
+				<MoveX type="Float">0.917</MoveX>
+				<MoveXFilter type="Float">-1</MoveXFilter>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8E95EE8F-4E1A-E041-6423-01B7F88C6DDE</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|controller_ship_move_x_trigger_2</Name>
+			<Lox>controller_ship_move_x_trigger</Lox>
+			<Parent>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Parent>
+			<Attributes>
+				<Position type="Vector3">1.898863 7.612828 12.942894</Position>
+				<Scale type="Vector3">7.571163 4.765025 1.0</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Reset type="Bool">false</Reset>
+				<MoveX type="Float">0.9</MoveX>
+				<MoveXFilter type="Float">-1</MoveXFilter>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>86F466E2-4151-4480-DE5A-BD98F96714C4</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|controller_ship_move_x_trigger_3</Name>
+			<Lox>controller_ship_move_x_trigger</Lox>
+			<Parent>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Parent>
+			<Attributes>
+				<Position type="Vector3">1.898863 7.612828 3.622869</Position>
+				<Scale type="Vector3">7.571163 4.765025 1.0</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Reset type="Bool">false</Reset>
+				<MoveX type="Float">0.4</MoveX>
+				<MoveXFilter type="Float">-1</MoveXFilter>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>534F40F9-4C6D-B754-6DAB-C18094967EB3</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_03|controller_ship_move_x_trigger_4_reset</Name>
+			<Lox>controller_ship_move_x_trigger</Lox>
+			<Parent>01A2D315-4D9E-7786-87CC-9D9E1CB94962</Parent>
+			<Attributes>
+				<Position type="Vector3">1.898863 7.612828 -5.5</Position>
+				<Scale type="Vector3">7.571163 4.765025 1.0</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Reset type="Bool">true</Reset>
+				<MoveX type="Float">-1</MoveX>
+				<MoveXFilter type="Float">-1</MoveXFilter>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8DD5C898-46FC-0E05-6B94-188B667EABCE</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_04</Name>
+			<Lox>joint</Lox>
+			<Parent>FDD8B469-40FC-B06D-A089-B882867FA371</Parent>
+			<Attributes>
+				<Position type="Vector3">0.2 0.15 -81.35</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>60F15706-403A-655E-5615-B7B1FD6BBD2A</Uuid>
+			<Name>|level|first_half_sections|controller_ship_sec|field1|sublevel_locator_for_delete|set_04|sublevel_locator5</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>8DD5C898-46FC-0E05-6B94-188B667EABCE</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -0.0 0.0</Position>
+				<Scale type="Vector3">1.428571 1.428571 1.428571</Scale>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<ResumeTrigger type="Link">5FD94DD2-E64D-49E5-9582-1974CB0D576E</ResumeTrigger>
+				<SuspendTrigger type="Link">18322066-4500-4B32-A4DC-8ABC8E11D7D6</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/wildlife_fennec</Odx>
+		<Odx>prein/characters/odx/wildlife_fennec~~4v</Odx>
+		<Odx>prein/characters/odx/wildlife_meerkat~~2v</Odx>
+		<Odx>prein/characters/odx/wildlife_meerkat~~3v</Odx>
+		<Odx>prein/common/odx/puzzle_piece</Odx>
+		<Odx>prein/common/odx/puzzle_piece_transparent</Odx>
+		<Odx>prein/common/odx/treasure_box_blue</Odx>
+		<Odx>prein/common/odx/treasure_box_blue_break</Odx>
+		<Lox>blueprint</Lox>
+		<Lox>controller_ship_camera_trigger</Lox>
+		<Lox>controller_ship_move_x_trigger</Lox>
+		<Lox>joint</Lox>
+		<Lox>shake_camera_event</Lox>
+		<Lox>sublevel_locator</Lox>
+		<Lox>transition_joint</Lox>
+		<Lox>treasure_box</Lox>
+		<Lox>trigger</Lox>
+		<Lox>wildlife_multistate</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>puzzle_piece:get</OdxAnim>
+		<OdxAnim>wildlife_fennec:damage</OdxAnim>
+		<OdxAnim>wildlife_fennec:idle_smile</OdxAnim>
+		<OdxAnim>wildlife_fennec:move_locomotion</OdxAnim>
+		<OdxAnim>wildlife_fennec~~4v:damage</OdxAnim>
+		<OdxAnim>wildlife_fennec~~4v:idle</OdxAnim>
+		<OdxAnim>wildlife_fennec~~4v:idle_around</OdxAnim>
+		<OdxAnim>wildlife_fennec~~4v:move_locomotion</OdxAnim>
+		<OdxAnim>wildlife_meerkat~~2v:damage</OdxAnim>
+		<OdxAnim>wildlife_meerkat~~2v:disappear_fast</OdxAnim>
+		<OdxAnim>wildlife_meerkat~~2v:idle2</OdxAnim>
+		<OdxAnim>wildlife_meerkat~~2v:idle3</OdxAnim>
+		<OdxAnim>wildlife_meerkat~~3v:damage</OdxAnim>
+		<OdxAnim>wildlife_meerkat~~3v:disappear_fast</OdxAnim>
+		<OdxAnim>wildlife_meerkat~~3v:idle</OdxAnim>
+	</References>
+</Level>

@@ -1,0 +1,182 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>D4585A88-411F-3EE6-F78F-71982B1C5000</Uuid>
+			<Name>|outro_final|offset_goal|event_set_new|sublevel_locator_bird_show|path_offset_pos|path_offset_direction|hit_tgt_set|trigger_offset|sublevel_locator_set_hide|anim_trigger_hit_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>CECAECB7-4826-5B2A-C62F-76A452F52388</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0.0 0</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>28DFBEF1-4655-D08F-9324-D1A1836E1EFD</Uuid>
+			<Name>|outro_final|offset_goal|event_set_new|sublevel_locator_bird_show|path_offset_pos|path_offset_direction|hit_tgt_set|trigger_offset|sublevel_locator_set_hide|anim_trigger_hit_pos|anim_trigger_hit_active</Name>
+			<Lox>joint</Lox>
+			<Parent>D4585A88-411F-3EE6-F78F-71982B1C5000</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B6A31C6F-4090-B473-6E66-3FA3043F81BE</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>09C8DF71-45B9-FFE0-23B6-44B4DD1BD57A</Uuid>
+			<Name>|outro_final|offset_goal|event_set_new|sublevel_locator_bird_show|path_offset_pos|path_offset_direction|hit_tgt_set|trigger_offset|sublevel_locator_set_hide|anim_trigger_hit_pos|anim_trigger_hit_active|anim_trigger_hit_loop</Name>
+			<Lox>joint</Lox>
+			<Parent>28DFBEF1-4655-D08F-9324-D1A1836E1EFD</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">201FEFE8-4B8B-BAA4-00E8-ACA68B7A8C1C</StartTrigger>
+				<StopTrigger type="Link">3B28F496-40C2-A51C-EBCA-B4BFE4ECF187</StopTrigger>
+				<StopBehavior type="Enum">4</StopBehavior>
+				<Loop type="Bool">true</Loop>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>134E0819-4978-6DF6-A8A0-D8815E256E4A</Uuid>
+			<Name>|outro_final|offset_goal|event_set_new|sublevel_locator_bird_show|path_offset_pos|path_offset_direction|hit_tgt_set|trigger_offset|sublevel_locator_set_hide|anim_trigger_hit_pos|anim_trigger_hit_active|anim_trigger_hit_loop|effect_goal_minigame_target_fx</Name>
+			<Lox>bg_effect</Lox>
+			<Parent>09C8DF71-45B9-FFE0-23B6-44B4DD1BD57A</Parent>
+			<Attributes>
+				<OdxDir>prein/effects</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 -2.6</Position>
+				<Scale type="Vector3">3.3 3.3 3.3</Scale>
+				<Odx type="String">goal_minigame_target_fx</Odx>
+				<Animation type="String">play</Animation>
+				<TriggerType type="Enum">0</TriggerType>
+				<Delay type="Float">0</Delay>
+				<StopAnimation type="String" />
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<IsOnce type="Bool">false</IsOnce>
+				<ColorMul type="Vector3">1 1 1</ColorMul>
+				<AlphaMul type="Float">1</AlphaMul>
+				<SpawnMul type="Float">1</SpawnMul>
+				<TimeMul type="Float">1</TimeMul>
+				<RepeatType type="Enum">0</RepeatType>
+				<IntervalMin type="Float">0</IntervalMin>
+				<IntervalMax type="Float">1</IntervalMax>
+				<SpawnMulMin type="Float">0</SpawnMulMin>
+				<SpawnMulMax type="Float">1</SpawnMulMax>
+				<InheritVisibility type="Bool">true</InheritVisibility>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>92ED8A93-466F-D124-73D2-CFACF407B338</Uuid>
+			<Name>|outro_final|offset_goal|event_set_new|sublevel_locator_bird_show|path_offset_pos|path_offset_direction|hit_tgt_set|trigger_offset|sublevel_locator_set_hide|anim_trigger_hit_pos|anim_trigger_hit_active|anim_trigger_hit_loop|trigger_miss_start</Name>
+			<Lox>trigger</Lox>
+			<Parent>09C8DF71-45B9-FFE0-23B6-44B4DD1BD57A</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 10 -0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9FD129F2-4AE6-501F-159E-079314E072B7</Uuid>
+			<Name>|outro_final|offset_goal|event_set_new|sublevel_locator_bird_show|path_offset_pos|path_offset_direction|hit_tgt_set|trigger_offset|sublevel_locator_set_hide|anim_trigger_hit_pos|anim_trigger_hit_active|anim_trigger_hit_loop|trigger_hit_start</Name>
+			<Lox>trigger</Lox>
+			<Parent>09C8DF71-45B9-FFE0-23B6-44B4DD1BD57A</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5D7A4EA0-4C23-C9D5-D72F-0EA1F04ABB7F</Uuid>
+			<Name>|outro_final|offset_goal|event_set_new|sublevel_locator_bird_show|path_offset_pos|path_offset_direction|hit_tgt_set|trigger_offset|sublevel_locator_set_hide|anim_trigger_hit_pos|anim_trigger_hit_active|anim_trigger_hit_loop|trigger_active_area</Name>
+			<Lox>trigger</Lox>
+			<Parent>09C8DF71-45B9-FFE0-23B6-44B4DD1BD57A</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<Target type="Enum">5</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<Targets type="Link">D4585A88-411F-3EE6-F78F-71982B1C5000</Targets>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>789EC48E-444D-DDD9-1E52-F09221DA1E06</Uuid>
+			<Name>|outro_final|offset_goal|event_set_new|sublevel_locator_bird_show|path_offset_pos|path_offset_direction|hit_tgt_set|trigger_offset|sublevel_locator_set_hide|anim_trigger_hit_pos|anim_trigger_hit_active|anim_trigger_hit_loop|controller_ship_action_trigger_hit_stop_success</Name>
+			<Lox>controller_ship_action_trigger</Lox>
+			<Parent>09C8DF71-45B9-FFE0-23B6-44B4DD1BD57A</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0 -0.0</Position>
+				<Scale type="Vector3">0.8 0.8 0.8</Scale>
+				<Shape type="Enum">0</Shape>
+				<Target type="Enum">1</Target>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<ActionType type="Enum">1</ActionType>
+				<DummyOdx type="String">controller_ship_art</DummyOdx>
+				<AnimationName type="String">outro_event</AnimationName>
+				<AnimationBlendDuration type="Float">0</AnimationBlendDuration>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4B32C790-4158-1095-1895-65BDBBA94CF7</Uuid>
+			<Name>|outro_final|offset_goal|event_set_new|sublevel_locator_bird_show|path_offset_pos|path_offset_direction|hit_tgt_set|trigger_offset|sublevel_locator_set_hide|anim_trigger_hit_pos|anim_trigger_hit_active|anim_trigger_hit_loop|controller_ship_action_trigger_hit_stop_miss</Name>
+			<Lox>controller_ship_action_trigger</Lox>
+			<Parent>09C8DF71-45B9-FFE0-23B6-44B4DD1BD57A</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 10 -0.0</Position>
+				<Scale type="Vector3">0.8 0.8 0.8</Scale>
+				<Shape type="Enum">0</Shape>
+				<Target type="Enum">1</Target>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<ActionType type="Enum">1</ActionType>
+				<DummyOdx type="String">controller_ship_art</DummyOdx>
+				<AnimationName type="String">outro_event_miss</AnimationName>
+				<AnimationBlendDuration type="Float">0</AnimationBlendDuration>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/common/odx/controller_ship_art</Odx>
+		<Odx>prein/effects/odx/goal_minigame_target_fx</Odx>
+		<Lox>bg_effect</Lox>
+		<Lox>controller_ship_action_trigger</Lox>
+		<Lox>joint</Lox>
+		<Lox>trigger</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>controller_ship_art:outro_event</OdxAnim>
+		<OdxAnim>controller_ship_art:outro_event_miss</OdxAnim>
+		<OdxAnim>goal_minigame_target_fx:play</OdxAnim>
+	</References>
+</Level>

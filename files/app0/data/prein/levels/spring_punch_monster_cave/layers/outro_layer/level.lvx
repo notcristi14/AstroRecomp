@@ -1,0 +1,2521 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>F358A855-4C05-53FC-3A91-EDBC2825F6C4</Uuid>
+			<Name>|outro_new</Name>
+			<Lox>joint</Lox>
+			<Prefab>
+				<Belongs>outro_set_new</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>F358A855-4C05-53FC-3A91-EDBC2825F6C4</RootUuid>
+				<CreateTime>1698132495.9613197</CreateTime>
+				<Source>F0EA0987-42BA-4D5A-A9F7-A6BF37D0CA9B</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2DA53CB9-4E53-1D3B-9661-FEA58A7DFBB8</Uuid>
+			<Name>|outro_new|outro_system_set</Name>
+			<Lox>joint</Lox>
+			<Parent>F358A855-4C05-53FC-3A91-EDBC2825F6C4</Parent>
+			<Prefab>
+				<Belongs>outro_set_new</Belongs>
+				<RootUuid>F358A855-4C05-53FC-3A91-EDBC2825F6C4</RootUuid>
+				<CreateTime>1698132495.9613197</CreateTime>
+				<Source>8D610A9E-4006-AD9F-191B-34B906395C83</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>54A6F6EB-4692-F048-F964-1198EA965F19</Uuid>
+			<Name>|outro_new|outro_system_set|trigger_and_sound_set</Name>
+			<Lox>joint</Lox>
+			<Parent>2DA53CB9-4E53-1D3B-9661-FEA58A7DFBB8</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1786E5D2-4378-782A-9624-D28B309404E2</Uuid>
+			<Name>|outro_new|outro_system_set|trigger_and_sound_set|delay_trigger_event_start</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>54A6F6EB-4692-F048-F964-1198EA965F19</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">0A22BCAA-4010-F7A6-974F-DF9F429AA088</Trigger>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>CD6B69D5-4CBD-8353-F27A-D3B82E679748</Uuid>
+			<Name>|outro_new|outro_system_set|trigger_and_sound_set|delay_trigger_game_start</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>54A6F6EB-4692-F048-F964-1198EA965F19</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">0A22BCAA-4010-F7A6-974F-DF9F429AA088</Trigger>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0.7</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6118E37A-4BFB-FDCC-4EB5-59BC1B3A5E4E</Uuid>
+			<Name>|outro_new|outro_system_set|trigger_and_sound_set|delay_trigger_bg_start</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>54A6F6EB-4692-F048-F964-1198EA965F19</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">0A22BCAA-4010-F7A6-974F-DF9F429AA088</Trigger>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0.9</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1066E728-4CA4-66EF-72CB-97B9CFD7AC32</Uuid>
+			<Name>|outro_new|outro_system_set|trigger_and_sound_set|sound_outro_start</Name>
+			<Lox>bg_effect</Lox>
+			<Parent>54A6F6EB-4692-F048-F964-1198EA965F19</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">sound_outro_start</Odx>
+				<Animation type="String">play</Animation>
+				<Trigger type="Link">1786E5D2-4378-782A-9624-D28B309404E2</Trigger>
+				<TriggerType type="Enum">0</TriggerType>
+				<Delay type="Float">0</Delay>
+				<StopAnimation type="String" />
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<IsOnce type="Bool">true</IsOnce>
+				<ColorMul type="Vector3">1 1 1</ColorMul>
+				<AlphaMul type="Float">1</AlphaMul>
+				<SpawnMul type="Float">1</SpawnMul>
+				<TimeMul type="Float">1</TimeMul>
+				<RepeatType type="Enum">0</RepeatType>
+				<IntervalMin type="Float">0</IntervalMin>
+				<IntervalMax type="Float">1</IntervalMax>
+				<SpawnMulMin type="Float">0</SpawnMulMin>
+				<SpawnMulMax type="Float">1</SpawnMulMax>
+				<InheritVisibility type="Bool">true</InheritVisibility>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B9DAC1DC-4A17-0885-F1BE-4D8E3435056C</Uuid>
+			<Name>|outro_new|outro_system_set|trigger_and_sound_set|sound_outro_hit_sign</Name>
+			<Lox>bg_effect</Lox>
+			<Parent>54A6F6EB-4692-F048-F964-1198EA965F19</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-3.867413 24.675855 -86.933302</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<Odx type="String">sound_outro_hit_sign</Odx>
+				<Animation type="String">play</Animation>
+				<Trigger type="Link">3FD72112-4C67-FFEB-F2C4-39802D97F3C1</Trigger>
+				<TriggerType type="Enum">0</TriggerType>
+				<Delay type="Float">0</Delay>
+				<StopAnimation type="String" />
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<IsOnce type="Bool">false</IsOnce>
+				<ColorMul type="Vector3">1 1 1</ColorMul>
+				<AlphaMul type="Float">1</AlphaMul>
+				<SpawnMul type="Float">1</SpawnMul>
+				<TimeMul type="Float">1</TimeMul>
+				<RepeatType type="Enum">0</RepeatType>
+				<IntervalMin type="Float">0</IntervalMin>
+				<IntervalMax type="Float">1</IntervalMax>
+				<SpawnMulMin type="Float">0</SpawnMulMin>
+				<SpawnMulMax type="Float">1</SpawnMulMax>
+				<InheritVisibility type="Bool">true</InheritVisibility>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>39B24CBC-4C51-1D22-2F99-059ECABBDA04</Uuid>
+			<Name>|outro_new|outro_system_set|trigger_and_sound_set|goal_bgm_settings</Name>
+			<Lox>joint</Lox>
+			<Parent>54A6F6EB-4692-F048-F964-1198EA965F19</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D3B9179C-4EAC-C80A-7047-13A517039AAF</Uuid>
+			<Name>|outro_new|outro_system_set|trigger_and_sound_set|goal_bgm_settings|bgm_player_goal</Name>
+			<Lox>bgm_player</Lox>
+			<Parent>39B24CBC-4C51-1D22-2F99-059ECABBDA04</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Request type="String">ab2_bgm_goal_normal_dynamic_semi_zls</Request>
+				<FilePath type="String" />
+				<PlayTrigger type="Link">6F06813B-4B3E-18D9-E638-098E45A2F7F8</PlayTrigger>
+				<PlayTriggerType type="Enum">0</PlayTriggerType>
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<Volume type="Float">1</Volume>
+				<Delay type="Float">2.8</Delay>
+				<StopFirst type="Bool">false</StopFirst>
+				<FadeInDuration type="Float">0</FadeInDuration>
+				<FadeOutDuration type="Float">0.8</FadeOutDuration>
+				<StopFadeDataDriven type="Bool">true</StopFadeDataDriven>
+				<AutoSetFirstPlay type="Bool">true</AutoSetFirstPlay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C8868FD3-4E48-38A1-DE8B-7486391EEA81</Uuid>
+			<Name>|outro_new|outro_system_set|trigger_and_sound_set|goal_bgm_settings|bgm_controller_goal_default</Name>
+			<Lox>bgm_controller</Lox>
+			<Parent>39B24CBC-4C51-1D22-2F99-059ECABBDA04</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Varibale type="String">bgm_goal_loop</Varibale>
+				<Value type="String">default</Value>
+				<NumericValue type="Float">0</NumericValue>
+				<StopValue type="String" />
+				<StopNumericValue type="Float">0</StopNumericValue>
+				<Trigger type="Link">6F06813B-4B3E-18D9-E638-098E45A2F7F8</Trigger>
+				<TriggerType type="Enum">0</TriggerType>
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<Delay type="Float">0</Delay>
+				<Store type="Bool">false</Store>
+				<IsOnce type="Bool">false</IsOnce>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F541EE7C-4816-2CFA-661D-9787227D5441</Uuid>
+			<Name>|outro_new|outro_system_set|trigger_and_sound_set|goal_bgm_settings|bgm_controller_goal_end</Name>
+			<Lox>bgm_controller</Lox>
+			<Parent>39B24CBC-4C51-1D22-2F99-059ECABBDA04</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Varibale type="String">bgm_goal_loop</Varibale>
+				<Value type="String">end</Value>
+				<NumericValue type="Float">0</NumericValue>
+				<StopValue type="String" />
+				<StopNumericValue type="Float">0</StopNumericValue>
+				<Trigger type="Link">131B6EA9-43C9-CD40-CE7C-22B2D6C2EED5</Trigger>
+				<TriggerType type="Enum">0</TriggerType>
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<Delay type="Float">0.6</Delay>
+				<Store type="Bool">false</Store>
+				<IsOnce type="Bool">false</IsOnce>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F2170F0D-4D94-E415-A299-358A2F702D07</Uuid>
+			<Name>|outro_new|offset_goal</Name>
+			<Lox>joint</Lox>
+			<Parent>F358A855-4C05-53FC-3A91-EDBC2825F6C4</Parent>
+			<Attributes>
+				<Position type="Vector3">30.548302 2.5 -50.440533</Position>
+				<Rotation type="Quat">0 0.436332 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3A738AEF-4FA7-71C6-77DA-438EFC9F634D</Uuid>
+			<Name>|outro_new|offset_goal|system_set</Name>
+			<Lox>joint</Lox>
+			<Parent>F2170F0D-4D94-E415-A299-358A2F702D07</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 -0.0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FA3330A0-4572-F1A2-9596-70BE2D4F9C99</Uuid>
+			<Name>|outro_new|offset_goal|system_set|goal_setting</Name>
+			<Lox>goal_setting</Lox>
+			<Parent>3A738AEF-4FA7-71C6-77DA-438EFC9F634D</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.4 0.0</Position>
+				<ControllerShipPath type="Link">CA03BEBF-42B6-762D-73EC-F59B02E4B735</ControllerShipPath>
+				<PowerUpGoalObject type="Link">8123F84E-4A58-2603-0315-2A82581C7DCF</PowerUpGoalObject>
+				<IgnoreGoalRotation type="Bool">false</IgnoreGoalRotation>
+				<ControlBotCamera type="Bool">false</ControlBotCamera>
+				<BotCameraOffset type="Vector3">0 0.65 1.7</BotCameraOffset>
+				<BotCameraDirection type="Vector3">0 -0.1 -1</BotCameraDirection>
+				<BotCameraFov type="Float">50</BotCameraFov>
+				<ControlDanceCamera type="Bool">false</ControlDanceCamera>
+				<DanceCameraOffset type="Vector3">0 0.65 1.5</DanceCameraOffset>
+				<DanceCameraDirection type="Vector3">0 -0.1 -1</DanceCameraDirection>
+				<DanceCameraFov type="Float">50</DanceCameraFov>
+				<ControlShipCamera type="Bool">true</ControlShipCamera>
+				<ShipCameraOffset type="Vector3">0 0.55 1.1</ShipCameraOffset>
+				<ShipCameraDirection type="Vector3">0 0.5 -1.1</ShipCameraDirection>
+				<ShipCameraFov type="Float">50</ShipCameraFov>
+				<ShipCameraLocatorBlend type="Float">0.85</ShipCameraLocatorBlend>
+				<KeepShipCamera type="Bool">true</KeepShipCamera>
+				<ControlEndCamera type="Bool">true</ControlEndCamera>
+				<EndCameraOffset type="Vector3">0 0.45 1</EndCameraOffset>
+				<EndCameraFov type="Float">50</EndCameraFov>
+				<SuccessTrigger type="Link">131B6EA9-43C9-CD40-CE7C-22B2D6C2EED5</SuccessTrigger>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>983B8921-48B6-7DB5-19D6-9EA83B22E465</Uuid>
+			<Name>|outro_new|offset_goal|system_set|event_flag_jump</Name>
+			<Lox>event_flag</Lox>
+			<Parent>3A738AEF-4FA7-71C6-77DA-438EFC9F634D</Parent>
+			<Attributes>
+				<Position type="Vector3">0.84904 0.225003 0.536284</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Activated type="Bool">false</Activated>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9DF4FD80-437A-9EAA-98B2-A5B155182A76</Uuid>
+			<Name>|outro_new|offset_goal|system_set|event_flag_jump|event_flag_land</Name>
+			<Lox>event_flag</Lox>
+			<Parent>983B8921-48B6-7DB5-19D6-9EA83B22E465</Parent>
+			<Prefab>
+				<Belongs>outro_set_new</Belongs>
+				<RootUuid>F358A855-4C05-53FC-3A91-EDBC2825F6C4</RootUuid>
+				<CreateTime>1698132495.9613197</CreateTime>
+				<Source>B97D664C-4E4B-8608-33B8-679157E0CB9C</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0.0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Activated type="Bool">false</Activated>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>114041C7-40C9-FC90-08DC-8AACB228E690</Uuid>
+			<Name>|outro_new|offset_goal|system_set|event_flag_jump|event_flag_land|anim_land_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>9DF4FD80-437A-9EAA-98B2-A5B155182A76</Parent>
+			<Prefab>
+				<Belongs>outro_set_new</Belongs>
+				<RootUuid>F358A855-4C05-53FC-3A91-EDBC2825F6C4</RootUuid>
+				<CreateTime>1698132495.9613197</CreateTime>
+				<Source>33473ADE-4E28-4088-176A-26BF2AB78E67</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">-1.229429 0.127344 0.362165</Position>
+				<Rotation type="Quat">0 6.981316 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D54CC32B-4DE2-B86C-8F45-18AC23B8D385</Uuid>
+			<Name>|outro_new|offset_goal|system_set|event_flag_jump|event_flag_land|anim_land_pos|anim_land_loop</Name>
+			<Lox>joint</Lox>
+			<Parent>114041C7-40C9-FC90-08DC-8AACB228E690</Parent>
+			<Prefab>
+				<Belongs>outro_set_new</Belongs>
+				<RootUuid>F358A855-4C05-53FC-3A91-EDBC2825F6C4</RootUuid>
+				<CreateTime>1698132495.9613197</CreateTime>
+				<Source>59DD5609-4F50-B0F8-CC55-BBAB6D987172</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">9DF4FD80-437A-9EAA-98B2-A5B155182A76</StartTrigger>
+				<Loop type="Bool">true</Loop>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1A7DFD33-483A-5DCE-0949-7B908D5854F3</Uuid>
+			<Name>|outro_new|offset_goal|system_set|event_flag_jump|event_flag_land|anim_land_pos|anim_land_loop|anim_land_bounce</Name>
+			<Lox>joint</Lox>
+			<Parent>D54CC32B-4DE2-B86C-8F45-18AC23B8D385</Parent>
+			<Prefab>
+				<Belongs>outro_set_new</Belongs>
+				<RootUuid>F358A855-4C05-53FC-3A91-EDBC2825F6C4</RootUuid>
+				<CreateTime>1698132495.9613197</CreateTime>
+				<Source>1496AC06-4A85-612A-0BE3-2CAB41945C35</Source>
+			</Prefab>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">9DF4FD80-437A-9EAA-98B2-A5B155182A76</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8123F84E-4A58-2603-0315-2A82581C7DCF</Uuid>
+			<Name>|outro_new|offset_goal|system_set|event_flag_jump|event_flag_land|anim_land_pos|anim_land_loop|anim_land_bounce|powerup_goal_object</Name>
+			<Lox>powerup_goal_object</Lox>
+			<Parent>1A7DFD33-483A-5DCE-0949-7B908D5854F3</Parent>
+			<Prefab>
+				<Belongs>outro_set_new</Belongs>
+				<RootUuid>F358A855-4C05-53FC-3A91-EDBC2825F6C4</RootUuid>
+				<CreateTime>1698132495.9613197</CreateTime>
+				<Source>A713B0EB-4C46-503B-FA96-B79379C346D6</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0 -0.0 -0.0</Position>
+				<Scale type="Vector3">0.22 0.22 0.22</Scale>
+				<Odx type="String">powerup_spring_punch</Odx>
+				<DetachDelay type="Float">0.2</DetachDelay>
+				<AnimDetachJumpIn type="String">item_idle_monster_cave</AnimDetachJumpIn>
+				<AnimDetachJumpLoop type="String">item_idle_monster_cave</AnimDetachJumpLoop>
+				<AnimLand type="String" />
+				<AnimIdle type="String" />
+				<AnimLaunch type="String" />
+				<JumpDuration type="Float">0.8</JumpDuration>
+				<JumpGravity type="Float">-8</JumpGravity>
+				<JumpEvent type="Link">983B8921-48B6-7DB5-19D6-9EA83B22E465</JumpEvent>
+				<LandEvent type="Link">9DF4FD80-437A-9EAA-98B2-A5B155182A76</LandEvent>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>66E11055-40DF-21A2-5504-E1816F7F6B26</Uuid>
+			<Name>|outro_new|offset_goal|system_set|joint_animation_randomizer</Name>
+			<Lox>joint_animation_randomizer</Lox>
+			<Parent>3A738AEF-4FA7-71C6-77DA-438EFC9F634D</Parent>
+			<Attributes>
+				<Position type="Vector3">-49.003255 -2.5 32.804377</Position>
+				<Rotation type="Quat">0 -0.436332 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Joint type="Link">76E16320-451B-F1D8-07D5-B8905B5A5577,A41893E3-4FAD-F3C2-87A5-71B3D4450B00</Joint>
+				<StartFrame type="Int">1300</StartFrame>
+				<StartFromFirst type="Bool">true</StartFromFirst>
+				<LoopLastToStart type="Bool">false</LoopLastToStart>
+				<RandomType type="Enum">1</RandomType>
+				<StartTrigger type="Link">CD6B69D5-4CBD-8353-F27A-D3B82E679748</StartTrigger>
+				<StartTriggerType type="Enum">0</StartTriggerType>
+				<StopTrigger type="Link">131B6EA9-43C9-CD40-CE7C-22B2D6C2EED5</StopTrigger>
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<Animations comp="joint_animation_randomizer_component" listType="Component" type="List">
+					<Elem>
+						<StartFrame type="Int">1300</StartFrame>
+						<EndFrame type="Int">1409</EndFrame>
+					</Elem>
+					<Elem>
+						<StartFrame type="Int">1410</StartFrame>
+						<EndFrame type="Int">1509</EndFrame>
+					</Elem>
+				</Animations>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5C47EABD-44E6-AC31-3AA7-7188493D4F81</Uuid>
+			<Name>|outro_new|offset_goal|event_set_new</Name>
+			<Lox>joint</Lox>
+			<Parent>F2170F0D-4D94-E415-A299-358A2F702D07</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>05FA8F5C-48E2-F1BE-E605-2ABECA79D1E0</Uuid>
+			<Name>|outro_new|offset_goal|event_set_new|sublevel_locator_bg</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>5C47EABD-44E6-AC31-3AA7-7188493D4F81</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">true</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<ResumeTrigger type="Link">6F06813B-4B3E-18D9-E638-098E45A2F7F8</ResumeTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F2A6A30D-4130-407A-79B0-79AA573C7E56</Uuid>
+			<Name>|outro_new|offset_goal|event_set_new|sublevel_locator_bird_show</Name>
+			<Lox>sublevel_locator</Lox>
+			<Parent>5C47EABD-44E6-AC31-3AA7-7188493D4F81</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">true</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<ResumeTrigger type="Link">1786E5D2-4378-782A-9624-D28B309404E2</ResumeTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7126C5EC-415C-A42A-7ECA-EB8912EDE4D2</Uuid>
+			<Name>|outro_new|offset_goal|goal_events</Name>
+			<Lox>joint</Lox>
+			<Parent>F2170F0D-4D94-E415-A299-358A2F702D07</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0.0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2157A7F1-4B54-1403-B2A4-538D798EBB98</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_mole01_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>7126C5EC-415C-A42A-7ECA-EB8912EDE4D2</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.728887 0.042572 0.038252</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BFC9C675-4C37-B523-A521-2B91B7BFBDF2</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_mole01_pos|wildlife_mole01_root_anim</Name>
+			<Lox>joint</Lox>
+			<Parent>2157A7F1-4B54-1403-B2A4-538D798EBB98</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">0 0.536462 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">E8285CB4-4AC8-F855-8935-17A3357C2C40</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A291D1CF-4CF6-8524-9E29-3194F474E4C0</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_mole01_pos|wildlife_mole01_root_anim|wildlife_reward_mole06</Name>
+			<Lox>bg</Lox>
+			<Parent>BFC9C675-4C37-B523-A521-2B91B7BFBDF2</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0.0 -0.0</Position>
+				<Scale type="Vector3">0.2 0.2 0.2</Scale>
+				<OdxMaterial type="String">[{"name": "color", "isUsed": true, "replaceTo": "", "color": [0.4, 0.482, 0.553], "emissiveColor": [1.0, 1.0, 1.0]}]</OdxMaterial>
+				<Odx type="String">wildlife_mole</Odx>
+				<Animation type="String">monstercave_story02_hide</Animation>
+				<Sequencer type="Sequencer">[{"anim": "seq_monstercave_story02_reward_01", "link": "B72B5127-4C1C-44EB-9F4D-029080BA8A17", "delay": 0.3, "duration": 0.0}]</Sequencer>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>29020AF7-4F84-88C3-A3BC-E38DCB920992</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_mole01_pos|wildlife_mole01_root_anim|sand_appear01_anim2</Name>
+			<Lox>joint</Lox>
+			<Parent>BFC9C675-4C37-B523-A521-2B91B7BFBDF2</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.146572 0.0</Position>
+				<Scale type="Vector3">1.0 1 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+				<Delay type="Float">0.6</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>91E28B14-4602-20CF-A7BB-07AEE4359419</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_mole01_pos|wildlife_mole01_root_anim|sand_appear01_anim2|monster_cave_bump_sand_a7</Name>
+			<Lox>bg</Lox>
+			<Parent>29020AF7-4F84-88C3-A3BC-E38DCB920992</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.5 0.5 0.5</Scale>
+				<Odx type="String">monster_cave_bump_sand_a</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>627D3BB7-4975-1A1A-299E-55BA33F3692B</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_meerkat01_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>7126C5EC-415C-A42A-7ECA-EB8912EDE4D2</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.17269 -0.009295 0.606925</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>31ACDAE0-4CD4-FB2E-8A85-EA829C7DE6B1</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_meerkat01_pos|sand_appear01_anim1</Name>
+			<Lox>joint</Lox>
+			<Parent>627D3BB7-4975-1A1A-299E-55BA33F3692B</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.067339 0.0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">76ED6D49-4399-385D-593B-82B2560014AA,2EA39583-4D66-8486-BF5A-DE913818527F,F5C2B391-45DC-06AF-4BAC-0B900B07E18D,F08E2721-4AB9-981E-D78F-3FA6AEAB1640</StartTrigger>
+				<Delay type="Float">0.6</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>48D3D979-4D9E-B670-F56A-6BA54A267F0E</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_meerkat01_pos|sand_appear01_anim1|monster_cave_bump_sand_a1</Name>
+			<Lox>bg</Lox>
+			<Parent>31ACDAE0-4CD4-FB2E-8A85-EA829C7DE6B1</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Scale type="Vector3">0.291389 0.291389 0.291389</Scale>
+				<Odx type="String">monster_cave_bump_sand_a</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BC1C0B3F-45DE-0973-0CE8-FA9C3E5E0092</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_meerkat01_pos|meerkat01_root_anim</Name>
+			<Lox>joint</Lox>
+			<Parent>627D3BB7-4975-1A1A-299E-55BA33F3692B</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.035937 0</Position>
+				<Scale type="Vector3">1 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>07FC64E4-410A-4862-BC2B-12A12422BA93</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_meerkat01_pos|meerkat01_root_anim|wildlife_reward_mole07</Name>
+			<Lox>bg</Lox>
+			<Parent>BC1C0B3F-45DE-0973-0CE8-FA9C3E5E0092</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.0 0.0 0.0</Position>
+				<Scale type="Vector3">0.22 0.22 0.22</Scale>
+				<OdxVariation type="Enum">~2v</OdxVariation>
+				<Odx type="String">wildlife_meerkat~~2v</Odx>
+				<Animation type="String">idle_hide</Animation>
+				<Sequencer type="Sequencer">[{"anim": "monstercave_gale_event_seq", "link": "B72B5127-4C1C-44EB-9F4D-029080BA8A17", "delay": 0.7, "duration": 0.0}]</Sequencer>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5F9014A4-4449-CEB4-6FD9-8EB87B42B08D</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_meerkat01_pos1</Name>
+			<Lox>joint</Lox>
+			<Parent>7126C5EC-415C-A42A-7ECA-EB8912EDE4D2</Parent>
+			<Attributes>
+				<Position type="Vector3">0.168618 -0.002744 0.589834</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0438F5F0-4DA3-8D94-7B80-CAAA55D223FE</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_meerkat01_pos1|sand_appear01_anim1</Name>
+			<Lox>joint</Lox>
+			<Parent>5F9014A4-4449-CEB4-6FD9-8EB87B42B08D</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.067339 0.0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">76ED6D49-4399-385D-593B-82B2560014AA,2EA39583-4D66-8486-BF5A-DE913818527F,F5C2B391-45DC-06AF-4BAC-0B900B07E18D,F08E2721-4AB9-981E-D78F-3FA6AEAB1640</StartTrigger>
+				<Delay type="Float">0.6</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B730A3B0-48F9-BAC7-A421-57A75CFF32C0</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_meerkat01_pos1|sand_appear01_anim1|monster_cave_bump_sand_a1</Name>
+			<Lox>bg</Lox>
+			<Parent>0438F5F0-4DA3-8D94-7B80-CAAA55D223FE</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 0.00589 -0.0</Position>
+				<Scale type="Vector3">0.246875 0.246875 0.246875</Scale>
+				<Odx type="String">monster_cave_bump_sand_a</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>72329363-44A9-4C24-C637-248305FB9903</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_meerkat01_pos1|meerkat01_root_anim</Name>
+			<Lox>joint</Lox>
+			<Parent>5F9014A4-4449-CEB4-6FD9-8EB87B42B08D</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.035937 0</Position>
+				<Scale type="Vector3">1 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A7F00795-4D74-5E7D-DEB2-A7BCBC81C7DA</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|goal_meerkat01_pos1|meerkat01_root_anim|wildlife_reward_mole07</Name>
+			<Lox>bg</Lox>
+			<Parent>72329363-44A9-4C24-C637-248305FB9903</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.0 0.0 0.0</Position>
+				<Scale type="Vector3">0.22 0.22 0.22</Scale>
+				<OdxVariation type="Enum">~3v</OdxVariation>
+				<Odx type="String">wildlife_meerkat~~3v</Odx>
+				<Animation type="String">idle_hide</Animation>
+				<Sequencer type="Sequencer">[{"anim": "monstercave_gale_event_seq", "link": "B72B5127-4C1C-44EB-9F4D-029080BA8A17", "delay": 0.5, "duration": 0.0}]</Sequencer>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DB4B62C9-4744-2BA8-C9FF-B99E6F7E3F47</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos</Name>
+			<Lox>joint</Lox>
+			<Parent>7126C5EC-415C-A42A-7ECA-EB8912EDE4D2</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<Scale type="Vector3">1 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B8481F8E-4737-25CD-1FA6-539C94173D49</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1</Name>
+			<Lox>joint</Lox>
+			<Parent>DB4B62C9-4744-2BA8-C9FF-B99E6F7E3F47</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.434514 0.039769 0.572277</Position>
+				<Rotation type="Quat">0 0.317882 0 0</Rotation>
+				<Scale type="Vector3">0.48 0.48 0.48</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">66AAE368-40AC-F40C-49CA-5BA0AD89CCDB</StartTrigger>
+				<ReverseTriggerType type="Enum">2</ReverseTriggerType>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>28A2C66F-4E4D-FD8A-BD16-7083DBBF3068</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_6</Name>
+			<Lox>joint</Lox>
+			<Parent>B8481F8E-4737-25CD-1FA6-539C94173D49</Parent>
+			<Attributes>
+				<Position type="Vector3">1.776257 -0.081226 -2.102729</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7E99E6B2-476B-AFE7-7F30-188EF92FA56B</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_6|veg_cave_mushroom_cave_conic_cyan_19</Name>
+			<Lox>dynamic_grass</Lox>
+			<Parent>28A2C66F-4E4D-FD8A-BD16-7083DBBF3068</Parent>
+			<Prefab>
+				<Belongs>veg_cave_mushroom_cave_conic_violet_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>7E99E6B2-476B-AFE7-7F30-188EF92FA56B</RootUuid>
+				<CreateTime>1683774716.5703988</CreateTime>
+				<Source>8F3B9D62-45CB-A8AE-B61E-A0A717555921</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 0 -0.0</Position>
+				<Scale type="Vector3">1.458333 1.458333 1.458333</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.031, 0.361, 0.329], "emissiveColor": [0.082, 0.878, 0.824]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 1.0}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_conic_b~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<LookAtHero type="Bool">false</LookAtHero>
+				<LookAtRange type="Float">3</LookAtRange>
+				<LookAtLimitAngle type="Float">90</LookAtLimitAngle>
+				<MinAngle type="Float">23</MinAngle>
+				<MaxAngle type="Float">45</MaxAngle>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<AppearDelay type="Float">0</AppearDelay>
+				<AppearAnimation type="String" />
+				<DisappearDelay type="Float">0</DisappearDelay>
+				<DisappearAnimation type="String" />
+				<DamageAnimation type="String" />
+				<AdditionalJointName type="String" />
+				<HeroDistanceRatio type="Float">1</HeroDistanceRatio>
+				<HeroHeightRatio type="Float">1</HeroHeightRatio>
+				<Bush type="Bool">false</Bush>
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleMin type="Float">2</EmissiveScaleMin>
+				<EmissiveScaleMax type="Float">20</EmissiveScaleMax>
+				<SkipFrame type="Bool">true</SkipFrame>
+				<ActivateDistanceFromHero type="Float">-1</ActivateDistanceFromHero>
+				<NoRespawnAfterAppear type="Bool">false</NoRespawnAfterAppear>
+				<CameraCollisionScale type="Float">1</CameraCollisionScale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>98A6336E-45F0-FDB1-AABA-908711FD8C7A</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_7</Name>
+			<Lox>joint</Lox>
+			<Parent>B8481F8E-4737-25CD-1FA6-539C94173D49</Parent>
+			<Attributes>
+				<Position type="Vector3">1.82558 -0.115192 -2.230259</Position>
+				<Rotation type="Quat">-0.017692 -0.104068 0.034721 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1FB11A96-438A-41AA-6154-838EC5A5A48B</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_7|veg_cave_mushroom_big_conic_cyan_27</Name>
+			<Lox>big_leaf_plant</Lox>
+			<Parent>98A6336E-45F0-FDB1-AABA-908711FD8C7A</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 0 0</Position>
+				<Rotation type="Quat">0.0 0.0 0.0 0</Rotation>
+				<Scale type="Vector3">0.4375 0.4375 0.4375</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.682, 0.063, 0.404], "emissiveColor": [0.871, 0.369, 0.596]}, {"name": "tweak", "isUsed": true, "replaceTo": "", "color": [0.031, 0.361, 0.329], "emissiveColor": [0.082, 0.878, 0.824]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.213}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_big_conic_a~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnimation type="String">idle_1</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<Spring type="Float">300</Spring>
+				<Damper type="Float">10</Damper>
+				<PositionAnimRatio type="Float">0.5</PositionAnimRatio>
+				<RotatinoAnimRatio type="Float">0.1</RotatinoAnimRatio>
+				<AutoIdleMotion type="Bool">false</AutoIdleMotion>
+				<AutoIdleForce type="Float">1</AutoIdleForce>
+				<AttackRatio type="Float">1</AttackRatio>
+				<SpawnAnimation type="String" />
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<DisappearAnimation type="String" />
+				<DieappearDelay type="Float">0</DieappearDelay>
+				<TouchInAnimation type="String" />
+				<TouchIdleAnimation type="String" />
+				<TouchOutAnimation type="String" />
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleIdle type="Float">0.2</EmissiveScaleIdle>
+				<EmissiveScaleTouch type="Float">1.5</EmissiveScaleTouch>
+				<EmissiveScalePunch type="Float">4</EmissiveScalePunch>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<TriggerByTouch type="Bool">false</TriggerByTouch>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8B86CE33-43B9-661B-0732-45B7D7F5E4BE</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_8</Name>
+			<Lox>joint</Lox>
+			<Parent>B8481F8E-4737-25CD-1FA6-539C94173D49</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.252013 -0.230384 -0.402362</Position>
+				<Rotation type="Quat">-0.060395 -0.149555 -0.049225 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>28A5FDCA-474D-46F3-444B-56851A0B05B0</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_8|veg_cave_mushroom_big_conic_orange_30</Name>
+			<Lox>big_leaf_plant</Lox>
+			<Parent>8B86CE33-43B9-661B-0732-45B7D7F5E4BE</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Rotation type="Quat">-0.0 -0.0 0.0 0</Rotation>
+				<Scale type="Vector3">0.538753 0.538753 0.538753</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.682, 0.063, 0.404], "emissiveColor": [0.871, 0.369, 0.596]}, {"name": "tweak", "isUsed": true, "replaceTo": "", "color": [0.753, 0.247, 0.031], "emissiveColor": [1.0, 0.412, 0.047]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.4}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_big_conic_a~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnimation type="String">idle_1</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<Spring type="Float">300</Spring>
+				<Damper type="Float">10</Damper>
+				<PositionAnimRatio type="Float">0.5</PositionAnimRatio>
+				<RotatinoAnimRatio type="Float">0.1</RotatinoAnimRatio>
+				<AutoIdleMotion type="Bool">false</AutoIdleMotion>
+				<AutoIdleForce type="Float">1</AutoIdleForce>
+				<AttackRatio type="Float">1</AttackRatio>
+				<SpawnAnimation type="String" />
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<DisappearAnimation type="String" />
+				<DieappearDelay type="Float">0</DieappearDelay>
+				<TouchInAnimation type="String" />
+				<TouchIdleAnimation type="String" />
+				<TouchOutAnimation type="String" />
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleIdle type="Float">0.1</EmissiveScaleIdle>
+				<EmissiveScaleTouch type="Float">1</EmissiveScaleTouch>
+				<EmissiveScalePunch type="Float">2</EmissiveScalePunch>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<TriggerByTouch type="Bool">false</TriggerByTouch>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>71CC923D-46AF-4618-4BC6-EB8E657B053C</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_9</Name>
+			<Lox>joint</Lox>
+			<Parent>B8481F8E-4737-25CD-1FA6-539C94173D49</Parent>
+			<Attributes>
+				<Position type="Vector3">0.007822 -0.14399 -0.497363</Position>
+				<Rotation type="Quat">0.056651 0.282172 -0.098909 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0673E351-4CE6-DBDC-33A0-598AC9F9B9BB</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_9|veg_cave_mushroom_big_conic_orange_31</Name>
+			<Lox>big_leaf_plant</Lox>
+			<Parent>71CC923D-46AF-4618-4BC6-EB8E657B053C</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 0.0</Position>
+				<Rotation type="Quat">-0.0 -0.0 0.0 0</Rotation>
+				<Scale type="Vector3">0.395833 0.395833 0.395833</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.682, 0.063, 0.404], "emissiveColor": [0.871, 0.369, 0.596]}, {"name": "tweak", "isUsed": true, "replaceTo": "", "color": [0.753, 0.247, 0.031], "emissiveColor": [1.0, 0.412, 0.047]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.4}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_big_conic_a~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnimation type="String">idle_1</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<Spring type="Float">300</Spring>
+				<Damper type="Float">10</Damper>
+				<PositionAnimRatio type="Float">0.5</PositionAnimRatio>
+				<RotatinoAnimRatio type="Float">0.1</RotatinoAnimRatio>
+				<AutoIdleMotion type="Bool">false</AutoIdleMotion>
+				<AutoIdleForce type="Float">1</AutoIdleForce>
+				<AttackRatio type="Float">1</AttackRatio>
+				<SpawnAnimation type="String" />
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<DisappearAnimation type="String" />
+				<DieappearDelay type="Float">0</DieappearDelay>
+				<TouchInAnimation type="String" />
+				<TouchIdleAnimation type="String" />
+				<TouchOutAnimation type="String" />
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleIdle type="Float">0.1</EmissiveScaleIdle>
+				<EmissiveScaleTouch type="Float">1</EmissiveScaleTouch>
+				<EmissiveScalePunch type="Float">2</EmissiveScalePunch>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<TriggerByTouch type="Bool">false</TriggerByTouch>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1DBA182D-42D2-E7FE-6E5E-B29A4A8A30AB</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_10</Name>
+			<Lox>joint</Lox>
+			<Parent>B8481F8E-4737-25CD-1FA6-539C94173D49</Parent>
+			<Attributes>
+				<Position type="Vector3">0.059086 -0.101904 -0.05309</Position>
+				<Rotation type="Quat">0.002312 0.939325 0.020761 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>98EE1015-4E05-1079-5C0D-B6B987C12158</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_10|veg_cave_mushroom_cave_conic_orange_25</Name>
+			<Lox>dynamic_grass</Lox>
+			<Parent>1DBA182D-42D2-E7FE-6E5E-B29A4A8A30AB</Parent>
+			<Prefab>
+				<Belongs>veg_cave_mushroom_cave_conic_violet_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>98EE1015-4E05-1079-5C0D-B6B987C12158</RootUuid>
+				<CreateTime>1683774716.5703988</CreateTime>
+				<Source>8F3B9D62-45CB-A8AE-B61E-A0A717555921</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 0</Position>
+				<Rotation type="Quat">0.0 -0.0 -0.0 0</Rotation>
+				<Scale type="Vector3">1.458333 1.458333 1.458333</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.753, 0.247, 0.031], "emissiveColor": [1.0, 0.412, 0.047]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 1.5}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_conic_b~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<LookAtHero type="Bool">false</LookAtHero>
+				<LookAtRange type="Float">3</LookAtRange>
+				<LookAtLimitAngle type="Float">90</LookAtLimitAngle>
+				<MinAngle type="Float">23</MinAngle>
+				<MaxAngle type="Float">45</MaxAngle>
+				<IdleAnimation type="String" />
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<AppearDelay type="Float">0</AppearDelay>
+				<AppearAnimation type="String" />
+				<DisappearDelay type="Float">0</DisappearDelay>
+				<DisappearAnimation type="String" />
+				<DamageAnimation type="String" />
+				<AdditionalJointName type="String" />
+				<HeroDistanceRatio type="Float">1</HeroDistanceRatio>
+				<HeroHeightRatio type="Float">1</HeroHeightRatio>
+				<Bush type="Bool">false</Bush>
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleMin type="Float">1</EmissiveScaleMin>
+				<EmissiveScaleMax type="Float">20</EmissiveScaleMax>
+				<SkipFrame type="Bool">true</SkipFrame>
+				<ActivateDistanceFromHero type="Float">-1</ActivateDistanceFromHero>
+				<NoRespawnAfterAppear type="Bool">false</NoRespawnAfterAppear>
+				<CameraCollisionScale type="Float">1</CameraCollisionScale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C3685DCF-4F48-B269-4164-EABA99680500</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_11</Name>
+			<Lox>joint</Lox>
+			<Parent>B8481F8E-4737-25CD-1FA6-539C94173D49</Parent>
+			<Attributes>
+				<Position type="Vector3">2.134295 -0.099926 -1.869207</Position>
+				<Rotation type="Quat">0.003841 -0.122803 0.026451 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E370D6F6-4939-6062-92DB-0AAD24FAE558</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom01_pos1|mushroom_spawn_anim_11|veg_cave_mushroom_cave_conic_cyan_18</Name>
+			<Lox>dynamic_grass</Lox>
+			<Parent>C3685DCF-4F48-B269-4164-EABA99680500</Parent>
+			<Prefab>
+				<Belongs>veg_cave_mushroom_cave_conic_violet_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>7E99E6B2-476B-AFE7-7F30-188EF92FA56B</RootUuid>
+				<CreateTime>1683774716.5703988</CreateTime>
+				<Source>8F3B9D62-45CB-A8AE-B61E-A0A717555921</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Rotation type="Quat">-0.0 0.0 0.0 0</Rotation>
+				<Scale type="Vector3">1.458333 1.458333 1.458333</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.031, 0.361, 0.329], "emissiveColor": [0.082, 0.878, 0.824]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 1.0}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_conic_b~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<LookAtHero type="Bool">false</LookAtHero>
+				<LookAtRange type="Float">3</LookAtRange>
+				<LookAtLimitAngle type="Float">90</LookAtLimitAngle>
+				<MinAngle type="Float">23</MinAngle>
+				<MaxAngle type="Float">45</MaxAngle>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<AppearDelay type="Float">0</AppearDelay>
+				<AppearAnimation type="String" />
+				<DisappearDelay type="Float">0</DisappearDelay>
+				<DisappearAnimation type="String" />
+				<DamageAnimation type="String" />
+				<AdditionalJointName type="String" />
+				<HeroDistanceRatio type="Float">1</HeroDistanceRatio>
+				<HeroHeightRatio type="Float">1</HeroHeightRatio>
+				<Bush type="Bool">false</Bush>
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleMin type="Float">2</EmissiveScaleMin>
+				<EmissiveScaleMax type="Float">20</EmissiveScaleMax>
+				<SkipFrame type="Bool">true</SkipFrame>
+				<ActivateDistanceFromHero type="Float">-1</ActivateDistanceFromHero>
+				<NoRespawnAfterAppear type="Bool">false</NoRespawnAfterAppear>
+				<CameraCollisionScale type="Float">1</CameraCollisionScale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C7B98460-4D83-ADF7-C732-CAA54B235920</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom02_pos1</Name>
+			<Lox>joint</Lox>
+			<Parent>DB4B62C9-4744-2BA8-C9FF-B99E6F7E3F47</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.778264 -0.0 -0.348401</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E1A403F2-4227-EFEE-96AE-0E987524C83E</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom02_pos1|mushroom_reward_spawn_anim_5</Name>
+			<Lox>joint</Lox>
+			<Parent>C7B98460-4D83-ADF7-C732-CAA54B235920</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.028836 0.009808 0.174654</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F4C65DBF-4FB0-C277-BF48-4090EF3EB8FA</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom02_pos1|mushroom_reward_spawn_anim_5|veg_cave_mushroom_cave_conic_pink_19</Name>
+			<Lox>dynamic_grass</Lox>
+			<Parent>E1A403F2-4227-EFEE-96AE-0E987524C83E</Parent>
+			<Prefab>
+				<Belongs>veg_cave_mushroom_cave_conic_violet_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>F4C65DBF-4FB0-C277-BF48-4090EF3EB8FA</RootUuid>
+				<CreateTime>1683774716.5703988</CreateTime>
+				<Source>8F3B9D62-45CB-A8AE-B61E-A0A717555921</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 0.0</Position>
+				<Rotation type="Quat">0 -0.0 0 0</Rotation>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.682, 0.063, 0.404], "emissiveColor": [0.871, 0.369, 0.596]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 1.0}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_conic_b~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<LookAtHero type="Bool">false</LookAtHero>
+				<LookAtRange type="Float">3</LookAtRange>
+				<LookAtLimitAngle type="Float">90</LookAtLimitAngle>
+				<MinAngle type="Float">23</MinAngle>
+				<MaxAngle type="Float">45</MaxAngle>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<AppearDelay type="Float">0</AppearDelay>
+				<AppearAnimation type="String" />
+				<DisappearDelay type="Float">0</DisappearDelay>
+				<DisappearAnimation type="String" />
+				<DamageAnimation type="String" />
+				<AdditionalJointName type="String" />
+				<HeroDistanceRatio type="Float">1</HeroDistanceRatio>
+				<HeroHeightRatio type="Float">1</HeroHeightRatio>
+				<Bush type="Bool">false</Bush>
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleMin type="Float">2</EmissiveScaleMin>
+				<EmissiveScaleMax type="Float">30</EmissiveScaleMax>
+				<SkipFrame type="Bool">true</SkipFrame>
+				<ActivateDistanceFromHero type="Float">-1</ActivateDistanceFromHero>
+				<NoRespawnAfterAppear type="Bool">false</NoRespawnAfterAppear>
+				<CameraCollisionScale type="Float">1</CameraCollisionScale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A50988C2-4037-C1BD-E416-A4B98D393B00</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom02_pos1|mushroom_reward_spawn_anim_6</Name>
+			<Lox>joint</Lox>
+			<Parent>C7B98460-4D83-ADF7-C732-CAA54B235920</Parent>
+			<Attributes>
+				<Position type="Vector3">0.007727 -0.04479 -0.000158</Position>
+				<Rotation type="Quat">0.234214 -0.060689 0.060149 0</Rotation>
+				<Scale type="Vector3">1 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B4213637-4E58-7CE2-7C0A-BF96B228CD34</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom02_pos1|mushroom_reward_spawn_anim_6|veg_cave_mushroom_big_conic_pink_24</Name>
+			<Lox>big_leaf_plant</Lox>
+			<Parent>A50988C2-4037-C1BD-E416-A4B98D393B00</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 -0.025862 0.0</Position>
+				<Rotation type="Quat">0.0 0.0 -0.0 0</Rotation>
+				<Scale type="Vector3">0.23 0.23 0.23</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.682, 0.063, 0.404], "emissiveColor": [0.871, 0.369, 0.596]}, {"name": "tweak", "isUsed": true, "replaceTo": "", "color": [0.443, 0.043, 0.255], "emissiveColor": [0.863, 0.247, 0.616]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.088}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_big_conic_a~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnimation type="String">idle_1</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<Spring type="Float">300</Spring>
+				<Damper type="Float">10</Damper>
+				<PositionAnimRatio type="Float">0.5</PositionAnimRatio>
+				<RotatinoAnimRatio type="Float">0.1</RotatinoAnimRatio>
+				<AutoIdleMotion type="Bool">false</AutoIdleMotion>
+				<AutoIdleForce type="Float">1</AutoIdleForce>
+				<AttackRatio type="Float">1</AttackRatio>
+				<SpawnAnimation type="String" />
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<DisappearAnimation type="String" />
+				<DieappearDelay type="Float">0</DieappearDelay>
+				<TouchInAnimation type="String" />
+				<TouchIdleAnimation type="String" />
+				<TouchOutAnimation type="String" />
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleIdle type="Float">1</EmissiveScaleIdle>
+				<EmissiveScaleTouch type="Float">4</EmissiveScaleTouch>
+				<EmissiveScalePunch type="Float">8</EmissiveScalePunch>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<TriggerByTouch type="Bool">false</TriggerByTouch>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BBF8D77D-4378-7F45-0CF3-449FBE734CD9</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom02_pos1|mushroom_reward_spawn_anim_7</Name>
+			<Lox>joint</Lox>
+			<Parent>C7B98460-4D83-ADF7-C732-CAA54B235920</Parent>
+			<Attributes>
+				<Position type="Vector3">0.077987 -0.04479 -0.018122</Position>
+				<Rotation type="Quat">-0.086089 0.130999 -0.161122 0</Rotation>
+				<Scale type="Vector3">1.0 1 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2D0C5759-4E2F-8659-32B9-C78B66D7D7ED</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom02_pos1|mushroom_reward_spawn_anim_7|veg_cave_mushroom_big_conic_pink_25</Name>
+			<Lox>big_leaf_plant</Lox>
+			<Parent>BBF8D77D-4378-7F45-0CF3-449FBE734CD9</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.026155 0.0</Position>
+				<Rotation type="Quat">-0.0 -0.0 -0.0 0</Rotation>
+				<Scale type="Vector3">0.24 0.24 0.24</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.682, 0.063, 0.404], "emissiveColor": [0.871, 0.369, 0.596]}, {"name": "tweak", "isUsed": true, "replaceTo": "", "color": [0.443, 0.043, 0.255], "emissiveColor": [0.863, 0.247, 0.616]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.088}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_big_conic_a~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnimation type="String">idle_1</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<Spring type="Float">300</Spring>
+				<Damper type="Float">10</Damper>
+				<PositionAnimRatio type="Float">0.5</PositionAnimRatio>
+				<RotatinoAnimRatio type="Float">0.1</RotatinoAnimRatio>
+				<AutoIdleMotion type="Bool">false</AutoIdleMotion>
+				<AutoIdleForce type="Float">1</AutoIdleForce>
+				<AttackRatio type="Float">1</AttackRatio>
+				<SpawnAnimation type="String" />
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<DisappearAnimation type="String" />
+				<DieappearDelay type="Float">0</DieappearDelay>
+				<TouchInAnimation type="String" />
+				<TouchIdleAnimation type="String" />
+				<TouchOutAnimation type="String" />
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleIdle type="Float">1</EmissiveScaleIdle>
+				<EmissiveScaleTouch type="Float">4</EmissiveScaleTouch>
+				<EmissiveScalePunch type="Float">8</EmissiveScalePunch>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<TriggerByTouch type="Bool">false</TriggerByTouch>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A8CD66B5-4E79-935F-DA56-F283FB0E62EE</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom02_pos1|mushroom_reward_spawn_anim_8</Name>
+			<Lox>joint</Lox>
+			<Parent>C7B98460-4D83-ADF7-C732-CAA54B235920</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.042495 -0.070779 -0.06391</Position>
+				<Rotation type="Quat">-0.155279 -0.009226 0.118436 0</Rotation>
+				<Scale type="Vector3">1.0 1 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F8A879DF-4407-8EA8-B076-2197F921DDE5</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom02_pos1|mushroom_reward_spawn_anim_8|veg_cave_mushroom_big_conic_pink_23</Name>
+			<Lox>big_leaf_plant</Lox>
+			<Parent>A8CD66B5-4E79-935F-DA56-F283FB0E62EE</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 -0.026052 0.0</Position>
+				<Scale type="Vector3">0.258602 0.258602 0.258602</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.682, 0.063, 0.404], "emissiveColor": [0.871, 0.369, 0.596]}, {"name": "tweak", "isUsed": true, "replaceTo": "", "color": [0.443, 0.043, 0.255], "emissiveColor": [0.863, 0.247, 0.616]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.088}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_big_conic_a~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnimation type="String">idle_1</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<Spring type="Float">300</Spring>
+				<Damper type="Float">10</Damper>
+				<PositionAnimRatio type="Float">0.5</PositionAnimRatio>
+				<RotatinoAnimRatio type="Float">0.1</RotatinoAnimRatio>
+				<AutoIdleMotion type="Bool">false</AutoIdleMotion>
+				<AutoIdleForce type="Float">1</AutoIdleForce>
+				<AttackRatio type="Float">1</AttackRatio>
+				<SpawnAnimation type="String" />
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<DisappearAnimation type="String" />
+				<DieappearDelay type="Float">0</DieappearDelay>
+				<TouchInAnimation type="String" />
+				<TouchIdleAnimation type="String" />
+				<TouchOutAnimation type="String" />
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleIdle type="Float">1</EmissiveScaleIdle>
+				<EmissiveScaleTouch type="Float">4</EmissiveScaleTouch>
+				<EmissiveScalePunch type="Float">8</EmissiveScalePunch>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<TriggerByTouch type="Bool">false</TriggerByTouch>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>78967065-478C-1DC6-6CBF-899B315599E5</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom02_pos1|mushroom_reward_spawn_anim_9</Name>
+			<Lox>joint</Lox>
+			<Parent>C7B98460-4D83-ADF7-C732-CAA54B235920</Parent>
+			<Attributes>
+				<Position type="Vector3">0.111022 0.009808 -0.183129</Position>
+				<Rotation type="Quat">0 -3.335968 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DD3B8476-4FDB-E298-4216-4F9BAA4BFBF7</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom02_pos1|mushroom_reward_spawn_anim_9|veg_cave_mushroom_cave_conic_pink_18</Name>
+			<Lox>dynamic_grass</Lox>
+			<Parent>78967065-478C-1DC6-6CBF-899B315599E5</Parent>
+			<Prefab>
+				<Belongs>veg_cave_mushroom_cave_conic_violet_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>F4C65DBF-4FB0-C277-BF48-4090EF3EB8FA</RootUuid>
+				<CreateTime>1683774716.5703988</CreateTime>
+				<Source>8F3B9D62-45CB-A8AE-B61E-A0A717555921</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 0 0.0</Position>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.682, 0.063, 0.404], "emissiveColor": [0.871, 0.369, 0.596]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 1.0}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_conic_b~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<LookAtHero type="Bool">false</LookAtHero>
+				<LookAtRange type="Float">3</LookAtRange>
+				<LookAtLimitAngle type="Float">90</LookAtLimitAngle>
+				<MinAngle type="Float">23</MinAngle>
+				<MaxAngle type="Float">45</MaxAngle>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<AppearDelay type="Float">0</AppearDelay>
+				<AppearAnimation type="String" />
+				<DisappearDelay type="Float">0</DisappearDelay>
+				<DisappearAnimation type="String" />
+				<DamageAnimation type="String" />
+				<AdditionalJointName type="String" />
+				<HeroDistanceRatio type="Float">1</HeroDistanceRatio>
+				<HeroHeightRatio type="Float">1</HeroHeightRatio>
+				<Bush type="Bool">false</Bush>
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleMin type="Float">2</EmissiveScaleMin>
+				<EmissiveScaleMax type="Float">30</EmissiveScaleMax>
+				<SkipFrame type="Bool">true</SkipFrame>
+				<ActivateDistanceFromHero type="Float">-1</ActivateDistanceFromHero>
+				<NoRespawnAfterAppear type="Bool">false</NoRespawnAfterAppear>
+				<CameraCollisionScale type="Float">1</CameraCollisionScale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>959D7ECF-40D7-A3F1-4CBD-D097AEADDF27</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1</Name>
+			<Lox>joint</Lox>
+			<Parent>DB4B62C9-4744-2BA8-C9FF-B99E6F7E3F47</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.055341 0.071118 0.045643</Position>
+				<Rotation type="Quat">0 0.317882 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Delay type="Float">-4.983333</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>37F352FA-4662-1BCA-9469-67B381AF69BC</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos1</Name>
+			<Lox>joint</Lox>
+			<Parent>959D7ECF-40D7-A3F1-4CBD-D097AEADDF27</Parent>
+			<Attributes>
+				<Position type="Vector3">0.687266 -0.078062 -0.269565</Position>
+				<Rotation type="Quat">0 2.646474 0 0</Rotation>
+				<Scale type="Vector3">1 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">E8285CB4-4AC8-F855-8935-17A3357C2C40</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>52789E7F-4679-F617-EFCC-2DB9EB11D81A</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos1|mushroom_reward_spawn_anim_10</Name>
+			<Lox>joint</Lox>
+			<Parent>37F352FA-4662-1BCA-9469-67B381AF69BC</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.311784 -0.060272 -0.1931</Position>
+				<Rotation type="Quat">-0.206797 -0.060689 0.060149 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>32A1DAE8-44B8-C51F-F633-6682857ECCB0</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos1|mushroom_reward_spawn_anim_10|veg_cave_mushroom_big_conic_blue_17</Name>
+			<Lox>big_leaf_plant</Lox>
+			<Parent>52789E7F-4679-F617-EFCC-2DB9EB11D81A</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 -0.0</Position>
+				<Rotation type="Quat">0.0 -0.0 -0.0 0</Rotation>
+				<Scale type="Vector3">0.22 0.22 0.22</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.682, 0.063, 0.404], "emissiveColor": [0.871, 0.369, 0.596]}, {"name": "tweak", "isUsed": true, "replaceTo": "", "color": [0.016, 0.373, 0.667], "emissiveColor": [0.22, 0.702, 1.0]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.267}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_big_conic_a~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnimation type="String">idle_1</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<Spring type="Float">300</Spring>
+				<Damper type="Float">10</Damper>
+				<PositionAnimRatio type="Float">0.5</PositionAnimRatio>
+				<RotatinoAnimRatio type="Float">0.1</RotatinoAnimRatio>
+				<AutoIdleMotion type="Bool">false</AutoIdleMotion>
+				<AutoIdleForce type="Float">1</AutoIdleForce>
+				<AttackRatio type="Float">1</AttackRatio>
+				<SpawnAnimation type="String" />
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<DisappearAnimation type="String" />
+				<DieappearDelay type="Float">0</DieappearDelay>
+				<TouchInAnimation type="String" />
+				<TouchIdleAnimation type="String" />
+				<TouchOutAnimation type="String" />
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleIdle type="Float">0.1</EmissiveScaleIdle>
+				<EmissiveScaleTouch type="Float">2</EmissiveScaleTouch>
+				<EmissiveScalePunch type="Float">4</EmissiveScalePunch>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<TriggerByTouch type="Bool">false</TriggerByTouch>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9EEBF29F-4B5B-8364-BB1D-B5916A21EDBF</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos1|mushroom_reward_spawn_anim_11</Name>
+			<Lox>joint</Lox>
+			<Parent>37F352FA-4662-1BCA-9469-67B381AF69BC</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.029068 -0.070057 0.076178</Position>
+				<Rotation type="Quat">0.697612 1.396614 0.831448 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9C12F229-4625-9CAF-7014-0189777A9B42</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos1|mushroom_reward_spawn_anim_11|veg_cave_mushroom_big_conic_blue_19</Name>
+			<Lox>big_leaf_plant</Lox>
+			<Parent>9EEBF29F-4B5B-8364-BB1D-B5916A21EDBF</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Rotation type="Quat">0.0 0.0 0.0 0</Rotation>
+				<Scale type="Vector3">0.258602 0.258602 0.258602</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.682, 0.063, 0.404], "emissiveColor": [0.871, 0.369, 0.596]}, {"name": "tweak", "isUsed": true, "replaceTo": "", "color": [0.016, 0.373, 0.667], "emissiveColor": [0.22, 0.702, 1.0]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.267}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_big_conic_a~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnimation type="String">idle_1</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<Spring type="Float">300</Spring>
+				<Damper type="Float">10</Damper>
+				<PositionAnimRatio type="Float">0.5</PositionAnimRatio>
+				<RotatinoAnimRatio type="Float">0.1</RotatinoAnimRatio>
+				<AutoIdleMotion type="Bool">false</AutoIdleMotion>
+				<AutoIdleForce type="Float">1</AutoIdleForce>
+				<AttackRatio type="Float">1</AttackRatio>
+				<SpawnAnimation type="String" />
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<DisappearAnimation type="String" />
+				<DieappearDelay type="Float">0</DieappearDelay>
+				<TouchInAnimation type="String" />
+				<TouchIdleAnimation type="String" />
+				<TouchOutAnimation type="String" />
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleIdle type="Float">0.1</EmissiveScaleIdle>
+				<EmissiveScaleTouch type="Float">2</EmissiveScaleTouch>
+				<EmissiveScalePunch type="Float">4</EmissiveScalePunch>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<TriggerByTouch type="Bool">false</TriggerByTouch>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DCD379A8-40A1-794C-891B-A2A70C0F4762</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos1|mushroom_reward_spawn_anim_20</Name>
+			<Lox>joint</Lox>
+			<Parent>37F352FA-4662-1BCA-9469-67B381AF69BC</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.208331 -0.069545 -0.086012</Position>
+				<Rotation type="Quat">-0.086089 0.130999 -0.161122 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>29C30CE0-46CD-8ED0-F7E4-EAA88B3972B2</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos1|mushroom_reward_spawn_anim_20|veg_cave_mushroom_big_conic_blue_18</Name>
+			<Lox>big_leaf_plant</Lox>
+			<Parent>DCD379A8-40A1-794C-891B-A2A70C0F4762</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 0 0.0</Position>
+				<Scale type="Vector3">0.23 0.23 0.23</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.682, 0.063, 0.404], "emissiveColor": [0.871, 0.369, 0.596]}, {"name": "tweak", "isUsed": true, "replaceTo": "", "color": [0.016, 0.373, 0.667], "emissiveColor": [0.22, 0.702, 1.0]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.267}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_big_conic_a~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnimation type="String">idle_1</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<Spring type="Float">300</Spring>
+				<Damper type="Float">10</Damper>
+				<PositionAnimRatio type="Float">0.5</PositionAnimRatio>
+				<RotatinoAnimRatio type="Float">0.1</RotatinoAnimRatio>
+				<AutoIdleMotion type="Bool">false</AutoIdleMotion>
+				<AutoIdleForce type="Float">1</AutoIdleForce>
+				<AttackRatio type="Float">1</AttackRatio>
+				<SpawnAnimation type="String" />
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<DisappearAnimation type="String" />
+				<DieappearDelay type="Float">0</DieappearDelay>
+				<TouchInAnimation type="String" />
+				<TouchIdleAnimation type="String" />
+				<TouchOutAnimation type="String" />
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleIdle type="Float">0.1</EmissiveScaleIdle>
+				<EmissiveScaleTouch type="Float">2</EmissiveScaleTouch>
+				<EmissiveScalePunch type="Float">4</EmissiveScalePunch>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<TriggerByTouch type="Bool">false</TriggerByTouch>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8C7BB0E3-4A6B-D92D-B410-A4A949F01043</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos1|mushroom_reward_spawn_anim_21</Name>
+			<Lox>joint</Lox>
+			<Parent>37F352FA-4662-1BCA-9469-67B381AF69BC</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FA1A1DF7-4E93-A7AA-7AEB-7FA66B14F1C8</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos1|mushroom_reward_spawn_anim_21|veg_cave_mushroom_cave_conic_blue_36</Name>
+			<Lox>dynamic_grass</Lox>
+			<Parent>8C7BB0E3-4A6B-D92D-B410-A4A949F01043</Parent>
+			<Prefab>
+				<Belongs>veg_cave_mushroom_cave_conic_violet_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>FA1A1DF7-4E93-A7AA-7AEB-7FA66B14F1C8</RootUuid>
+				<CreateTime>1683774716.5703988</CreateTime>
+				<Source>8F3B9D62-45CB-A8AE-B61E-A0A717555921</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.016, 0.373, 0.667], "emissiveColor": [0.22, 0.702, 1.0]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 1.0}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_conic_b~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<LookAtHero type="Bool">false</LookAtHero>
+				<LookAtRange type="Float">3</LookAtRange>
+				<LookAtLimitAngle type="Float">90</LookAtLimitAngle>
+				<MinAngle type="Float">23</MinAngle>
+				<MaxAngle type="Float">45</MaxAngle>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<AppearDelay type="Float">0</AppearDelay>
+				<AppearAnimation type="String" />
+				<DisappearDelay type="Float">0</DisappearDelay>
+				<DisappearAnimation type="String" />
+				<DamageAnimation type="String" />
+				<AdditionalJointName type="String" />
+				<HeroDistanceRatio type="Float">1</HeroDistanceRatio>
+				<HeroHeightRatio type="Float">1</HeroHeightRatio>
+				<Bush type="Bool">false</Bush>
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleMin type="Float">3</EmissiveScaleMin>
+				<EmissiveScaleMax type="Float">30</EmissiveScaleMax>
+				<SkipFrame type="Bool">true</SkipFrame>
+				<ActivateDistanceFromHero type="Float">-1</ActivateDistanceFromHero>
+				<NoRespawnAfterAppear type="Bool">false</NoRespawnAfterAppear>
+				<CameraCollisionScale type="Float">1</CameraCollisionScale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B8826F3A-4D28-0AB0-A57E-DF9EDDD924C0</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos1|mushroom_reward_spawn_anim_22</Name>
+			<Lox>joint</Lox>
+			<Parent>37F352FA-4662-1BCA-9469-67B381AF69BC</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.172519 0 -0.2539</Position>
+				<Rotation type="Quat">0 1.570796 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A3369DE5-4E05-A3B4-AD7B-FBB6CEA60996</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos1|mushroom_reward_spawn_anim_22|veg_cave_mushroom_cave_conic_blue_35</Name>
+			<Lox>dynamic_grass</Lox>
+			<Parent>B8826F3A-4D28-0AB0-A57E-DF9EDDD924C0</Parent>
+			<Prefab>
+				<Belongs>veg_cave_mushroom_cave_conic_violet_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>FA1A1DF7-4E93-A7AA-7AEB-7FA66B14F1C8</RootUuid>
+				<CreateTime>1683774716.5703988</CreateTime>
+				<Source>8F3B9D62-45CB-A8AE-B61E-A0A717555921</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 -0.0 -0.0</Position>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.016, 0.373, 0.667], "emissiveColor": [0.22, 0.702, 1.0]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 1.0}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_conic_b~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<LookAtHero type="Bool">false</LookAtHero>
+				<LookAtRange type="Float">3</LookAtRange>
+				<LookAtLimitAngle type="Float">90</LookAtLimitAngle>
+				<MinAngle type="Float">23</MinAngle>
+				<MaxAngle type="Float">45</MaxAngle>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<AppearDelay type="Float">0</AppearDelay>
+				<AppearAnimation type="String" />
+				<DisappearDelay type="Float">0</DisappearDelay>
+				<DisappearAnimation type="String" />
+				<DamageAnimation type="String" />
+				<AdditionalJointName type="String" />
+				<HeroDistanceRatio type="Float">1</HeroDistanceRatio>
+				<HeroHeightRatio type="Float">1</HeroHeightRatio>
+				<Bush type="Bool">false</Bush>
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleMin type="Float">3</EmissiveScaleMin>
+				<EmissiveScaleMax type="Float">30</EmissiveScaleMax>
+				<SkipFrame type="Bool">true</SkipFrame>
+				<ActivateDistanceFromHero type="Float">-1</ActivateDistanceFromHero>
+				<NoRespawnAfterAppear type="Bool">false</NoRespawnAfterAppear>
+				<CameraCollisionScale type="Float">1</CameraCollisionScale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>CCF23A6C-4CC1-AE0D-3933-288E44507EED</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos5</Name>
+			<Lox>joint</Lox>
+			<Parent>959D7ECF-40D7-A3F1-4CBD-D097AEADDF27</Parent>
+			<Attributes>
+				<Position type="Vector3">0.393113 -0.062596 0.642169</Position>
+				<Delay type="Float">-4.983333</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BF5703BF-4F35-9996-841F-8CB4D7BD46BF</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos5|mushroom_reward_spawn_anim_45</Name>
+			<Lox>joint</Lox>
+			<Parent>CCF23A6C-4CC1-AE0D-3933-288E44507EED</Parent>
+			<Attributes>
+				<Position type="Vector3">0.189523 -0.006569 -0.239974</Position>
+				<Rotation type="Quat">0 0.087266 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9269E097-4F57-3D87-DEDC-849601C40F92</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos5|mushroom_reward_spawn_anim_45|veg_cave_mushroom_cave_conic_green_22</Name>
+			<Lox>dynamic_grass</Lox>
+			<Parent>BF5703BF-4F35-9996-841F-8CB4D7BD46BF</Parent>
+			<Prefab>
+				<Belongs>veg_cave_mushroom_cave_conic_violet_c</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>9269E097-4F57-3D87-DEDC-849601C40F92</RootUuid>
+				<CreateTime>1683774720.1864624</CreateTime>
+				<Source>1B1F9CE6-4159-E0CC-F464-B1A424EB64A0</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 0.0 0</Position>
+				<Rotation type="Quat">0 0.0 0 0</Rotation>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.118, 0.569, 0.039], "emissiveColor": [0.063, 1.0, 0.063]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.888}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_conic_c~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<LookAtHero type="Bool">false</LookAtHero>
+				<LookAtRange type="Float">3</LookAtRange>
+				<LookAtLimitAngle type="Float">90</LookAtLimitAngle>
+				<MinAngle type="Float">23</MinAngle>
+				<MaxAngle type="Float">45</MaxAngle>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<AppearDelay type="Float">0</AppearDelay>
+				<AppearAnimation type="String" />
+				<DisappearDelay type="Float">0</DisappearDelay>
+				<DisappearAnimation type="String" />
+				<DamageAnimation type="String" />
+				<AdditionalJointName type="String" />
+				<HeroDistanceRatio type="Float">1</HeroDistanceRatio>
+				<HeroHeightRatio type="Float">1</HeroHeightRatio>
+				<Bush type="Bool">false</Bush>
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleMin type="Float">2</EmissiveScaleMin>
+				<EmissiveScaleMax type="Float">35</EmissiveScaleMax>
+				<SkipFrame type="Bool">true</SkipFrame>
+				<ActivateDistanceFromHero type="Float">-1</ActivateDistanceFromHero>
+				<NoRespawnAfterAppear type="Bool">false</NoRespawnAfterAppear>
+				<CameraCollisionScale type="Float">1</CameraCollisionScale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>823E4AFE-4EE4-7EF5-E8D2-DBB939F9910E</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos5|mushroom_reward_spawn_anim_46</Name>
+			<Lox>joint</Lox>
+			<Parent>CCF23A6C-4CC1-AE0D-3933-288E44507EED</Parent>
+			<Attributes>
+				<Position type="Vector3">0.305852 -0.026381 -0.279876</Position>
+				<Rotation type="Quat">-0.009843 -0.110426 -0.1183 0</Rotation>
+				<Scale type="Vector3">1.0 1 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C161676C-4AEE-F1FF-90B3-7B861DD2FF17</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos5|mushroom_reward_spawn_anim_46|veg_cave_mushroom_big_conic_green_16</Name>
+			<Lox>big_leaf_plant</Lox>
+			<Parent>823E4AFE-4EE4-7EF5-E8D2-DBB939F9910E</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 -0.0 0</Position>
+				<Rotation type="Quat">-0.0 0.0 0.0 0</Rotation>
+				<Scale type="Vector3">0.19 0.19 0.19</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.118, 0.569, 0.039], "emissiveColor": [0.063, 1.0, 0.063]}, {"name": "tweak", "isUsed": true, "replaceTo": "", "color": [0.118, 0.569, 0.039], "emissiveColor": [0.063, 1.0, 0.063]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.043}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_big_conic_a~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<IdleAnimation type="String">idle_1</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<Spring type="Float">300</Spring>
+				<Damper type="Float">10</Damper>
+				<PositionAnimRatio type="Float">0.5</PositionAnimRatio>
+				<RotatinoAnimRatio type="Float">0.1</RotatinoAnimRatio>
+				<AutoIdleMotion type="Bool">false</AutoIdleMotion>
+				<AutoIdleForce type="Float">1</AutoIdleForce>
+				<AttackRatio type="Float">1</AttackRatio>
+				<SpawnAnimation type="String" />
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<DisappearAnimation type="String" />
+				<DieappearDelay type="Float">0</DieappearDelay>
+				<TouchInAnimation type="String" />
+				<TouchIdleAnimation type="String" />
+				<TouchOutAnimation type="String" />
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleIdle type="Float">0.6</EmissiveScaleIdle>
+				<EmissiveScaleTouch type="Float">4</EmissiveScaleTouch>
+				<EmissiveScalePunch type="Float">8</EmissiveScalePunch>
+				<EmissiveScaleNight type="Float">20</EmissiveScaleNight>
+				<TriggerByTouch type="Bool">false</TriggerByTouch>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>127AFD1C-4301-1D26-A60F-E892FFC6BE98</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos5|mushroom_reward_spawn_anim_47</Name>
+			<Lox>joint</Lox>
+			<Parent>CCF23A6C-4CC1-AE0D-3933-288E44507EED</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.169752 0.009907 -0.004564</Position>
+				<Rotation type="Quat">0 1.48353 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">B72B5127-4C1C-44EB-9F4D-029080BA8A17</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1AE0DAA4-4F73-A0E8-795C-8D81FF34A1B7</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_mushroom03_pos1|mushroom_reward_spawn_pos5|mushroom_reward_spawn_anim_47|veg_cave_mushroom_cave_conic_green_21</Name>
+			<Lox>dynamic_grass</Lox>
+			<Parent>127AFD1C-4301-1D26-A60F-E892FFC6BE98</Parent>
+			<Prefab>
+				<Belongs>veg_cave_mushroom_cave_conic_violet_c</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>9269E097-4F57-3D87-DEDC-849601C40F92</RootUuid>
+				<CreateTime>1683774720.1864624</CreateTime>
+				<Source>1B1F9CE6-4159-E0CC-F464-B1A424EB64A0</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 0 0</Position>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<OdxVariation type="Enum">tweak</OdxVariation>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.118, 0.569, 0.039], "emissiveColor": [0.063, 1.0, 0.063]}]</OdxMaterial>
+				<ModelAttribute type="String">{"isUsed": true, "attrs": [{"target": "JsPBRMush", "name": "emissiveScale0", "value": 0.888}]}</ModelAttribute>
+				<Odx type="String">veg_mushroom_cave_conic_c~tweak</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<LookAtHero type="Bool">false</LookAtHero>
+				<LookAtRange type="Float">3</LookAtRange>
+				<LookAtLimitAngle type="Float">90</LookAtLimitAngle>
+				<MinAngle type="Float">23</MinAngle>
+				<MaxAngle type="Float">45</MaxAngle>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<RandomizeIdleStartTime type="Bool">true</RandomizeIdleStartTime>
+				<AppearDelay type="Float">0</AppearDelay>
+				<AppearAnimation type="String" />
+				<DisappearDelay type="Float">0</DisappearDelay>
+				<DisappearAnimation type="String" />
+				<DamageAnimation type="String" />
+				<AdditionalJointName type="String" />
+				<HeroDistanceRatio type="Float">1</HeroDistanceRatio>
+				<HeroHeightRatio type="Float">1</HeroHeightRatio>
+				<Bush type="Bool">false</Bush>
+				<EmissiveMaterialName type="String">JsPBRMushSG</EmissiveMaterialName>
+				<EmissiveScaleMin type="Float">2</EmissiveScaleMin>
+				<EmissiveScaleMax type="Float">35</EmissiveScaleMax>
+				<SkipFrame type="Bool">true</SkipFrame>
+				<ActivateDistanceFromHero type="Float">-1</ActivateDistanceFromHero>
+				<NoRespawnAfterAppear type="Bool">false</NoRespawnAfterAppear>
+				<CameraCollisionScale type="Float">1</CameraCollisionScale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E7C4CC73-45BC-ECEF-AC1F-899C25485798</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1</Name>
+			<Lox>joint</Lox>
+			<Parent>DB4B62C9-4744-2BA8-C9FF-B99E6F7E3F47</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.055341 -0.105287 0.045643</Position>
+				<Rotation type="Quat">0 1.888678 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F9A795C5-4434-BF46-0461-D99E2390A8A4</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1</Name>
+			<Lox>joint</Lox>
+			<Parent>E7C4CC73-45BC-ECEF-AC1F-899C25485798</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.011627 0</Position>
+				<Scale type="Vector3">1 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B681DD50-4EC4-0AC1-215C-DDBD266859B6</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1</Name>
+			<Lox>joint</Lox>
+			<Parent>F9A795C5-4434-BF46-0461-D99E2390A8A4</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.148365 -0.0 0.687319</Position>
+				<Rotation type="Quat">0 -0.116802 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BB28B5AA-4BB6-EA84-F9DF-9CA08C324580</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg01_spown_anim5</Name>
+			<Lox>joint</Lox>
+			<Parent>B681DD50-4EC4-0AC1-215C-DDBD266859B6</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.45474 0.120175 -0.353265</Position>
+				<Rotation type="Quat">0 -0.874757 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BEB373BA-4B9C-07C7-1156-50A1F675014A</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg01_spown_anim5|veg_graveyard_moss_v1_med_b_p1</Name>
+			<Lox>bg</Lox>
+			<Parent>BB28B5AA-4BB6-EA84-F9DF-9CA08C324580</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>BEB373BA-4B9C-07C7-1156-50A1F675014A</RootUuid>
+				<CreateTime>1678323649.6391838</CreateTime>
+				<Source>2BDF1893-40DE-4A22-A5D3-6194F0546429</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_e~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>12031AA8-4676-FD5E-6C06-D98DD8B873C9</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg02_spown_anim5</Name>
+			<Lox>joint</Lox>
+			<Parent>B681DD50-4EC4-0AC1-215C-DDBD266859B6</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.334368 0.120567 -0.199219</Position>
+				<Scale type="Vector3">1 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B2E0CC83-440E-7DAB-7941-AB945B8B86E3</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg02_spown_anim5|veg_grass_blade_grad_a1</Name>
+			<Lox>bg</Lox>
+			<Parent>12031AA8-4676-FD5E-6C06-D98DD8B873C9</Parent>
+			<Prefab>
+				<Belongs>veg_snow_grass_blade_grad_a</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>B2E0CC83-440E-7DAB-7941-AB945B8B86E3</RootUuid>
+				<CreateTime>1678323293.8493729</CreateTime>
+				<Source>C8E5B10E-4A46-E549-F98C-90B2C7180479</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Scale type="Vector3">0.35 0.35 0.35</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_grass_blade_grad_a~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AB13C5C3-4BC0-C670-887B-ABA68ADC0BA5</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg03_spown_anim3</Name>
+			<Lox>joint</Lox>
+			<Parent>B681DD50-4EC4-0AC1-215C-DDBD266859B6</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0708 0.108845 0.039264</Position>
+				<Rotation type="Quat">0 -0.237915 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A82715FE-4F6A-CAF9-CB66-348E9BCD7AC8</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg03_spown_anim3|veg_grass_blade_wild_a1</Name>
+			<Lox>bg</Lox>
+			<Parent>AB13C5C3-4BC0-C670-887B-ABA68ADC0BA5</Parent>
+			<Prefab>
+				<Belongs>veg_regular_grass_blade_wild_a</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>A82715FE-4F6A-CAF9-CB66-348E9BCD7AC8</RootUuid>
+				<CreateTime>1678323568.8479993</CreateTime>
+				<Source>D9E61F97-4A90-3B12-6175-E4922C522BF4</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 0.0 0.0</Position>
+				<Scale type="Vector3">0.562 0.562 0.562</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_grass_blade_wild_a~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A6B92176-4179-913D-6162-8E899389D511</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg04_spown_anim2</Name>
+			<Lox>joint</Lox>
+			<Parent>B681DD50-4EC4-0AC1-215C-DDBD266859B6</Parent>
+			<Attributes>
+				<Position type="Vector3">0.445292 0.112068 -0.135029</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>90212A31-4352-C394-3C7D-759994D81642</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg04_spown_anim2|veg_graveyard_moss_v1_med_b_p2</Name>
+			<Lox>bg</Lox>
+			<Parent>A6B92176-4179-913D-6162-8E899389D511</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>90212A31-4352-C394-3C7D-759994D81642</RootUuid>
+				<CreateTime>1678326857.2167199</CreateTime>
+				<Source>2BDF1893-40DE-4A22-A5D3-6194F0546429</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 0.0 0.0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_e~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DFA9262A-43AB-084B-A93C-18B70794333C</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg05_spown_anim2</Name>
+			<Lox>joint</Lox>
+			<Parent>B681DD50-4EC4-0AC1-215C-DDBD266859B6</Parent>
+			<Attributes>
+				<Position type="Vector3">0.058272 0.09704 0.027</Position>
+				<Scale type="Vector3">1 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8962C32A-483F-501E-1A4C-8C903EE8E332</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg05_spown_anim2|veg_space_moss_v1_med_a_p1</Name>
+			<Lox>bg</Lox>
+			<Parent>DFA9262A-43AB-084B-A93C-18B70794333C</Parent>
+			<Prefab>
+				<Belongs>veg_space_moss_v1_med_a</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>8962C32A-483F-501E-1A4C-8C903EE8E332</RootUuid>
+				<CreateTime>1678256943.1677818</CreateTime>
+				<Source>D1261CEC-47A7-61B3-9517-009AE8F01119</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 0 -0.0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_d~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>040CDC39-40D7-5575-E6AF-8D8812A311F5</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg06_spown_anim1</Name>
+			<Lox>joint</Lox>
+			<Parent>B681DD50-4EC4-0AC1-215C-DDBD266859B6</Parent>
+			<Attributes>
+				<Position type="Vector3">0.098686 0.108746 -0.080892</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>72B8BD66-4F01-74A4-15C6-D3950E13847F</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_01_pos1|veg06_spown_anim1|veg_graveyard_moss_v1_med_b_p3</Name>
+			<Lox>bg</Lox>
+			<Parent>040CDC39-40D7-5575-E6AF-8D8812A311F5</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>72B8BD66-4F01-74A4-15C6-D3950E13847F</RootUuid>
+				<CreateTime>1678261815.7661924</CreateTime>
+				<Source>2BDF1893-40DE-4A22-A5D3-6194F0546429</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 0 -0.0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_e~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>577BDE05-4E01-64D4-21A9-D5967F9E8CCF</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos1</Name>
+			<Lox>joint</Lox>
+			<Parent>F9A795C5-4434-BF46-0461-D99E2390A8A4</Parent>
+			<Attributes>
+				<Position type="Vector3">0.820148 -0.0 0.041699</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F326281B-4CD9-557F-1685-4FB38CCD7939</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos1|veg01_spown_anim6</Name>
+			<Lox>joint</Lox>
+			<Parent>577BDE05-4E01-64D4-21A9-D5967F9E8CCF</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.313895 0.11994 0.389969</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1D49849C-405E-8319-A22A-039A602A9D8C</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos1|veg01_spown_anim6|veg_graveyard_moss_v1_med_a_p1</Name>
+			<Lox>bg</Lox>
+			<Parent>F326281B-4CD9-557F-1685-4FB38CCD7939</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_a</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>1D49849C-405E-8319-A22A-039A602A9D8C</RootUuid>
+				<CreateTime>1678327902.6754282</CreateTime>
+				<Source>2319E0A1-41AE-5FF2-D450-CEA0FA2FF0CA</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 0.0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_d~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C5C79D8B-4118-8F74-53BE-239F05664A77</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos1|veg02_spown_anim6</Name>
+			<Lox>joint</Lox>
+			<Parent>577BDE05-4E01-64D4-21A9-D5967F9E8CCF</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.182804 0.127481 -0.008799</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8DCC0E7A-4915-6E33-AFBC-67B5E6F07463</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos1|veg02_spown_anim6|veg_graveyard_moss_v1_med_b_p4</Name>
+			<Lox>bg</Lox>
+			<Parent>C5C79D8B-4118-8F74-53BE-239F05664A77</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>8DCC0E7A-4915-6E33-AFBC-67B5E6F07463</RootUuid>
+				<CreateTime>1678326857.2167199</CreateTime>
+				<Source>2BDF1893-40DE-4A22-A5D3-6194F0546429</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 -0.0 0.0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_e~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>EDED33E8-4C63-5FF3-2FE6-DBB77D8E8A5B</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos1|veg03_spown_anim4</Name>
+			<Lox>joint</Lox>
+			<Parent>577BDE05-4E01-64D4-21A9-D5967F9E8CCF</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.095848 0.113497 0.000562</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6E23043F-4178-7127-947F-0AB9755ABB7B</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos1|veg03_spown_anim4|veg_graveyard_moss_v1_med_a_p2</Name>
+			<Lox>bg</Lox>
+			<Parent>EDED33E8-4C63-5FF3-2FE6-DBB77D8E8A5B</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_a</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>6E23043F-4178-7127-947F-0AB9755ABB7B</RootUuid>
+				<CreateTime>1678327902.6754282</CreateTime>
+				<Source>2319E0A1-41AE-5FF2-D450-CEA0FA2FF0CA</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 0 0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_d~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7627CE7E-4B1A-61B0-0DD0-90889598E3E5</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos1|veg04_spown_anim3</Name>
+			<Lox>joint</Lox>
+			<Parent>577BDE05-4E01-64D4-21A9-D5967F9E8CCF</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.145283 0.119158 -0.538932</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1692F078-4A0D-5D1B-EDB0-AEA454D3E785</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos1|veg04_spown_anim3|veg_graveyard_moss_v1_med_c_p1</Name>
+			<Lox>bg</Lox>
+			<Parent>7627CE7E-4B1A-61B0-0DD0-90889598E3E5</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_c</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>1692F078-4A0D-5D1B-EDB0-AEA454D3E785</RootUuid>
+				<CreateTime>1678327962.0196652</CreateTime>
+				<Source>6AC886A3-47D8-60E3-41F1-F7896CDEE145</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 -0.0 0.0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_c~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8DA532F9-4248-276D-DC31-EA807047882B</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos1|veg05_spown_anim3</Name>
+			<Lox>joint</Lox>
+			<Parent>577BDE05-4E01-64D4-21A9-D5967F9E8CCF</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.142415 0.133269 0.112514</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7E1EAA5F-44A3-578B-6ED8-50B47E2343A9</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos1|veg05_spown_anim3|veg_grass_blade_grad_a2</Name>
+			<Lox>bg</Lox>
+			<Parent>8DA532F9-4248-276D-DC31-EA807047882B</Parent>
+			<Prefab>
+				<Belongs>veg_snow_grass_blade_grad_a</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>7E1EAA5F-44A3-578B-6ED8-50B47E2343A9</RootUuid>
+				<CreateTime>1678323293.8493729</CreateTime>
+				<Source>C8E5B10E-4A46-E549-F98C-90B2C7180479</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 -0.0 -0.0</Position>
+				<Scale type="Vector3">0.35 0.35 0.35</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_grass_blade_grad_a~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>241B5020-40CD-4309-842A-E7A761C18135</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_05_pos1</Name>
+			<Lox>joint</Lox>
+			<Parent>F9A795C5-4434-BF46-0461-D99E2390A8A4</Parent>
+			<Attributes>
+				<Position type="Vector3">0.129644 -0.0 -0.768842</Position>
+				<Rotation type="Quat">0 0.715357 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>55A152BB-4C19-700E-102D-4ABEB8C421C5</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_05_pos1|veg01_spown_anim9</Name>
+			<Lox>joint</Lox>
+			<Parent>241B5020-40CD-4309-842A-E7A761C18135</Parent>
+			<Attributes>
+				<Position type="Vector3">0.10355 0.112816 0.263812</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E9FF87BB-4C35-8A7E-AA44-188F0C583DCE</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_05_pos1|veg01_spown_anim9|veg_graveyard_moss_v1_med_b_p5</Name>
+			<Lox>bg</Lox>
+			<Parent>55A152BB-4C19-700E-102D-4ABEB8C421C5</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>E9FF87BB-4C35-8A7E-AA44-188F0C583DCE</RootUuid>
+				<CreateTime>1678261815.7661924</CreateTime>
+				<Source>2BDF1893-40DE-4A22-A5D3-6194F0546429</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 -0.0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_e~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D36942F2-4A1B-8A37-AAFE-12BCCB8BF408</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_05_pos1|veg02_spown_anim9</Name>
+			<Lox>joint</Lox>
+			<Parent>241B5020-40CD-4309-842A-E7A761C18135</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.27962 0.118172 0.016868</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>148D914F-4DCF-AB49-5B2A-FEA15EF53040</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_05_pos1|veg02_spown_anim9|veg_graveyard_moss_v1_med_b_p6</Name>
+			<Lox>bg</Lox>
+			<Parent>D36942F2-4A1B-8A37-AAFE-12BCCB8BF408</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>148D914F-4DCF-AB49-5B2A-FEA15EF53040</RootUuid>
+				<CreateTime>1678323649.6391838</CreateTime>
+				<Source>2BDF1893-40DE-4A22-A5D3-6194F0546429</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 -0.0 -0.0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_e~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5C0DF84E-43F7-B2A7-2869-6AB4D0230970</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_05_pos1|veg03_spown_anim5</Name>
+			<Lox>joint</Lox>
+			<Parent>241B5020-40CD-4309-842A-E7A761C18135</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.133446 0.110414 -0.024674</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>894FD722-4CD6-62B1-4D6C-2F8220E244B3</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_05_pos1|veg03_spown_anim5|veg_grass_blade_wild_a2</Name>
+			<Lox>bg</Lox>
+			<Parent>5C0DF84E-43F7-B2A7-2869-6AB4D0230970</Parent>
+			<Prefab>
+				<Belongs>veg_regular_grass_blade_wild_a</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>894FD722-4CD6-62B1-4D6C-2F8220E244B3</RootUuid>
+				<CreateTime>1678323568.8479993</CreateTime>
+				<Source>D9E61F97-4A90-3B12-6175-E4922C522BF4</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 -0.0 0</Position>
+				<Scale type="Vector3">0.562 0.562 0.562</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_grass_blade_wild_a~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>81ADFC60-428C-C096-D889-A6B33EAC0AB9</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos2</Name>
+			<Lox>joint</Lox>
+			<Parent>F9A795C5-4434-BF46-0461-D99E2390A8A4</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.442069 -0.0 -0.023</Position>
+				<Rotation type="Quat">0 -2.767073 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0A9E0A0B-4D8E-8696-ED13-B39E3C34FB46</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos2|veg01_spown_anim6</Name>
+			<Lox>joint</Lox>
+			<Parent>81ADFC60-428C-C096-D889-A6B33EAC0AB9</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.292206 0.11994 0.028926</Position>
+				<Rotation type="Quat">0 -2.873895 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>70FF179C-496A-7944-FF11-A1B07E5A6FFB</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos2|veg01_spown_anim6|veg_graveyard_moss_v1_med_a_p1</Name>
+			<Lox>bg</Lox>
+			<Parent>0A9E0A0B-4D8E-8696-ED13-B39E3C34FB46</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_a</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>70FF179C-496A-7944-FF11-A1B07E5A6FFB</RootUuid>
+				<CreateTime>1678327902.6754282</CreateTime>
+				<Source>2319E0A1-41AE-5FF2-D450-CEA0FA2FF0CA</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 0.0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_d~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>EC3F723C-411F-BF9B-966C-1A85D4180D8A</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos2|veg02_spown_anim6</Name>
+			<Lox>joint</Lox>
+			<Parent>81ADFC60-428C-C096-D889-A6B33EAC0AB9</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.150639 0.118761 -0.189098</Position>
+				<Rotation type="Quat">0 0.333817 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3AA31A9C-4702-7C76-212C-A1A7DCFFD0E9</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos2|veg02_spown_anim6|veg_graveyard_moss_v1_med_b_p4</Name>
+			<Lox>bg</Lox>
+			<Parent>EC3F723C-411F-BF9B-966C-1A85D4180D8A</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_b</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>3AA31A9C-4702-7C76-212C-A1A7DCFFD0E9</RootUuid>
+				<CreateTime>1678326857.2167199</CreateTime>
+				<Source>2BDF1893-40DE-4A22-A5D3-6194F0546429</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0 -0.0 0.0</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_e~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3027AFC5-4F55-502B-0253-AF9F81ECA6EF</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos2|veg04_spown_anim3</Name>
+			<Lox>joint</Lox>
+			<Parent>81ADFC60-428C-C096-D889-A6B33EAC0AB9</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.104824 0.119158 -0.458223</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">5FD64402-4953-5DF2-C515-87A9804A93DE</StartTrigger>
+				<Delay type="Float">0.1</Delay>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>38E4DF84-43F4-ED11-965F-9EAAB687D781</Uuid>
+			<Name>|outro_new|offset_goal|goal_events|veg_pos|reward_veg_pos1|appear_anim1|veg_02_pos2|veg04_spown_anim3|veg_graveyard_moss_v1_med_c_p1</Name>
+			<Lox>bg</Lox>
+			<Parent>3027AFC5-4F55-502B-0253-AF9F81ECA6EF</Parent>
+			<Prefab>
+				<Belongs>veg_graveyard_moss_v1_med_c</Belongs>
+				<IsRoot>true</IsRoot>
+				<RootUuid>38E4DF84-43F4-ED11-965F-9EAAB687D781</RootUuid>
+				<CreateTime>1678327962.0196652</CreateTime>
+				<Source>6AC886A3-47D8-60E3-41F1-F7896CDEE145</Source>
+			</Prefab>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">-0.702195 -0.0 -0.539975</Position>
+				<Scale type="Vector3">0.95 0.95 0.95</Scale>
+				<OdxVariation type="Enum">~fantasy_blue</OdxVariation>
+				<Odx type="String">veg_moss_medium_c~~fantasy_blue</Odx>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/bg/odx/monster_cave_bump_sand_a</Odx>
+		<Odx>prein/bg/odx/sound_outro_hit_sign</Odx>
+		<Odx>prein/bg/odx/sound_outro_start</Odx>
+		<Odx>prein/bg/odx/veg_grass_blade_grad_a~~fantasy_blue</Odx>
+		<Odx>prein/bg/odx/veg_grass_blade_wild_a~~fantasy_blue</Odx>
+		<Odx>prein/bg/odx/veg_moss_medium_c~~fantasy_blue</Odx>
+		<Odx>prein/bg/odx/veg_moss_medium_d~~fantasy_blue</Odx>
+		<Odx>prein/bg/odx/veg_moss_medium_e~~fantasy_blue</Odx>
+		<Odx>prein/bg/odx/veg_mushroom_cave_big_conic_a~tweak</Odx>
+		<Odx>prein/bg/odx/veg_mushroom_cave_conic_b~tweak</Odx>
+		<Odx>prein/bg/odx/veg_mushroom_cave_conic_c~tweak</Odx>
+		<Odx>prein/characters/odx/wildlife_meerkat~~2v</Odx>
+		<Odx>prein/characters/odx/wildlife_meerkat~~3v</Odx>
+		<Odx>prein/characters/odx/wildlife_mole</Odx>
+		<Odx>prein/common/odx/powerup_spring_punch</Odx>
+		<SndzSound>prein/sound/Next Gen/ab2_music/ab2_bgm_goal_normal_dynamic_semi_zls.szd</SndzSound>
+		<Prefab>prein/prefab/outro_set_new</Prefab>
+		<Prefab>prein/prefab/veg_cave_mushroom_cave_conic_violet_b</Prefab>
+		<Prefab>prein/prefab/veg_cave_mushroom_cave_conic_violet_c</Prefab>
+		<Prefab>prein/prefab/veg_graveyard_moss_v1_med_a</Prefab>
+		<Prefab>prein/prefab/veg_graveyard_moss_v1_med_b</Prefab>
+		<Prefab>prein/prefab/veg_graveyard_moss_v1_med_c</Prefab>
+		<Prefab>prein/prefab/veg_regular_grass_blade_wild_a</Prefab>
+		<Prefab>prein/prefab/veg_snow_grass_blade_grad_a</Prefab>
+		<Prefab>prein/prefab/veg_space_moss_v1_med_a</Prefab>
+		<Lox>bg</Lox>
+		<Lox>bg_effect</Lox>
+		<Lox>bgm_controller</Lox>
+		<Lox>bgm_player</Lox>
+		<Lox>big_leaf_plant</Lox>
+		<Lox>delay_trigger</Lox>
+		<Lox>dynamic_grass</Lox>
+		<Lox>event_flag</Lox>
+		<Lox>goal_setting</Lox>
+		<Lox>joint</Lox>
+		<Lox>joint_animation_randomizer</Lox>
+		<Lox>powerup_goal_object</Lox>
+		<Lox>sublevel_locator</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>powerup_spring_punch:item_idle_monster_cave</OdxAnim>
+		<OdxAnim>sound_outro_hit_sign:play</OdxAnim>
+		<OdxAnim>sound_outro_start:play</OdxAnim>
+		<OdxAnim>veg_mushroom_cave_big_conic_a~tweak:idle_1</OdxAnim>
+		<OdxAnim>veg_mushroom_cave_conic_b~tweak:idle</OdxAnim>
+		<OdxAnim>veg_mushroom_cave_conic_c~tweak:idle</OdxAnim>
+		<OdxAnim>wildlife_meerkat~~2v:idle_hide</OdxAnim>
+		<OdxAnim>wildlife_meerkat~~2v:monstercave_gale_event_seq</OdxAnim>
+		<OdxAnim>wildlife_meerkat~~3v:idle_hide</OdxAnim>
+		<OdxAnim>wildlife_meerkat~~3v:monstercave_gale_event_seq</OdxAnim>
+		<OdxAnim>wildlife_mole:monstercave_story02_hide</OdxAnim>
+		<OdxAnim>wildlife_mole:seq_monstercave_story02_reward_01</OdxAnim>
+	</References>
+</Level>
