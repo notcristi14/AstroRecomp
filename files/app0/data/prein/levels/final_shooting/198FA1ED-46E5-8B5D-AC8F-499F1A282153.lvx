@@ -1,0 +1,105 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>662DA3CC-48CE-074A-5C45-4E9E822F2352</Uuid>
+			<Name>|level_main|sublevel_locator_boss_eyes|boss_eyes</Name>
+			<Lox>joint</Lox>
+			<Parent>198FA1ED-46E5-8B5D-AC8F-499F1A282153</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D9011783-4BBE-E734-C8C2-DA9F2C1F109B</Uuid>
+			<Name>|level_main|sublevel_locator_boss_eyes|boss_eyes|follow_joint</Name>
+			<Lox>follow_joint</Lox>
+			<Parent>662DA3CC-48CE-074A-5C45-4E9E822F2352</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Timing type="Enum">0</Timing>
+				<Target type="Enum">0</Target>
+				<Smooth type="Bool">true</Smooth>
+				<X type="Bool">true</X>
+				<Y type="Bool">true</Y>
+				<Z type="Bool">true</Z>
+				<OmegaX type="Float">1000</OmegaX>
+				<OmegaY type="Float">1000</OmegaY>
+				<OmegaZ type="Float">1000</OmegaZ>
+				<Rot type="Bool">false</Rot>
+				<OmegaRotation type="Float">10</OmegaRotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4A81AF2D-4D9A-E1DA-4ABB-0F9510E3FCE9</Uuid>
+			<Name>|level_main|sublevel_locator_boss_eyes|boss_eyes|follow_joint|anim_disappear</Name>
+			<Lox>joint</Lox>
+			<Parent>D9011783-4BBE-E734-C8C2-DA9F2C1F109B</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<StartTrigger type="Link">7B7A861B-4E38-5C46-14FF-4F9B2E7859A9</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B04C68A7-403B-7046-D61E-4EA54D263C72</Uuid>
+			<Name>|level_main|sublevel_locator_boss_eyes|boss_eyes|follow_joint|anim_disappear|eyes</Name>
+			<Lox>joint</Lox>
+			<Parent>4A81AF2D-4D9A-E1DA-4ABB-0F9510E3FCE9</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 18.273467 -121.322962</Position>
+				<Rotation type="Quat">0.261799 0 0 0</Rotation>
+				<Scale type="Vector3">10 10 10</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C6EB7739-49DA-3FBF-E8C7-32A8781C15C2</Uuid>
+			<Name>|level_main|sublevel_locator_boss_eyes|boss_eyes|follow_joint|anim_disappear|eyes|random_move_joint16</Name>
+			<Lox>random_move_joint</Lox>
+			<Parent>B04C68A7-403B-7046-D61E-4EA54D263C72</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0 0</Position>
+				<Scale type="Vector3">0.1 0.1 0.1</Scale>
+				<ActivateTriggerType type="Enum">0</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">0</DeactivateTriggerType>
+				<ActivateTime type="Float">0.5</ActivateTime>
+				<DeactivateTime type="Float">0.5</DeactivateTime>
+				<Once type="Bool">false</Once>
+				<KeepTransform type="Bool">false</KeepTransform>
+				<MoveX type="Bool">true</MoveX>
+				<MoveY type="Bool">true</MoveY>
+				<MoveZ type="Bool">true</MoveZ>
+				<MoveScale type="Float">10</MoveScale>
+				<MoveCycle type="Float">3</MoveCycle>
+				<RotateX type="Bool">true</RotateX>
+				<RotateY type="Bool">true</RotateY>
+				<RotateZ type="Bool">true</RotateZ>
+				<RotateScale type="Float">0.35</RotateScale>
+				<RotateCycle type="Float">3</RotateCycle>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>952B3F92-4506-C672-B242-F7BB4DC5643E</Uuid>
+			<Name>|level_main|sublevel_locator_boss_eyes|boss_eyes|follow_joint|anim_disappear|eyes|random_move_joint16|wormhole</Name>
+			<Lox>bg</Lox>
+			<Parent>C6EB7739-49DA-3FBF-E8C7-32A8781C15C2</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.0 0 0</Position>
+				<Scale type="Vector3">25 25 25.0</Scale>
+				<Odx type="String">wormhole</Odx>
+				<Animation type="String">idle_final_shooting</Animation>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/common/odx/wormhole</Odx>
+		<Lox>bg</Lox>
+		<Lox>follow_joint</Lox>
+		<Lox>joint</Lox>
+		<Lox>random_move_joint</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>wormhole:idle_final_shooting</OdxAnim>
+	</References>
+</Level>

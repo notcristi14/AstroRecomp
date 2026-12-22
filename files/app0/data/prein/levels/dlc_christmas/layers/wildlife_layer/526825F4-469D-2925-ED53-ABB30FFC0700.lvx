@@ -1,0 +1,942 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>C9583B9E-4577-A5EE-44C6-B4B3E5279C1B</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife1</Name>
+			<Lox>joint</Lox>
+			<Parent>526825F4-469D-2925-ED53-ABB30FFC0700</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.578163 -2.624707 0.040839</Position>
+				<Rotation type="Quat">0 0.532777 0 0</Rotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E1EF3682-4B08-C809-6ACC-F09032235566</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife1|wildlife_fox_christmas2</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>C9583B9E-4577-A5EE-44C6-B4B3E5279C1B</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.238212 0.238212 0.238212</Scale>
+				<OdxVariation type="Enum">~red</OdxVariation>
+				<Odx type="String">wildlife_fox_christmas~~red</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">sleep</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">93B97505-4395-6284-5C9B-63B91D3FB806</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">sit_happy</AnimationIdle>
+						<AnimationIdleStart type="String">damage_wake_up</AnimationIdleStart>
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F1A895A2-446D-8E47-A857-6FA84C628D59</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife3</Name>
+			<Lox>joint</Lox>
+			<Parent>526825F4-469D-2925-ED53-ABB30FFC0700</Parent>
+			<Attributes>
+				<Position type="Vector3">0.578832 -2.624707 -0.093923</Position>
+				<Rotation type="Quat">0 -0.842337 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>015255E2-4FD1-AB5B-3F85-BFB7D007F334</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife3|camera_dither_group17</Name>
+			<Lox>camera_dither_group</Lox>
+			<Parent>F1A895A2-446D-8E47-A857-6FA84C628D59</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>36F3478C-4A28-A73E-96D4-989301EAE293</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife3|camera_dither_group17|wildlife_fox_christmas2</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>015255E2-4FD1-AB5B-3F85-BFB7D007F334</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.0 0.0 0</Position>
+				<Scale type="Vector3">0.19654 0.19654 0.19654</Scale>
+				<OdxVariation type="Enum">~tsushima</OdxVariation>
+				<Odx type="String">wildlife_fox_christmas~~tsushima</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">sleep</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">93B97505-4395-6284-5C9B-63B91D3FB806</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">sit_happy</AnimationIdle>
+						<AnimationIdleStart type="String">damage_wake_up</AnimationIdleStart>
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3F94D461-47DE-8148-3B0D-429D8107BF4B</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife3|camera_dither_group17|wildlife_fox_christmas2|christmas_santahat25</Name>
+			<Lox>christmas_santahat</Lox>
+			<Parent>36F3478C-4A28-A73E-96D4-989301EAE293</Parent>
+			<ParentJoint>joint_head</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.075569 -0.015888 -0.006022</Position>
+				<Rotation type="Quat">0.562238 -1.443123 -2.222034 0</Rotation>
+				<Scale type="Vector3">0.337034 0.433354 0.433354</Scale>
+				<Odx type="String">astro_santa_hat</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2BAB5BC7-4FEF-1E52-A275-6CA8719D1404</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife4</Name>
+			<Lox>joint</Lox>
+			<Parent>526825F4-469D-2925-ED53-ABB30FFC0700</Parent>
+			<Attributes>
+				<Position type="Vector3">0.629935 -2.624707 0.149184</Position>
+				<Rotation type="Quat">0 -0.842337 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9D0801C7-4C10-7CE5-9921-29A8134D80D7</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife4|wildlife_fox_christmas2</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>2BAB5BC7-4FEF-1E52-A275-6CA8719D1404</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.238212 0.238212 0.238212</Scale>
+				<OdxVariation type="Enum">~red</OdxVariation>
+				<Odx type="String">wildlife_fox_christmas~~red</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">sleep</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0.5</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">93B97505-4395-6284-5C9B-63B91D3FB806</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">sit_happy</AnimationIdle>
+						<AnimationIdleStart type="String">damage_wake_up</AnimationIdleStart>
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>31EF98A8-4C76-E1A5-985F-7EA97518178C</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife5</Name>
+			<Lox>joint</Lox>
+			<Parent>526825F4-469D-2925-ED53-ABB30FFC0700</Parent>
+			<Attributes>
+				<Position type="Vector3">0.556818 -2.598326 -0.854309</Position>
+				<Rotation type="Quat">0 -0.458447 0 0</Rotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0F39590F-4B9A-1E70-6AEC-7AA5A6974496</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife5|camera_dither_group16</Name>
+			<Lox>camera_dither_group</Lox>
+			<Parent>31EF98A8-4C76-E1A5-985F-7EA97518178C</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6FF6424B-429F-2CCC-4035-1F99AC319858</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife5|camera_dither_group16|wildlife_lava_monkey_young</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>0F39590F-4B9A-1E70-6AEC-7AA5A6974496</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 -0.0 0</Position>
+				<Scale type="Vector3">0.238212 0.238212 0.238212</Scale>
+				<OdxMaterial type="String">[{"name": "color", "isUsed": true, "replaceTo": "", "color": [0.784, 0.518, 0.302], "emissiveColor": [1.0, 1.0, 1.0]}]</OdxMaterial>
+				<Odx type="String">wildlife_lava_monkey_young</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">standing_damage</AnimationIdle>
+				<AnimationDamage type="String">standing_idle</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0.5</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">true</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">93B97505-4395-6284-5C9B-63B91D3FB806</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">idle_happy_flip</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">standing_damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B7119073-4380-8E15-EC67-1BA08EF6B63F</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife5|camera_dither_group16|wildlife_lava_monkey_young|christmas_santahat26</Name>
+			<Lox>christmas_santahat</Lox>
+			<Parent>6FF6424B-429F-2CCC-4035-1F99AC319858</Parent>
+			<ParentJoint>jnt_head</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.108603 -0.003522 0.004113</Position>
+				<Rotation type="Quat">0.570335 -1.861578 -2.333538 0</Rotation>
+				<Scale type="Vector3">0.58302 0.58302 0.58302</Scale>
+				<Odx type="String">astro_santa_hat</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E44F6A39-45D0-E2AE-9DDD-1091371410F8</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife6</Name>
+			<Lox>joint</Lox>
+			<Parent>526825F4-469D-2925-ED53-ABB30FFC0700</Parent>
+			<Attributes>
+				<Position type="Vector3">0.691001 -2.598326 -0.788088</Position>
+				<Rotation type="Quat">0 -0.458447 0 0</Rotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9DD5723A-465F-131B-86D2-AE917358769A</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife6|wildlife_lava_monkey</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>E44F6A39-45D0-E2AE-9DDD-1091371410F8</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.238212 0.238212 0.238212</Scale>
+				<OdxVariation type="Enum">speedrun</OdxVariation>
+				<OdxMaterial type="String">[{"name": "color", "isUsed": true, "replaceTo": "", "color": [0.557, 0.278, 0.0], "emissiveColor": [1.0, 1.0, 1.0]}]</OdxMaterial>
+				<Odx type="String">wildlife_lava_monkey~speedrun</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">idle_alternate</AnimationIdle>
+				<AnimationDamage type="String">damage_hover</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0.5</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">true</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">93B97505-4395-6284-5C9B-63B91D3FB806</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">oil_spitter_event_idle</AnimationIdle>
+						<AnimationIdleStart type="String">bath_goal_spawn</AnimationIdleStart>
+						<AnimationDamage type="String">damage_happy_dirth_bath_oil</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7BD9F601-40B6-E4C2-BD60-8FA697BB4D14</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife7</Name>
+			<Lox>joint</Lox>
+			<Parent>526825F4-469D-2925-ED53-ABB30FFC0700</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.653586 -2.607961 -0.856935</Position>
+				<Rotation type="Quat">-0.056202 0.46716 -0.035854 0</Rotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>12466C29-4828-D1F8-B75B-7CBCAE28C6A3</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife7|wildlife_lava_monkey</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>7BD9F601-40B6-E4C2-BD60-8FA697BB4D14</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.238212 0.238212 0.238212</Scale>
+				<OdxVariation type="Enum">speedrun</OdxVariation>
+				<OdxMaterial type="String">[{"name": "color", "isUsed": true, "replaceTo": "", "color": [0.294, 0.294, 0.443], "emissiveColor": [1.0, 1.0, 1.0]}]</OdxMaterial>
+				<Odx type="String">wildlife_lava_monkey~speedrun</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">idle_alternate</AnimationIdle>
+				<AnimationDamage type="String">damage_hover</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0.5</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">true</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">93B97505-4395-6284-5C9B-63B91D3FB806</Trigger>
+						<TriggerDelay type="Float">0.2</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">oil_spitter_event_idle</AnimationIdle>
+						<AnimationIdleStart type="String">bath_goal_spawn</AnimationIdleStart>
+						<AnimationDamage type="String">damage_happy_dirth_bath_oil</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A403B2FF-408E-640E-1CEF-22A72BB07987</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife8</Name>
+			<Lox>joint</Lox>
+			<Parent>526825F4-469D-2925-ED53-ABB30FFC0700</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.795441 -2.598326 -0.735562</Position>
+				<Rotation type="Quat">0 0.577313 0 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>EF59FCB6-4913-F284-5FE9-5B871C51A2E0</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife8|wildlife_lava_monkey_young</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>A403B2FF-408E-640E-1CEF-22A72BB07987</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.238212 0.238212 0.238212</Scale>
+				<OdxMaterial type="String">[{"name": "color", "isUsed": true, "replaceTo": "", "color": [0.918, 0.584, 0.388], "emissiveColor": [1.0, 1.0, 1.0]}]</OdxMaterial>
+				<Odx type="String">wildlife_lava_monkey_young</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">standing_damage</AnimationIdle>
+				<AnimationDamage type="String">standing_idle</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0.5</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">true</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">93B97505-4395-6284-5C9B-63B91D3FB806</Trigger>
+						<TriggerDelay type="Float">0.2</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">idle_happy_flip</AnimationIdle>
+						<AnimationIdleStart type="String">idle_happy_jump</AnimationIdleStart>
+						<AnimationDamage type="String">standing_damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C0AE4239-44D1-9E37-E72F-3B9F69B0E94D</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife9</Name>
+			<Lox>joint</Lox>
+			<Parent>526825F4-469D-2925-ED53-ABB30FFC0700</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.460475 -2.598326 -0.983686</Position>
+				<Rotation type="Quat">0 0.270415 0 0</Rotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>98C40937-40CD-126D-9AA1-47B37841B3AF</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife9|camera_dither_group15</Name>
+			<Lox>camera_dither_group</Lox>
+			<Parent>C0AE4239-44D1-9E37-E72F-3B9F69B0E94D</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0D645C6F-4757-79AD-92CE-D0A7BDE9BB6D</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife9|camera_dither_group15|wildlife_lava_monkey_young</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>98C40937-40CD-126D-9AA1-47B37841B3AF</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 -0.0 0</Position>
+				<Scale type="Vector3">0.238212 0.238212 0.238212</Scale>
+				<OdxMaterial type="String">[{"name": "color", "isUsed": true, "replaceTo": "", "color": [0.784, 0.518, 0.302], "emissiveColor": [1.0, 1.0, 1.0]}]</OdxMaterial>
+				<Odx type="String">wildlife_lava_monkey_young</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">standing_damage</AnimationIdle>
+				<AnimationDamage type="String">standing_idle</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0.5</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">true</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">93B97505-4395-6284-5C9B-63B91D3FB806</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">idle_happy_jump</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">standing_damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DBC34BBA-4512-A517-6608-D2893F6FE364</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_spin_gears_room|level:sublevel_locator_room|level:contents|level:bg|level:room_mayu|japanese_room_wildlife|sublevel_japanese_room|japanese_room_wildlife9|camera_dither_group15|wildlife_lava_monkey_young|enemy_basic_attachment_antlers5</Name>
+			<Lox>bg</Lox>
+			<Parent>0D645C6F-4757-79AD-92CE-D0A7BDE9BB6D</Parent>
+			<ParentJoint>jnt_head</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.168619 0.004734 -0.003224</Position>
+				<Rotation type="Quat">-6.139249 -4.647466 -1.585433 0</Rotation>
+				<Scale type="Vector3">2.058144 2.326797 2.326797</Scale>
+				<Odx type="String">enemy_basic_attachment_antlers</Odx>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/astro_santa_hat</Odx>
+		<Odx>prein/characters/odx/enemy_basic_attachment_antlers</Odx>
+		<Odx>prein/characters/odx/wildlife_fox_christmas~~red</Odx>
+		<Odx>prein/characters/odx/wildlife_fox_christmas~~tsushima</Odx>
+		<Odx>prein/characters/odx/wildlife_lava_monkey_young</Odx>
+		<Odx>prein/characters/odx/wildlife_lava_monkey~speedrun</Odx>
+		<Lox>bg</Lox>
+		<Lox>camera_dither_group</Lox>
+		<Lox>christmas_santahat</Lox>
+		<Lox>joint</Lox>
+		<Lox>wildlife_multistate</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>wildlife_fox_christmas~~red:damage</OdxAnim>
+		<OdxAnim>wildlife_fox_christmas~~red:damage_wake_up</OdxAnim>
+		<OdxAnim>wildlife_fox_christmas~~red:sit_happy</OdxAnim>
+		<OdxAnim>wildlife_fox_christmas~~red:sleep</OdxAnim>
+		<OdxAnim>wildlife_fox_christmas~~tsushima:damage</OdxAnim>
+		<OdxAnim>wildlife_fox_christmas~~tsushima:damage_wake_up</OdxAnim>
+		<OdxAnim>wildlife_fox_christmas~~tsushima:sit_happy</OdxAnim>
+		<OdxAnim>wildlife_fox_christmas~~tsushima:sleep</OdxAnim>
+		<OdxAnim>wildlife_lava_monkey_young:idle_happy_flip</OdxAnim>
+		<OdxAnim>wildlife_lava_monkey_young:idle_happy_jump</OdxAnim>
+		<OdxAnim>wildlife_lava_monkey_young:standing_damage</OdxAnim>
+		<OdxAnim>wildlife_lava_monkey_young:standing_idle</OdxAnim>
+		<OdxAnim>wildlife_lava_monkey~speedrun:bath_goal_spawn</OdxAnim>
+		<OdxAnim>wildlife_lava_monkey~speedrun:damage_happy_dirth_bath_oil</OdxAnim>
+		<OdxAnim>wildlife_lava_monkey~speedrun:damage_hover</OdxAnim>
+		<OdxAnim>wildlife_lava_monkey~speedrun:idle_alternate</OdxAnim>
+		<OdxAnim>wildlife_lava_monkey~speedrun:oil_spitter_event_idle</OdxAnim>
+	</References>
+</Level>

@@ -1,0 +1,1022 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>9FD71104-4D6D-7BE1-C2A3-E7B97A3CEA03</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z</Name>
+			<Lox>joint</Lox>
+			<Parent>55256931-44F1-E45E-31FE-8799527EABBB</Parent>
+			<Attributes>
+				<Position type="Vector3">-3 7 -18</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7E60AAF7-4F05-F17E-886B-35AC8F9D5094</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_2</Name>
+			<Lox>joint</Lox>
+			<Parent>9FD71104-4D6D-7BE1-C2A3-E7B97A3CEA03</Parent>
+			<Attributes>
+				<Position type="Vector3">-3 -0.0 -0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F589C9F3-4191-8B7F-49CB-8FAA4C27EE34</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_2|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>7E60AAF7-4F05-F17E-886B-35AC8F9D5094</Parent>
+			<Attributes>
+				<Position type="Vector3">0 8 -5.5</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">0.9</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0E5082F3-4848-0978-1C5C-24A56C419EAF</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_2|anim_appear|anim_move</Name>
+			<Lox>joint</Lox>
+			<Parent>F589C9F3-4191-8B7F-49CB-8FAA4C27EE34</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<Delay type="Float">0.9</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>54B68D13-4FEF-9012-3FF6-97AFBE921BF9</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_2|anim_appear|anim_move|controller_ship_ufo_enemy</Name>
+			<Lox>controller_ship_ufo_enemy</Lox>
+			<Parent>0E5082F3-4848-0978-1C5C-24A56C419EAF</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<OdxVariation type="Enum">~pink</OdxVariation>
+				<Odx type="String">enemy_final_boss_minion~~pink</Odx>
+				<BrokenOdx type="String">enemy_final_boss_minion_broken</BrokenOdx>
+				<BehaviorType type="Enum">0</BehaviorType>
+				<LookAtHero type="Bool">true</LookAtHero>
+				<LookAtOmega type="Float">-1</LookAtOmega>
+				<AppearTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</AppearTrigger>
+				<AppearDelay type="Float">0.9</AppearDelay>
+				<UseAppearEffect type="Bool">false</UseAppearEffect>
+				<AppearAnim type="String">move01</AppearAnim>
+				<AppearType type="Enum">1</AppearType>
+				<AppearJoint type="Link">F589C9F3-4191-8B7F-49CB-8FAA4C27EE34</AppearJoint>
+				<KeepAppearStateOnDamage type="Bool">true</KeepAppearStateOnDamage>
+				<IdleAnim type="String">move01</IdleAnim>
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<IdleAnimSpeed type="Float">1</IdleAnimSpeed>
+				<HitAnim type="String">death01</HitAnim>
+				<DamageAnim type="String">death02</DamageAnim>
+				<HitPoints type="Int">8</HitPoints>
+				<EnableDamageImpactFly type="Bool">true</EnableDamageImpactFly>
+				<InsideEnemyOdx type="String" />
+				<InsideEnemyBrokenOdx type="String" />
+				<InsideEnemyAnim type="String" />
+				<JointMaskAnimation1 type="String" />
+				<JointMaskAnimation2 type="String" />
+				<IsAttackableDuringChase type="Bool">false</IsAttackableDuringChase>
+				<NumCoins type="Int">-1</NumCoins>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4FC316CB-48C1-F488-C21F-768B71BD78B0</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_2|anim_appear|anim_move|controller_ship_ufo_enemy|joint_driver</Name>
+			<Lox>joint</Lox>
+			<Parent>54B68D13-4FEF-9012-3FF6-97AFBE921BF9</Parent>
+			<ParentJoint>loc_pilot</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.17 0</Position>
+				<Scale type="Vector3">2.5 2.5 2.5</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9AE78D14-451D-F364-7414-B3AD153914CE</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_2|anim_appear|finish_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>F589C9F3-4191-8B7F-49CB-8FAA4C27EE34</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -7 20</Position>
+				<Target type="Enum">5</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<Targets type="Link">0E5082F3-4848-0978-1C5C-24A56C419EAF</Targets>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AECF3FE8-4672-F5BB-65B4-62A99DFD3E0E</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_2|anim_appear|delay_trigger_death</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>F589C9F3-4191-8B7F-49CB-8FAA4C27EE34</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">54B68D13-4FEF-9012-3FF6-97AFBE921BF9,9AE78D14-451D-F364-7414-B3AD153914CE</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>51133866-4C8E-1EDD-9C2C-9992E6588332</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_3</Name>
+			<Lox>joint</Lox>
+			<Parent>9FD71104-4D6D-7BE1-C2A3-E7B97A3CEA03</Parent>
+			<Attributes>
+				<Position type="Vector3">-2 -0.0 -0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DEF7B087-4DA7-3B56-59D7-C9B4021AEB9C</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_3|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>51133866-4C8E-1EDD-9C2C-9992E6588332</Parent>
+			<Attributes>
+				<Position type="Vector3">0 8 -5.5</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">0.6</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2E5BB11C-40D7-057B-4B5F-628095F002C7</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_3|anim_appear|anim_move</Name>
+			<Lox>joint</Lox>
+			<Parent>DEF7B087-4DA7-3B56-59D7-C9B4021AEB9C</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<Delay type="Float">0.6</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BE52FAF4-4D7F-1846-B132-B3894228C2CC</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_3|anim_appear|anim_move|controller_ship_ufo_enemy</Name>
+			<Lox>controller_ship_ufo_enemy</Lox>
+			<Parent>2E5BB11C-40D7-057B-4B5F-628095F002C7</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<OdxVariation type="Enum">~pink</OdxVariation>
+				<Odx type="String">enemy_final_boss_minion~~pink</Odx>
+				<BrokenOdx type="String">enemy_final_boss_minion_broken</BrokenOdx>
+				<BehaviorType type="Enum">0</BehaviorType>
+				<LookAtHero type="Bool">true</LookAtHero>
+				<LookAtOmega type="Float">-1</LookAtOmega>
+				<AppearTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</AppearTrigger>
+				<AppearDelay type="Float">0.6</AppearDelay>
+				<UseAppearEffect type="Bool">false</UseAppearEffect>
+				<AppearAnim type="String">move01</AppearAnim>
+				<AppearType type="Enum">1</AppearType>
+				<AppearJoint type="Link">DEF7B087-4DA7-3B56-59D7-C9B4021AEB9C</AppearJoint>
+				<KeepAppearStateOnDamage type="Bool">true</KeepAppearStateOnDamage>
+				<IdleAnim type="String">move01</IdleAnim>
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<IdleAnimSpeed type="Float">1</IdleAnimSpeed>
+				<HitAnim type="String">death01</HitAnim>
+				<DamageAnim type="String">death02</DamageAnim>
+				<HitPoints type="Int">8</HitPoints>
+				<EnableDamageImpactFly type="Bool">true</EnableDamageImpactFly>
+				<InsideEnemyOdx type="String" />
+				<InsideEnemyBrokenOdx type="String" />
+				<InsideEnemyAnim type="String" />
+				<JointMaskAnimation1 type="String" />
+				<JointMaskAnimation2 type="String" />
+				<IsAttackableDuringChase type="Bool">false</IsAttackableDuringChase>
+				<NumCoins type="Int">-1</NumCoins>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>043CCE68-4630-6C12-5991-F5BAB92D74B5</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_3|anim_appear|anim_move|controller_ship_ufo_enemy|joint_driver</Name>
+			<Lox>joint</Lox>
+			<Parent>BE52FAF4-4D7F-1846-B132-B3894228C2CC</Parent>
+			<ParentJoint>loc_pilot</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.17 0</Position>
+				<Scale type="Vector3">1.8 1.8 1.8</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4A0CA95D-48A1-9515-BFA4-A7936C7A8307</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_3|anim_appear|finish_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>DEF7B087-4DA7-3B56-59D7-C9B4021AEB9C</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -7 20</Position>
+				<Target type="Enum">5</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<Targets type="Link">2E5BB11C-40D7-057B-4B5F-628095F002C7</Targets>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BB7CFDF3-4634-9203-D3A9-8D89BFCD9336</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_3|anim_appear|delay_trigger_death</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>DEF7B087-4DA7-3B56-59D7-C9B4021AEB9C</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">BE52FAF4-4D7F-1846-B132-B3894228C2CC,4A0CA95D-48A1-9515-BFA4-A7936C7A8307</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>09920163-4007-8035-B397-5EB91C62D7D6</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_4</Name>
+			<Lox>joint</Lox>
+			<Parent>9FD71104-4D6D-7BE1-C2A3-E7B97A3CEA03</Parent>
+			<Attributes>
+				<Position type="Vector3">-1 -0.0 -0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3EFD7AAE-4751-5CD8-D8CE-8490CE477633</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_4|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>09920163-4007-8035-B397-5EB91C62D7D6</Parent>
+			<Attributes>
+				<Position type="Vector3">0 8 -5.5</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">0.3</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1A0C16C6-4E49-E94A-63C0-18BD68D7046A</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_4|anim_appear|anim_move</Name>
+			<Lox>joint</Lox>
+			<Parent>3EFD7AAE-4751-5CD8-D8CE-8490CE477633</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<Delay type="Float">0.3</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0E2A68B0-4590-A38F-4599-24A216821AD9</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_4|anim_appear|anim_move|controller_ship_ufo_enemy</Name>
+			<Lox>controller_ship_ufo_enemy</Lox>
+			<Parent>1A0C16C6-4E49-E94A-63C0-18BD68D7046A</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<OdxVariation type="Enum">~pink</OdxVariation>
+				<Odx type="String">enemy_final_boss_minion~~pink</Odx>
+				<BrokenOdx type="String">enemy_final_boss_minion_broken</BrokenOdx>
+				<BehaviorType type="Enum">0</BehaviorType>
+				<LookAtHero type="Bool">true</LookAtHero>
+				<LookAtOmega type="Float">-1</LookAtOmega>
+				<AppearTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</AppearTrigger>
+				<AppearDelay type="Float">0.3</AppearDelay>
+				<UseAppearEffect type="Bool">false</UseAppearEffect>
+				<AppearAnim type="String">move01</AppearAnim>
+				<AppearType type="Enum">1</AppearType>
+				<AppearJoint type="Link">3EFD7AAE-4751-5CD8-D8CE-8490CE477633</AppearJoint>
+				<KeepAppearStateOnDamage type="Bool">true</KeepAppearStateOnDamage>
+				<IdleAnim type="String">move01</IdleAnim>
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<IdleAnimSpeed type="Float">1</IdleAnimSpeed>
+				<HitAnim type="String">death01</HitAnim>
+				<DamageAnim type="String">death02</DamageAnim>
+				<HitPoints type="Int">8</HitPoints>
+				<EnableDamageImpactFly type="Bool">true</EnableDamageImpactFly>
+				<InsideEnemyOdx type="String" />
+				<InsideEnemyBrokenOdx type="String" />
+				<InsideEnemyAnim type="String" />
+				<JointMaskAnimation1 type="String" />
+				<JointMaskAnimation2 type="String" />
+				<IsAttackableDuringChase type="Bool">false</IsAttackableDuringChase>
+				<NumCoins type="Int">-1</NumCoins>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D7B0BB33-4E2E-70D5-3058-95963143DEA3</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_4|anim_appear|anim_move|controller_ship_ufo_enemy|joint_driver</Name>
+			<Lox>joint</Lox>
+			<Parent>0E2A68B0-4590-A38F-4599-24A216821AD9</Parent>
+			<ParentJoint>loc_pilot</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.17 0</Position>
+				<Scale type="Vector3">2.5 2.5 2.5</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FFB99A94-4028-CCB7-8315-55A79F5E37A7</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_4|anim_appear|finish_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>3EFD7AAE-4751-5CD8-D8CE-8490CE477633</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -7 20</Position>
+				<Target type="Enum">5</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<Targets type="Link">1A0C16C6-4E49-E94A-63C0-18BD68D7046A</Targets>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>54373C5B-44C4-CE36-8995-E6BBF01AAE65</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_4|anim_appear|delay_trigger_death</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>3EFD7AAE-4751-5CD8-D8CE-8490CE477633</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">0E2A68B0-4590-A38F-4599-24A216821AD9,FFB99A94-4028-CCB7-8315-55A79F5E37A7</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>12581568-4CB6-0D2D-6AFE-3BB60BF87F63</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite</Name>
+			<Lox>joint</Lox>
+			<Parent>9FD71104-4D6D-7BE1-C2A3-E7B97A3CEA03</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -0.0 -0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>276D1978-492D-BA8E-0DC9-7A8D58F47AB2</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>12581568-4CB6-0D2D-6AFE-3BB60BF87F63</Parent>
+			<Attributes>
+				<Position type="Vector3">0 8 -5.5</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>86F4B2AC-40AA-F79D-9233-0C824C2D5F59</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear|anim_move</Name>
+			<Lox>joint</Lox>
+			<Parent>276D1978-492D-BA8E-0DC9-7A8D58F47AB2</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>935343CC-409F-752C-5ED1-B3B62DDB2135</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear|anim_move|controller_ship_ufo_enemy16</Name>
+			<Lox>controller_ship_ufo_enemy</Lox>
+			<Parent>86F4B2AC-40AA-F79D-9233-0C824C2D5F59</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Odx type="String">enemy_final_boss_minion</Odx>
+				<BrokenOdx type="String">enemy_final_boss_minion_broken</BrokenOdx>
+				<BehaviorType type="Enum">0</BehaviorType>
+				<LookAtHero type="Bool">true</LookAtHero>
+				<LookAtOmega type="Float">-1</LookAtOmega>
+				<AppearTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</AppearTrigger>
+				<AppearDelay type="Float">0</AppearDelay>
+				<UseAppearEffect type="Bool">false</UseAppearEffect>
+				<AppearAnim type="String" />
+				<AppearType type="Enum">1</AppearType>
+				<AppearJoint type="Link">F5A04291-4039-120B-FFA6-6EB16037FB67</AppearJoint>
+				<KeepAppearStateOnDamage type="Bool">true</KeepAppearStateOnDamage>
+				<IdleAnim type="String">move_bomb</IdleAnim>
+				<IdleAnimStartTime type="Float">0.5</IdleAnimStartTime>
+				<IdleAnimSpeed type="Float">1</IdleAnimSpeed>
+				<HitAnim type="String">death01</HitAnim>
+				<DamageAnim type="String">death02</DamageAnim>
+				<HitPoints type="Int">8</HitPoints>
+				<EnableDamageImpactFly type="Bool">false</EnableDamageImpactFly>
+				<InsideEnemyOdx type="String" />
+				<InsideEnemyBrokenOdx type="String" />
+				<InsideEnemyAnim type="String" />
+				<JointMaskAnimation1 type="String" />
+				<JointMaskAnimation2 type="String" />
+				<IsAttackableDuringChase type="Bool">false</IsAttackableDuringChase>
+				<DamageVisibilityControlExcludedObjects type="Link">AD300F26-46B7-7001-4990-5BBBBD6DA6D2</DamageVisibilityControlExcludedObjects>
+				<NumCoins type="Int">-1</NumCoins>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>893E2C75-4ABC-3354-3CD7-AF93EDEE520D</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear|anim_move|controller_ship_ufo_enemy16|joint_driver</Name>
+			<Lox>joint</Lox>
+			<Parent>935343CC-409F-752C-5ED1-B3B62DDB2135</Parent>
+			<ParentJoint>loc_pilot</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.17 0</Position>
+				<Scale type="Vector3">0.45 0.45 0.45</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>EA5F015F-4D67-60CB-3BA4-FFBED49DBD1A</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear|anim_move|controller_ship_ufo_enemy16|timer_bomb_proto2</Name>
+			<Lox>attachment_object</Lox>
+			<Parent>935343CC-409F-752C-5ED1-B3B62DDB2135</Parent>
+			<ParentJoint>joint_body</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<OdxVariation type="Enum">~~1v</OdxVariation>
+				<Odx type="String">timer_bomb_proto~~~1v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<StopCurrentAnimWhenSync type="Bool">true</StopCurrentAnimWhenSync>
+				<Landable type="Bool">true</Landable>
+				<AnimMode type="Enum">0</AnimMode>
+				<AnimSingle type="String" />
+				<AnimFallback type="String" />
+				<AttachMode type="Enum">0</AttachMode>
+				<AttachJoint type="String" />
+				<KeepOffset type="Bool">false</KeepOffset>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AD300F26-46B7-7001-4990-5BBBBD6DA6D2</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear|anim_move|controller_ship_ufo_enemy16|timer_bomb_proto2|timer_bomb_bunch_smoke</Name>
+			<Lox>bg_effect</Lox>
+			<Parent>EA5F015F-4D67-60CB-3BA4-FFBED49DBD1A</Parent>
+			<ParentJoint>tip</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/effects</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">0 0 -1.570796 0</Rotation>
+				<Odx type="String">timer_bomb_bunch_smoke</Odx>
+				<Animation type="String">play</Animation>
+				<TriggerType type="Enum">0</TriggerType>
+				<Delay type="Float">0</Delay>
+				<StopAnimation type="String">stop</StopAnimation>
+				<StopTrigger type="Link">935343CC-409F-752C-5ED1-B3B62DDB2135</StopTrigger>
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<IsOnce type="Bool">false</IsOnce>
+				<ColorMul type="Vector3">1 1 1</ColorMul>
+				<AlphaMul type="Float">1</AlphaMul>
+				<SpawnMul type="Float">1</SpawnMul>
+				<TimeMul type="Float">1</TimeMul>
+				<RepeatType type="Enum">0</RepeatType>
+				<IntervalMin type="Float">0</IntervalMin>
+				<IntervalMax type="Float">1</IntervalMax>
+				<SpawnMulMin type="Float">0</SpawnMulMin>
+				<SpawnMulMax type="Float">1</SpawnMulMax>
+				<InheritVisibility type="Bool">true</InheritVisibility>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>80554443-4427-5081-C184-228796364B27</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear|anim_move|controller_ship_ufo_enemy16|timer_bomb_proto2|timer_bomb_bunch_spark2</Name>
+			<Lox>bg_effect</Lox>
+			<Parent>EA5F015F-4D67-60CB-3BA4-FFBED49DBD1A</Parent>
+			<ParentJoint>tip</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/effects</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">0 0 -1.570796 0</Rotation>
+				<Odx type="String">timer_bomb_bunch_spark</Odx>
+				<Animation type="String">play</Animation>
+				<TriggerType type="Enum">0</TriggerType>
+				<Delay type="Float">0</Delay>
+				<StopAnimation type="String">stop</StopAnimation>
+				<StopTrigger type="Link">935343CC-409F-752C-5ED1-B3B62DDB2135</StopTrigger>
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<IsOnce type="Bool">false</IsOnce>
+				<ColorMul type="Vector3">1 1 1</ColorMul>
+				<AlphaMul type="Float">1</AlphaMul>
+				<SpawnMul type="Float">1</SpawnMul>
+				<TimeMul type="Float">1</TimeMul>
+				<RepeatType type="Enum">0</RepeatType>
+				<IntervalMin type="Float">0</IntervalMin>
+				<IntervalMax type="Float">1</IntervalMax>
+				<SpawnMulMin type="Float">0</SpawnMulMin>
+				<SpawnMulMax type="Float">1</SpawnMulMax>
+				<InheritVisibility type="Bool">true</InheritVisibility>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4BD46BD7-4786-CD10-C61D-ACB337599739</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear|anim_move|anim_explosion</Name>
+			<Lox>joint</Lox>
+			<Parent>86F4B2AC-40AA-F79D-9233-0C824C2D5F59</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 -100 0.0</Position>
+				<StartTrigger type="Link">935343CC-409F-752C-5ED1-B3B62DDB2135</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9D047C50-4C7B-6116-4A46-19AAA9AFDA1E</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear|anim_move|anim_explosion|death_collision2</Name>
+			<Lox>death_collision</Lox>
+			<Parent>4BD46BD7-4786-CD10-C61D-ACB337599739</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1 10 15</Scale>
+				<HasGiMesh type="Bool">false</HasGiMesh>
+				<Target type="Enum">3</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<ActivationType type="Enum">0</ActivationType>
+				<Activated type="Bool">true</Activated>
+				<DeathType type="Enum">0</DeathType>
+				<DelayTime type="Float">0</DelayTime>
+				<CreateRigidBody type="Bool">false</CreateRigidBody>
+				<DeathFallWithCollision type="Bool">false</DeathFallWithCollision>
+				<KillPlayer type="Bool">false</KillPlayer>
+				<KillEnemy type="Bool">true</KillEnemy>
+				<KillBot type="Bool">false</KillBot>
+				<KillWildLife type="Bool">false</KillWildLife>
+				<KillPhysicalObject type="Bool">false</KillPhysicalObject>
+				<KillControllerShip type="Bool">false</KillControllerShip>
+				<KillFluid type="Bool">true</KillFluid>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>77CF4AFF-418B-7FBD-6F2A-7E9CD69066B2</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear|anim_move|timer_bomb_bunch_explosion</Name>
+			<Lox>bg_effect</Lox>
+			<Parent>86F4B2AC-40AA-F79D-9233-0C824C2D5F59</Parent>
+			<Attributes>
+				<OdxDir>prein/effects</OdxDir>
+				<Position type="Vector3">0.4 0.5 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<Odx type="String">timer_bomb_bunch_explosion</Odx>
+				<Animation type="String">play</Animation>
+				<Trigger type="Link">935343CC-409F-752C-5ED1-B3B62DDB2135</Trigger>
+				<TriggerType type="Enum">0</TriggerType>
+				<Delay type="Float">0</Delay>
+				<StopAnimation type="String" />
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<IsOnce type="Bool">false</IsOnce>
+				<ColorMul type="Vector3">1 1 1</ColorMul>
+				<AlphaMul type="Float">1</AlphaMul>
+				<SpawnMul type="Float">1</SpawnMul>
+				<TimeMul type="Float">1</TimeMul>
+				<RepeatType type="Enum">0</RepeatType>
+				<IntervalMin type="Float">0</IntervalMin>
+				<IntervalMax type="Float">1</IntervalMax>
+				<SpawnMulMin type="Float">0</SpawnMulMin>
+				<SpawnMulMax type="Float">1</SpawnMulMax>
+				<InheritVisibility type="Bool">true</InheritVisibility>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>59B87676-4D76-9CFD-304A-48BE8391062C</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear|finish_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>276D1978-492D-BA8E-0DC9-7A8D58F47AB2</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -7 20</Position>
+				<Target type="Enum">5</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<Targets type="Link">86F4B2AC-40AA-F79D-9233-0C824C2D5F59</Targets>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F7BE14DF-4B04-301E-7D13-3DACB3B06EEE</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_5_dynamite|anim_appear|delay_trigger_death</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>276D1978-492D-BA8E-0DC9-7A8D58F47AB2</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">935343CC-409F-752C-5ED1-B3B62DDB2135,59B87676-4D76-9CFD-304A-48BE8391062C</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C2BEF3CE-46EC-50E1-F6C1-C8A3612AA941</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_6</Name>
+			<Lox>joint</Lox>
+			<Parent>9FD71104-4D6D-7BE1-C2A3-E7B97A3CEA03</Parent>
+			<Attributes>
+				<Position type="Vector3">1.05 -0.0 -0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0A92E510-4D5B-A198-E153-0D941BD611BC</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_6|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>C2BEF3CE-46EC-50E1-F6C1-C8A3612AA941</Parent>
+			<Attributes>
+				<Position type="Vector3">0 8 -5.5</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">0.3</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0AD38FCD-43E9-F202-EB61-D79E7ECBAD17</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_6|anim_appear|anim_move</Name>
+			<Lox>joint</Lox>
+			<Parent>0A92E510-4D5B-A198-E153-0D941BD611BC</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<Delay type="Float">0.3</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>921E832C-4D83-CA8B-EC71-83BFB98845F2</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_6|anim_appear|anim_move|controller_ship_ufo_enemy</Name>
+			<Lox>controller_ship_ufo_enemy</Lox>
+			<Parent>0AD38FCD-43E9-F202-EB61-D79E7ECBAD17</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<OdxVariation type="Enum">~pink</OdxVariation>
+				<Odx type="String">enemy_final_boss_minion~~pink</Odx>
+				<BrokenOdx type="String">enemy_final_boss_minion_broken</BrokenOdx>
+				<BehaviorType type="Enum">0</BehaviorType>
+				<LookAtHero type="Bool">true</LookAtHero>
+				<LookAtOmega type="Float">-1</LookAtOmega>
+				<AppearTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</AppearTrigger>
+				<AppearDelay type="Float">0.3</AppearDelay>
+				<UseAppearEffect type="Bool">false</UseAppearEffect>
+				<AppearAnim type="String">move01</AppearAnim>
+				<AppearType type="Enum">1</AppearType>
+				<AppearJoint type="Link">0A92E510-4D5B-A198-E153-0D941BD611BC</AppearJoint>
+				<KeepAppearStateOnDamage type="Bool">true</KeepAppearStateOnDamage>
+				<IdleAnim type="String">move01</IdleAnim>
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<IdleAnimSpeed type="Float">1</IdleAnimSpeed>
+				<HitAnim type="String">death01</HitAnim>
+				<DamageAnim type="String">death02</DamageAnim>
+				<HitPoints type="Int">8</HitPoints>
+				<EnableDamageImpactFly type="Bool">true</EnableDamageImpactFly>
+				<InsideEnemyOdx type="String" />
+				<InsideEnemyBrokenOdx type="String" />
+				<InsideEnemyAnim type="String" />
+				<JointMaskAnimation1 type="String" />
+				<JointMaskAnimation2 type="String" />
+				<IsAttackableDuringChase type="Bool">false</IsAttackableDuringChase>
+				<NumCoins type="Int">-1</NumCoins>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8B25D392-4D47-507F-B42A-F8AA24298B4D</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_6|anim_appear|anim_move|controller_ship_ufo_enemy|joint_driver</Name>
+			<Lox>joint</Lox>
+			<Parent>921E832C-4D83-CA8B-EC71-83BFB98845F2</Parent>
+			<ParentJoint>loc_pilot</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.17 0</Position>
+				<Scale type="Vector3">2.5 2.5 2.5</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F732A6A1-4F2A-24E4-DDB0-F49F7EF8C8B5</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_6|anim_appear|finish_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>0A92E510-4D5B-A198-E153-0D941BD611BC</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -7 20</Position>
+				<Target type="Enum">5</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<Targets type="Link">0AD38FCD-43E9-F202-EB61-D79E7ECBAD17</Targets>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>90054570-4740-2C3C-717E-958983FAC537</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_6|anim_appear|delay_trigger_death</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>0A92E510-4D5B-A198-E153-0D941BD611BC</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">921E832C-4D83-CA8B-EC71-83BFB98845F2,F732A6A1-4F2A-24E4-DDB0-F49F7EF8C8B5</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F95A96E0-4748-2E2F-4BA0-DF9821C6800B</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_7</Name>
+			<Lox>joint</Lox>
+			<Parent>9FD71104-4D6D-7BE1-C2A3-E7B97A3CEA03</Parent>
+			<Attributes>
+				<Position type="Vector3">2 -0.0 -0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6C765115-46D5-26F2-BEF0-5184A542010F</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_7|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>F95A96E0-4748-2E2F-4BA0-DF9821C6800B</Parent>
+			<Attributes>
+				<Position type="Vector3">0 8 -5.5</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">0.6</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7A2629A7-44AA-6746-10DA-9DAD0B313BC0</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_7|anim_appear|anim_move</Name>
+			<Lox>joint</Lox>
+			<Parent>6C765115-46D5-26F2-BEF0-5184A542010F</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<Delay type="Float">0.6</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7D58506A-4359-3A94-3A35-89A3FA4EE1FC</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_7|anim_appear|anim_move|controller_ship_ufo_enemy</Name>
+			<Lox>controller_ship_ufo_enemy</Lox>
+			<Parent>7A2629A7-44AA-6746-10DA-9DAD0B313BC0</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<OdxVariation type="Enum">~pink</OdxVariation>
+				<Odx type="String">enemy_final_boss_minion~~pink</Odx>
+				<BrokenOdx type="String">enemy_final_boss_minion_broken</BrokenOdx>
+				<BehaviorType type="Enum">0</BehaviorType>
+				<LookAtHero type="Bool">true</LookAtHero>
+				<LookAtOmega type="Float">-1</LookAtOmega>
+				<AppearTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</AppearTrigger>
+				<AppearDelay type="Float">0.6</AppearDelay>
+				<UseAppearEffect type="Bool">false</UseAppearEffect>
+				<AppearAnim type="String">move01</AppearAnim>
+				<AppearType type="Enum">1</AppearType>
+				<AppearJoint type="Link">6C765115-46D5-26F2-BEF0-5184A542010F</AppearJoint>
+				<KeepAppearStateOnDamage type="Bool">true</KeepAppearStateOnDamage>
+				<IdleAnim type="String">move01</IdleAnim>
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<IdleAnimSpeed type="Float">1</IdleAnimSpeed>
+				<HitAnim type="String">death01</HitAnim>
+				<DamageAnim type="String">death02</DamageAnim>
+				<HitPoints type="Int">8</HitPoints>
+				<EnableDamageImpactFly type="Bool">true</EnableDamageImpactFly>
+				<InsideEnemyOdx type="String" />
+				<InsideEnemyBrokenOdx type="String" />
+				<InsideEnemyAnim type="String" />
+				<JointMaskAnimation1 type="String" />
+				<JointMaskAnimation2 type="String" />
+				<IsAttackableDuringChase type="Bool">false</IsAttackableDuringChase>
+				<NumCoins type="Int">-1</NumCoins>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A24D8224-4EE8-1B4D-27E2-3EACDC996711</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_7|anim_appear|anim_move|controller_ship_ufo_enemy|joint_driver</Name>
+			<Lox>joint</Lox>
+			<Parent>7D58506A-4359-3A94-3A35-89A3FA4EE1FC</Parent>
+			<ParentJoint>loc_pilot</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.17 0</Position>
+				<Scale type="Vector3">1.8 1.8 1.8</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AA4574A0-4864-821D-D36F-F497DCCC271E</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_7|anim_appear|finish_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>6C765115-46D5-26F2-BEF0-5184A542010F</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -7 20</Position>
+				<Target type="Enum">5</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<Targets type="Link">7A2629A7-44AA-6746-10DA-9DAD0B313BC0</Targets>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1F0B9FDE-401E-6F5E-D3FF-FABBA11859F3</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_7|anim_appear|delay_trigger_death</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>6C765115-46D5-26F2-BEF0-5184A542010F</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">7D58506A-4359-3A94-3A35-89A3FA4EE1FC,AA4574A0-4864-821D-D36F-F497DCCC271E</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E60D852D-474D-0EAD-E4F8-E7BF44052B6A</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_8</Name>
+			<Lox>joint</Lox>
+			<Parent>9FD71104-4D6D-7BE1-C2A3-E7B97A3CEA03</Parent>
+			<Attributes>
+				<Position type="Vector3">3 -0.0 -0.0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6AB39DB0-4C19-940D-A23C-19BC630C4078</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_8|anim_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>E60D852D-474D-0EAD-E4F8-E7BF44052B6A</Parent>
+			<Attributes>
+				<Position type="Vector3">0 8 -5.5</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">0.9</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1A6B31A4-40E2-F28D-5ED4-919A457503F1</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_8|anim_appear|anim_move</Name>
+			<Lox>joint</Lox>
+			<Parent>6AB39DB0-4C19-940D-A23C-19BC630C4078</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</StartTrigger>
+				<Delay type="Float">0.9</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D30811A2-435E-B5D1-1432-539E3FAC7346</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_8|anim_appear|anim_move|controller_ship_ufo_enemy</Name>
+			<Lox>controller_ship_ufo_enemy</Lox>
+			<Parent>1A6B31A4-40E2-F28D-5ED4-919A457503F1</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<OdxVariation type="Enum">~pink</OdxVariation>
+				<Odx type="String">enemy_final_boss_minion~~pink</Odx>
+				<BrokenOdx type="String">enemy_final_boss_minion_broken</BrokenOdx>
+				<BehaviorType type="Enum">0</BehaviorType>
+				<LookAtHero type="Bool">true</LookAtHero>
+				<LookAtOmega type="Float">-1</LookAtOmega>
+				<AppearTrigger type="Link">D1A04973-40DB-6462-E25E-43895EB85D38</AppearTrigger>
+				<AppearDelay type="Float">0.9</AppearDelay>
+				<UseAppearEffect type="Bool">false</UseAppearEffect>
+				<AppearAnim type="String">move01</AppearAnim>
+				<AppearType type="Enum">1</AppearType>
+				<AppearJoint type="Link">6AB39DB0-4C19-940D-A23C-19BC630C4078</AppearJoint>
+				<KeepAppearStateOnDamage type="Bool">true</KeepAppearStateOnDamage>
+				<IdleAnim type="String">move01</IdleAnim>
+				<IdleAnimStartTime type="Float">0</IdleAnimStartTime>
+				<IdleAnimSpeed type="Float">1</IdleAnimSpeed>
+				<HitAnim type="String" />
+				<DamageAnim type="String" />
+				<HitPoints type="Int">8</HitPoints>
+				<EnableDamageImpactFly type="Bool">true</EnableDamageImpactFly>
+				<InsideEnemyOdx type="String" />
+				<InsideEnemyBrokenOdx type="String" />
+				<InsideEnemyAnim type="String" />
+				<JointMaskAnimation1 type="String" />
+				<JointMaskAnimation2 type="String" />
+				<IsAttackableDuringChase type="Bool">false</IsAttackableDuringChase>
+				<NumCoins type="Int">-1</NumCoins>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0E3C08D7-4BA7-0E98-43BA-9592D6464C81</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_8|anim_appear|anim_move|controller_ship_ufo_enemy|joint_driver</Name>
+			<Lox>joint</Lox>
+			<Parent>D30811A2-435E-B5D1-1432-539E3FAC7346</Parent>
+			<ParentJoint>loc_pilot</ParentJoint>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.17 0</Position>
+				<Scale type="Vector3">2.5 2.5 2.5</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>75E12A64-4BC5-B663-11FC-F78613B71534</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_8|anim_appear|finish_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>6AB39DB0-4C19-940D-A23C-19BC630C4078</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -7 20</Position>
+				<Target type="Enum">5</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<Targets type="Link">1A6B31A4-40E2-F28D-5ED4-919A457503F1</Targets>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D685C81F-400A-191D-E8B0-66A19B1FCC78</Uuid>
+			<Name>|level_ps1|sublevel_locator|level_dynamite4|follow_joint|sublevel_locator_dynamite4|offset_z|enemy_ufo_8|anim_appear|delay_trigger_death</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>6AB39DB0-4C19-940D-A23C-19BC630C4078</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">D30811A2-435E-B5D1-1432-539E3FAC7346,75E12A64-4BC5-B663-11FC-F78613B71534</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/enemy_final_boss_minion</Odx>
+		<Odx>prein/characters/odx/enemy_final_boss_minion_broken</Odx>
+		<Odx>prein/characters/odx/enemy_final_boss_minion~~pink</Odx>
+		<Odx>prein/common/odx/timer_bomb_proto~~~1v</Odx>
+		<Odx>prein/effects/odx/timer_bomb_bunch_explosion</Odx>
+		<Odx>prein/effects/odx/timer_bomb_bunch_smoke</Odx>
+		<Odx>prein/effects/odx/timer_bomb_bunch_spark</Odx>
+		<Lox>attachment_object</Lox>
+		<Lox>bg_effect</Lox>
+		<Lox>controller_ship_ufo_enemy</Lox>
+		<Lox>death_collision</Lox>
+		<Lox>delay_trigger</Lox>
+		<Lox>joint</Lox>
+		<Lox>trigger</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>enemy_final_boss_minion_broken:death01</OdxAnim>
+		<OdxAnim>enemy_final_boss_minion_broken:death02</OdxAnim>
+		<OdxAnim>enemy_final_boss_minion_broken:move01</OdxAnim>
+		<OdxAnim>enemy_final_boss_minion_broken:move_bomb</OdxAnim>
+		<OdxAnim>timer_bomb_bunch_explosion:play</OdxAnim>
+		<OdxAnim>timer_bomb_bunch_smoke:play</OdxAnim>
+		<OdxAnim>timer_bomb_bunch_smoke:stop</OdxAnim>
+		<OdxAnim>timer_bomb_bunch_spark:play</OdxAnim>
+		<OdxAnim>timer_bomb_bunch_spark:stop</OdxAnim>
+	</References>
+</Level>

@@ -1,0 +1,157 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>CB79EC7B-4502-6BB6-2B94-A3B176858150</Uuid>
+			<Name>|level|sublevel_locator_outside|level_bighand|contents|gameplay|powerup_bighand_set|sublevel_locator_hover_trace|delay_trigger_disappear</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>9717FD64-461C-8DC5-11D0-DB8B51106BE5</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">990D1D17-4242-DE2E-5381-D4ACF1FD6DF3</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">2</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5DEB0E08-4C5E-168B-9108-E78B3B2511B2</Uuid>
+			<Name>|level|sublevel_locator_outside|level_bighand|contents|gameplay|powerup_bighand_set|sublevel_locator_hover_trace|delay_trigger_suspend</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>9717FD64-461C-8DC5-11D0-DB8B51106BE5</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">CB79EC7B-4502-6BB6-2B94-A3B176858150</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0.25</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>632FBA5D-4BFD-401E-14E3-6B8EDC8F4FF8</Uuid>
+			<Name>|level|sublevel_locator_outside|level_bighand|contents|gameplay|powerup_bighand_set|sublevel_locator_hover_trace|anim_disappear</Name>
+			<Lox>joint</Lox>
+			<Parent>9717FD64-461C-8DC5-11D0-DB8B51106BE5</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.2 -0.0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">CB79EC7B-4502-6BB6-2B94-A3B176858150</StartTrigger>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5BAFD356-4B5E-EBC4-E755-0E9A654A1A19</Uuid>
+			<Name>|level|sublevel_locator_outside|level_bighand|contents|gameplay|powerup_bighand_set|sublevel_locator_hover_trace|anim_disappear|hover_trace_trigger</Name>
+			<Lox>trigger</Lox>
+			<Parent>632FBA5D-4BFD-401E-14E3-6B8EDC8F4FF8</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.2 0</Position>
+				<Scale type="Vector3">2.5 1.0 2.5</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">2</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>990D1D17-4242-DE2E-5381-D4ACF1FD6DF3</Uuid>
+			<Name>|level|sublevel_locator_outside|level_bighand|contents|gameplay|powerup_bighand_set|sublevel_locator_hover_trace|anim_disappear|hover_trace_switch4</Name>
+			<Lox>hover_trace_switch2</Lox>
+			<Parent>632FBA5D-4BFD-401E-14E3-6B8EDC8F4FF8</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.0 -0.475 -0.0</Position>
+				<Scale type="Vector3">1.5 1.5 1.5</Scale>
+				<Odx type="String">hover_trace_switch_circle_art</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<Activate type="Link">5BAFD356-4B5E-EBC4-E755-0E9A654A1A19</Activate>
+				<LimitDuration type="Float">-1</LimitDuration>
+				<HeroBlockDurationWhenUnlock type="Float">1</HeroBlockDurationWhenUnlock>
+				<PartsOdx type="String">hover_trace_switch_circle_parts_art</PartsOdx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DDF139B7-47F7-8B14-9654-2A9C6F882D92</Uuid>
+			<Name>|level|sublevel_locator_outside|level_bighand|contents|gameplay|powerup_bighand_set|sublevel_locator_hover_trace|platformer_camera_3d_hover_trace</Name>
+			<Lox>platformer_camera_3d</Lox>
+			<Parent>9717FD64-461C-8DC5-11D0-DB8B51106BE5</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.145 -0.0</Position>
+				<Scale type="Vector3">2.5 1 2.5</Scale>
+				<Shape type="Enum">2</Shape>
+				<Target type="Enum">0</Target>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<TargetType type="Enum">0</TargetType>
+				<DeactivateTrigger type="Link">990D1D17-4242-DE2E-5381-D4ACF1FD6DF3</DeactivateTrigger>
+				<Activated type="Bool">true</Activated>
+				<Priority type="Int">2</Priority>
+				<DeactivateIfActivateTriggerIsNotTriggering type="Bool">false</DeactivateIfActivateTriggerIsNotTriggering>
+				<TransitionFilter type="Float">0.98</TransitionFilter>
+				<NearClip type="Float">-1</NearClip>
+				<FarClip type="Float">-1</FarClip>
+				<FovNear type="Float">60</FovNear>
+				<FovFar type="Float">50</FovFar>
+				<OffsetNear type="Vector3">0 0.28 0</OffsetNear>
+				<OffsetFar type="Vector3">0 0.5 0</OffsetFar>
+				<RadiusNear type="Float">0.4</RadiusNear>
+				<RadiusFar type="Float">1.8</RadiusFar>
+				<RadiusExtraMax type="Float">1</RadiusExtraMax>
+				<PitchMin type="Float">-40</PitchMin>
+				<PitchMax type="Float">80</PitchMax>
+				<TargetPitch type="Bool">true</TargetPitch>
+				<TargetPitchAngle type="Float">35</TargetPitchAngle>
+				<TargetPitchDuration type="Float">2</TargetPitchDuration>
+				<YawSpeed type="Float">90</YawSpeed>
+				<PitchSpeed type="Float">80</PitchSpeed>
+				<PositionFilterXZ type="Float">0.85</PositionFilterXZ>
+				<PositionFilterY type="Float">0.95</PositionFilterY>
+				<RotationFilter type="Float">0.86</RotationFilter>
+				<RotationByMove type="Bool">false</RotationByMove>
+				<RotationSpeedByMove type="Float">60</RotationSpeedByMove>
+				<RotationFilterByMove type="Float">0.8</RotationFilterByMove>
+				<DistanceControlType type="Enum">0</DistanceControlType>
+				<TargetPitchType type="Enum">1</TargetPitchType>
+				<TargetDirectionDuration type="Float">1</TargetDirectionDuration>
+				<TargetDirectionType type="Enum">0</TargetDirectionType>
+				<TargetPositionDuration type="Float">1</TargetPositionDuration>
+				<IsTargetPositionBlendCancelable type="Bool">false</IsTargetPositionBlendCancelable>
+				<YawLimit type="Bool">true</YawLimit>
+				<YawLimitMin type="Float">0</YawLimitMin>
+				<YawLimitMax type="Float">0</YawLimitMax>
+				<YawRange type="Float">360</YawRange>
+				<YawLimitCancelable type="Bool">false</YawLimitCancelable>
+				<YawLimitRestartTrigger type="Enum">0</YawLimitRestartTrigger>
+				<YawLimitRestartDelay type="Float">1</YawLimitRestartDelay>
+				<PitchLimit type="Bool">false</PitchLimit>
+				<Is2D type="Bool">false</Is2D>
+				<Duration2D type="Float">2</Duration2D>
+				<IsSlider type="Bool">false</IsSlider>
+				<RotateByPlatform type="Bool">false</RotateByPlatform>
+				<RotateByObject type="Bool">false</RotateByObject>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/common/odx/hover_trace_switch_circle_art</Odx>
+		<Odx>prein/common/odx/hover_trace_switch_circle_parts_art</Odx>
+		<Lox>delay_trigger</Lox>
+		<Lox>hover_trace_switch2</Lox>
+		<Lox>joint</Lox>
+		<Lox>platformer_camera_3d</Lox>
+		<Lox>trigger</Lox>
+	</Resources>
+	<References />
+</Level>

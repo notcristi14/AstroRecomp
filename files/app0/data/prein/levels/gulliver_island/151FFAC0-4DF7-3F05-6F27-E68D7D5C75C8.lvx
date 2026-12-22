@@ -1,0 +1,882 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>0E2F176A-4E36-59FF-074D-1AAF5C90B5CB</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|wildlife_otter_during_rain</Name>
+			<Lox>joint</Lox>
+			<Parent>151FFAC0-4DF7-3F05-6F27-E68D7D5C75C8</Parent>
+			<Attributes>
+				<Position type="Vector3">-4.631094 -0.439287 1.40374</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>07B354A9-4CF4-CD8B-036D-F7BB826694C4</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|wildlife_otter_during_rain|wildlife_otter</Name>
+			<Lox>wildlife_basic</Lox>
+			<Parent>0E2F176A-4E36-59FF-074D-1AAF5C90B5CB</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.511325 0.172021 0.0</Position>
+				<Rotation type="Quat">0 -1.500685 0 0</Rotation>
+				<Scale type="Vector3">0.4 0.4 0.4</Scale>
+				<OdxVariation type="Enum">~04v</OdxVariation>
+				<Odx type="String">wildlife_otter~~04v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<WayPoints cmp="wildlife_waypoints" type="Component">
+					<WayPointDistance type="Float">3</WayPointDistance>
+					<UseInitialPosition type="Bool">true</UseInitialPosition>
+				</WayPoints>
+				<Move cmp="wildlife_move" type="Component">
+					<CheckInvisibleCollision type="Bool">true</CheckInvisibleCollision>
+					<CheckEdge type="Bool">true</CheckEdge>
+					<DirRotFilter type="Float">-1</DirRotFilter>
+					<LandMaxSpeedY type="Float">-1</LandMaxSpeedY>
+					<LandTiltAngle type="Float">-1</LandTiltAngle>
+					<WaterFloatingOffsetY type="Float">0</WaterFloatingOffsetY>
+					<Type type="Enum">0</Type>
+				</Move>
+				<LookAt cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAt>
+				<Damage cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</Damage>
+				<Pair cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</Pair>
+				<Spawn cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</Spawn>
+				<AnimationIdle1 type="String">idle</AnimationIdle1>
+				<AnimationIdle2 type="String">idle_look_around</AnimationIdle2>
+				<AnimationIdle3 type="String">idle_scratch</AnimationIdle3>
+				<AnimationMove1 type="String">move</AnimationMove1>
+				<AnimationMove2 type="String" />
+				<AnimationMove3 type="String" />
+				<AnimationMoveStart type="String" />
+				<AnimationMoveStop type="String" />
+				<AnimationRunaway type="String" />
+				<AnimationTurn180Left type="String" />
+				<AnimationTurn180Right type="String" />
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationSleep type="String" />
+				<AnimationWake type="String" />
+				<IdleDuration type="Float">-1</IdleDuration>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Speed type="Float">1</Speed>
+				<RunAwaySpeed type="Float">1.5</RunAwaySpeed>
+				<RunAwayDistance type="Float">1</RunAwayDistance>
+				<RunAwayDuration type="Float">0.5</RunAwayDuration>
+				<RunAwayType type="Enum">0</RunAwayType>
+				<RunAwayDuringMini type="Bool">false</RunAwayDuringMini>
+				<IdleType type="Enum">1</IdleType>
+				<EndDistance type="Float">-1</EndDistance>
+				<DoNotMoveWhenAttacked type="Bool">false</DoNotMoveWhenAttacked>
+				<MoveRateWhenAttacked type="Float">1</MoveRateWhenAttacked>
+				<ContinuousMovingOnWaypoint type="Bool">false</ContinuousMovingOnWaypoint>
+				<WaterEffect type="Bool">false</WaterEffect>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>CEB1804F-4F02-418A-A119-14B618EF5E64</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|wildlife_otter_during_rain|wildlife_otter1</Name>
+			<Lox>wildlife_basic</Lox>
+			<Parent>0E2F176A-4E36-59FF-074D-1AAF5C90B5CB</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.213731 0.187179 -0.020899</Position>
+				<Rotation type="Quat">0 -1.500685 0 0</Rotation>
+				<Scale type="Vector3">0.25 0.25 0.25</Scale>
+				<OdxVariation type="Enum">~04v</OdxVariation>
+				<Odx type="String">wildlife_otter~~04v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<WayPoints cmp="wildlife_waypoints" type="Component">
+					<WayPointDistance type="Float">3</WayPointDistance>
+					<UseInitialPosition type="Bool">true</UseInitialPosition>
+				</WayPoints>
+				<Move cmp="wildlife_move" type="Component">
+					<CheckInvisibleCollision type="Bool">true</CheckInvisibleCollision>
+					<CheckEdge type="Bool">true</CheckEdge>
+					<DirRotFilter type="Float">-1</DirRotFilter>
+					<LandMaxSpeedY type="Float">-1</LandMaxSpeedY>
+					<LandTiltAngle type="Float">-1</LandTiltAngle>
+					<WaterFloatingOffsetY type="Float">0</WaterFloatingOffsetY>
+					<Type type="Enum">0</Type>
+				</Move>
+				<LookAt cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAt>
+				<Damage cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</Damage>
+				<Pair cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</Pair>
+				<Spawn cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</Spawn>
+				<AnimationIdle1 type="String">idle</AnimationIdle1>
+				<AnimationIdle2 type="String">idle_look_around</AnimationIdle2>
+				<AnimationIdle3 type="String">idle_scratch</AnimationIdle3>
+				<AnimationMove1 type="String">move</AnimationMove1>
+				<AnimationMove2 type="String" />
+				<AnimationMove3 type="String" />
+				<AnimationMoveStart type="String" />
+				<AnimationMoveStop type="String" />
+				<AnimationRunaway type="String" />
+				<AnimationTurn180Left type="String" />
+				<AnimationTurn180Right type="String" />
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationSleep type="String" />
+				<AnimationWake type="String" />
+				<IdleDuration type="Float">-1</IdleDuration>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Speed type="Float">1</Speed>
+				<RunAwaySpeed type="Float">1.5</RunAwaySpeed>
+				<RunAwayDistance type="Float">1</RunAwayDistance>
+				<RunAwayDuration type="Float">0.5</RunAwayDuration>
+				<RunAwayType type="Enum">0</RunAwayType>
+				<RunAwayDuringMini type="Bool">false</RunAwayDuringMini>
+				<IdleType type="Enum">1</IdleType>
+				<EndDistance type="Float">-1</EndDistance>
+				<DoNotMoveWhenAttacked type="Bool">false</DoNotMoveWhenAttacked>
+				<MoveRateWhenAttacked type="Float">1</MoveRateWhenAttacked>
+				<ContinuousMovingOnWaypoint type="Bool">false</ContinuousMovingOnWaypoint>
+				<WaterEffect type="Bool">false</WaterEffect>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6B4259F0-4148-F391-0E4C-89B9058BA426</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|wildlife_otter_during_rain|wildlife_otter2</Name>
+			<Lox>wildlife_basic</Lox>
+			<Parent>0E2F176A-4E36-59FF-074D-1AAF5C90B5CB</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.300906 0.179121 0.193919</Position>
+				<Rotation type="Quat">0 -1.500685 0 0</Rotation>
+				<Scale type="Vector3">0.25 0.25 0.25</Scale>
+				<OdxVariation type="Enum">~04v</OdxVariation>
+				<Odx type="String">wildlife_otter~~04v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<WayPoints cmp="wildlife_waypoints" type="Component">
+					<WayPointDistance type="Float">3</WayPointDistance>
+					<UseInitialPosition type="Bool">true</UseInitialPosition>
+				</WayPoints>
+				<Move cmp="wildlife_move" type="Component">
+					<CheckInvisibleCollision type="Bool">true</CheckInvisibleCollision>
+					<CheckEdge type="Bool">true</CheckEdge>
+					<DirRotFilter type="Float">-1</DirRotFilter>
+					<LandMaxSpeedY type="Float">-1</LandMaxSpeedY>
+					<LandTiltAngle type="Float">-1</LandTiltAngle>
+					<WaterFloatingOffsetY type="Float">0</WaterFloatingOffsetY>
+					<Type type="Enum">0</Type>
+				</Move>
+				<LookAt cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAt>
+				<Damage cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</Damage>
+				<Pair cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</Pair>
+				<Spawn cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</Spawn>
+				<AnimationIdle1 type="String">idle</AnimationIdle1>
+				<AnimationIdle2 type="String">idle_look_around</AnimationIdle2>
+				<AnimationIdle3 type="String">idle_scratch</AnimationIdle3>
+				<AnimationMove1 type="String">move</AnimationMove1>
+				<AnimationMove2 type="String" />
+				<AnimationMove3 type="String" />
+				<AnimationMoveStart type="String" />
+				<AnimationMoveStop type="String" />
+				<AnimationRunaway type="String" />
+				<AnimationTurn180Left type="String" />
+				<AnimationTurn180Right type="String" />
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationSleep type="String" />
+				<AnimationWake type="String" />
+				<IdleDuration type="Float">-1</IdleDuration>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Speed type="Float">1</Speed>
+				<RunAwaySpeed type="Float">1.5</RunAwaySpeed>
+				<RunAwayDistance type="Float">1</RunAwayDistance>
+				<RunAwayDuration type="Float">0.5</RunAwayDuration>
+				<RunAwayType type="Enum">0</RunAwayType>
+				<RunAwayDuringMini type="Bool">false</RunAwayDuringMini>
+				<IdleType type="Enum">1</IdleType>
+				<EndDistance type="Float">-1</EndDistance>
+				<DoNotMoveWhenAttacked type="Bool">false</DoNotMoveWhenAttacked>
+				<MoveRateWhenAttacked type="Float">1</MoveRateWhenAttacked>
+				<ContinuousMovingOnWaypoint type="Bool">false</ContinuousMovingOnWaypoint>
+				<WaterEffect type="Bool">false</WaterEffect>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F441812A-405C-D352-CA1C-7B96895E6D46</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|turtle_and_rabbit_rain</Name>
+			<Lox>joint</Lox>
+			<Parent>151FFAC0-4DF7-3F05-6F27-E68D7D5C75C8</Parent>
+			<Attributes>
+				<Position type="Vector3">3.83418 -0.294142 7.820981</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>22E9BE3C-416F-B466-5560-42B56A579712</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|turtle_and_rabbit_rain|rabbit</Name>
+			<Lox>joint</Lox>
+			<Parent>F441812A-405C-D352-CA1C-7B96895E6D46</Parent>
+			<Attributes>
+				<Position type="Vector3">1.226231 0.027719 -1.038595</Position>
+				<Rotation type="Quat">0 1.648707 0 0</Rotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>89055277-4A6D-9EC2-4185-9DA3D17E09F4</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|turtle_and_rabbit_rain|rabbit|wildlife_rabbit</Name>
+			<Lox>wildlife_basic</Lox>
+			<Parent>22E9BE3C-416F-B466-5560-42B56A579712</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.432916 -0.052667 0.653126</Position>
+				<Rotation type="Quat">0 1.81997 0 0</Rotation>
+				<OdxVariation type="Enum">~04v</OdxVariation>
+				<Odx type="String">wildlife_rabbit~~04v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<WayPoints cmp="wildlife_waypoints" type="Component">
+					<WayPointDistance type="Float">3</WayPointDistance>
+					<UseInitialPosition type="Bool">true</UseInitialPosition>
+				</WayPoints>
+				<Move cmp="wildlife_move" type="Component">
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<CheckEdge type="Bool">false</CheckEdge>
+					<DirRotFilter type="Float">-1</DirRotFilter>
+					<LandMaxSpeedY type="Float">-1</LandMaxSpeedY>
+					<LandTiltAngle type="Float">-1</LandTiltAngle>
+					<WaterFloatingOffsetY type="Float">0</WaterFloatingOffsetY>
+					<Type type="Enum">0</Type>
+				</Move>
+				<LookAt cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAt>
+				<Damage cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</Damage>
+				<Pair cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</Pair>
+				<Spawn cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</Spawn>
+				<AnimationIdle1 type="String">idle</AnimationIdle1>
+				<AnimationIdle2 type="String">idle_loop_scratch</AnimationIdle2>
+				<AnimationIdle3 type="String">idle_shaketail</AnimationIdle3>
+				<AnimationMove1 type="String">hop</AnimationMove1>
+				<AnimationMove2 type="String" />
+				<AnimationMove3 type="String" />
+				<AnimationMoveStart type="String" />
+				<AnimationMoveStop type="String" />
+				<AnimationRunaway type="String" />
+				<AnimationTurn180Left type="String">turn180_l</AnimationTurn180Left>
+				<AnimationTurn180Right type="String">turn180_r</AnimationTurn180Right>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationSleep type="String" />
+				<AnimationWake type="String" />
+				<IdleDuration type="Float">-1</IdleDuration>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Speed type="Float">1</Speed>
+				<RunAwaySpeed type="Float">1.5</RunAwaySpeed>
+				<RunAwayDistance type="Float">1</RunAwayDistance>
+				<RunAwayDuration type="Float">0.5</RunAwayDuration>
+				<RunAwayType type="Enum">0</RunAwayType>
+				<RunAwayDuringMini type="Bool">false</RunAwayDuringMini>
+				<IdleType type="Enum">1</IdleType>
+				<EndDistance type="Float">-1</EndDistance>
+				<DoNotMoveWhenAttacked type="Bool">false</DoNotMoveWhenAttacked>
+				<MoveRateWhenAttacked type="Float">1</MoveRateWhenAttacked>
+				<ContinuousMovingOnWaypoint type="Bool">false</ContinuousMovingOnWaypoint>
+				<WaterEffect type="Bool">false</WaterEffect>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>60B4C0D0-4966-ABF2-CC8B-8CA458DB1697</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|turtle_and_rabbit_rain|rabbit|wildlife_rabbit1</Name>
+			<Lox>wildlife_basic</Lox>
+			<Parent>22E9BE3C-416F-B466-5560-42B56A579712</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.556531 -0.032221 0.460574</Position>
+				<Rotation type="Quat">0 0.262872 0 0</Rotation>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<OdxVariation type="Enum">~04v</OdxVariation>
+				<Odx type="String">wildlife_rabbit~~04v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<WayPoints cmp="wildlife_waypoints" type="Component">
+					<WayPointDistance type="Float">3</WayPointDistance>
+					<UseInitialPosition type="Bool">true</UseInitialPosition>
+				</WayPoints>
+				<Move cmp="wildlife_move" type="Component">
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<CheckEdge type="Bool">false</CheckEdge>
+					<DirRotFilter type="Float">-1</DirRotFilter>
+					<LandMaxSpeedY type="Float">-1</LandMaxSpeedY>
+					<LandTiltAngle type="Float">-1</LandTiltAngle>
+					<WaterFloatingOffsetY type="Float">0</WaterFloatingOffsetY>
+					<Type type="Enum">0</Type>
+				</Move>
+				<LookAt cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAt>
+				<Damage cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</Damage>
+				<Pair cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</Pair>
+				<Spawn cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</Spawn>
+				<AnimationIdle1 type="String">idle_loop_seq</AnimationIdle1>
+				<AnimationIdle2 type="String" />
+				<AnimationIdle3 type="String" />
+				<AnimationMove1 type="String">hop</AnimationMove1>
+				<AnimationMove2 type="String" />
+				<AnimationMove3 type="String" />
+				<AnimationMoveStart type="String" />
+				<AnimationMoveStop type="String" />
+				<AnimationRunaway type="String" />
+				<AnimationTurn180Left type="String">turn180_l</AnimationTurn180Left>
+				<AnimationTurn180Right type="String">turn180_r</AnimationTurn180Right>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationSleep type="String" />
+				<AnimationWake type="String" />
+				<IdleDuration type="Float">-1</IdleDuration>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Speed type="Float">1</Speed>
+				<RunAwaySpeed type="Float">1.5</RunAwaySpeed>
+				<RunAwayDistance type="Float">1</RunAwayDistance>
+				<RunAwayDuration type="Float">0.5</RunAwayDuration>
+				<RunAwayType type="Enum">0</RunAwayType>
+				<RunAwayDuringMini type="Bool">false</RunAwayDuringMini>
+				<IdleType type="Enum">1</IdleType>
+				<EndDistance type="Float">-1</EndDistance>
+				<DoNotMoveWhenAttacked type="Bool">false</DoNotMoveWhenAttacked>
+				<MoveRateWhenAttacked type="Float">1</MoveRateWhenAttacked>
+				<ContinuousMovingOnWaypoint type="Bool">false</ContinuousMovingOnWaypoint>
+				<WaterEffect type="Bool">false</WaterEffect>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9C7D7F39-421E-0DE5-4952-B8A1A884BD7A</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|turtle_and_rabbit_rain|rabbit|wildlife_rabbit2</Name>
+			<Lox>wildlife_basic</Lox>
+			<Parent>22E9BE3C-416F-B466-5560-42B56A579712</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.445191 -0.041614 0.527176</Position>
+				<Rotation type="Quat">-0.039592 1.217867 -0.034388 0</Rotation>
+				<Scale type="Vector3">0.7 0.7 0.7</Scale>
+				<OdxVariation type="Enum">~04v</OdxVariation>
+				<Odx type="String">wildlife_rabbit~~04v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<WayPoints cmp="wildlife_waypoints" type="Component">
+					<WayPointDistance type="Float">3</WayPointDistance>
+					<UseInitialPosition type="Bool">true</UseInitialPosition>
+				</WayPoints>
+				<Move cmp="wildlife_move" type="Component">
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<CheckEdge type="Bool">false</CheckEdge>
+					<DirRotFilter type="Float">-1</DirRotFilter>
+					<LandMaxSpeedY type="Float">-1</LandMaxSpeedY>
+					<LandTiltAngle type="Float">-1</LandTiltAngle>
+					<WaterFloatingOffsetY type="Float">0</WaterFloatingOffsetY>
+					<Type type="Enum">0</Type>
+				</Move>
+				<LookAt cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAt>
+				<Damage cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</Damage>
+				<Pair cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</Pair>
+				<Spawn cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</Spawn>
+				<AnimationIdle1 type="String">idle_loop_seq</AnimationIdle1>
+				<AnimationIdle2 type="String" />
+				<AnimationIdle3 type="String" />
+				<AnimationMove1 type="String">hop</AnimationMove1>
+				<AnimationMove2 type="String" />
+				<AnimationMove3 type="String" />
+				<AnimationMoveStart type="String" />
+				<AnimationMoveStop type="String" />
+				<AnimationRunaway type="String" />
+				<AnimationTurn180Left type="String">turn180_l</AnimationTurn180Left>
+				<AnimationTurn180Right type="String">turn180_r</AnimationTurn180Right>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationSleep type="String" />
+				<AnimationWake type="String" />
+				<IdleDuration type="Float">-1</IdleDuration>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Speed type="Float">1</Speed>
+				<RunAwaySpeed type="Float">1.5</RunAwaySpeed>
+				<RunAwayDistance type="Float">1</RunAwayDistance>
+				<RunAwayDuration type="Float">0.5</RunAwayDuration>
+				<RunAwayType type="Enum">0</RunAwayType>
+				<RunAwayDuringMini type="Bool">false</RunAwayDuringMini>
+				<IdleType type="Enum">1</IdleType>
+				<EndDistance type="Float">-1</EndDistance>
+				<DoNotMoveWhenAttacked type="Bool">false</DoNotMoveWhenAttacked>
+				<MoveRateWhenAttacked type="Float">1</MoveRateWhenAttacked>
+				<ContinuousMovingOnWaypoint type="Bool">false</ContinuousMovingOnWaypoint>
+				<WaterEffect type="Bool">false</WaterEffect>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>28B17038-4FCF-DEA7-A245-0983AD307F39</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|turtle_and_rabbit_rain|turtle</Name>
+			<Lox>joint</Lox>
+			<Parent>F441812A-405C-D352-CA1C-7B96895E6D46</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1 1.0 1</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7759CCB4-4826-2A0B-5E2A-E8BEA5D720A9</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|turtle_and_rabbit_rain|turtle|joint22</Name>
+			<Lox>joint</Lox>
+			<Parent>28B17038-4FCF-DEA7-A245-0983AD307F39</Parent>
+			<Attributes>
+				<Position type="Vector3">0.526308 -0.06717 0.567013</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F4D50A8C-4BD5-4585-86E5-49A96D0490CD</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|turtle_and_rabbit_rain|turtle|joint23</Name>
+			<Lox>joint</Lox>
+			<Parent>28B17038-4FCF-DEA7-A245-0983AD307F39</Parent>
+			<Attributes>
+				<Position type="Vector3">0.101892 -0.049048 0.376426</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8E492BB8-4CE3-2206-F8CD-77BD31B3297D</Uuid>
+			<Name>|level_top|start_beach_area|sublevel_locator_rain|turtle_and_rabbit_rain|turtle|wildlife_lava_turtle_a</Name>
+			<Lox>wildlife_basic</Lox>
+			<Parent>28B17038-4FCF-DEA7-A245-0983AD307F39</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">0 -1.441483 0 0</Rotation>
+				<Scale type="Vector3">0.17 0.17 0.17</Scale>
+				<OdxMaterial type="String">[{"name": "color", "isUsed": true, "replaceTo": "", "color": [0.416, 0.478, 0.271], "emissiveColor": [1.0, 1.0, 1.0]}]</OdxMaterial>
+				<Odx type="String">wildlife_lava_turtle_a</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<WayPoints cmp="wildlife_waypoints" type="Component">
+					<WayPoints type="Link">F4D50A8C-4BD5-4585-86E5-49A96D0490CD,7759CCB4-4826-2A0B-5E2A-E8BEA5D720A9</WayPoints>
+					<WayPointDistance type="Float">3</WayPointDistance>
+					<UseInitialPosition type="Bool">true</UseInitialPosition>
+				</WayPoints>
+				<Move cmp="wildlife_move" type="Component">
+					<CheckInvisibleCollision type="Bool">true</CheckInvisibleCollision>
+					<CheckEdge type="Bool">false</CheckEdge>
+					<DirRotFilter type="Float">-1</DirRotFilter>
+					<LandMaxSpeedY type="Float">-1</LandMaxSpeedY>
+					<LandTiltAngle type="Float">-1</LandTiltAngle>
+					<WaterFloatingOffsetY type="Float">0</WaterFloatingOffsetY>
+					<Type type="Enum">0</Type>
+				</Move>
+				<LookAt cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAt>
+				<Damage cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</Damage>
+				<Pair cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">false</AttackWhenPairTriggered>
+				</Pair>
+				<Spawn cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</Spawn>
+				<AnimationIdle1 type="String">idle</AnimationIdle1>
+				<AnimationIdle2 type="String">idle_look_around</AnimationIdle2>
+				<AnimationIdle3 type="String" />
+				<AnimationMove1 type="String">move</AnimationMove1>
+				<AnimationMove2 type="String" />
+				<AnimationMove3 type="String" />
+				<AnimationMoveStart type="String">move_in</AnimationMoveStart>
+				<AnimationMoveStop type="String">move_out</AnimationMoveStop>
+				<AnimationRunaway type="String" />
+				<AnimationTurn180Left type="String" />
+				<AnimationTurn180Right type="String" />
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationSleep type="String" />
+				<AnimationWake type="String" />
+				<IdleDuration type="Float">-1</IdleDuration>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Speed type="Float">0.2</Speed>
+				<RunAwaySpeed type="Float">0.2</RunAwaySpeed>
+				<RunAwayDistance type="Float">1</RunAwayDistance>
+				<RunAwayDuration type="Float">0.5</RunAwayDuration>
+				<RunAwayType type="Enum">0</RunAwayType>
+				<RunAwayDuringMini type="Bool">false</RunAwayDuringMini>
+				<IdleType type="Enum">0</IdleType>
+				<EndDistance type="Float">-1</EndDistance>
+				<DoNotMoveWhenAttacked type="Bool">false</DoNotMoveWhenAttacked>
+				<MoveRateWhenAttacked type="Float">1</MoveRateWhenAttacked>
+				<ContinuousMovingOnWaypoint type="Bool">false</ContinuousMovingOnWaypoint>
+				<WaterEffect type="Bool">false</WaterEffect>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/wildlife_lava_turtle_a</Odx>
+		<Odx>prein/characters/odx/wildlife_otter~~04v</Odx>
+		<Odx>prein/characters/odx/wildlife_rabbit~~04v</Odx>
+		<Lox>joint</Lox>
+		<Lox>wildlife_basic</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>wildlife_lava_turtle_a:damage</OdxAnim>
+		<OdxAnim>wildlife_lava_turtle_a:idle</OdxAnim>
+		<OdxAnim>wildlife_lava_turtle_a:idle_look_around</OdxAnim>
+		<OdxAnim>wildlife_lava_turtle_a:move</OdxAnim>
+		<OdxAnim>wildlife_lava_turtle_a:move_in</OdxAnim>
+		<OdxAnim>wildlife_lava_turtle_a:move_out</OdxAnim>
+		<OdxAnim>wildlife_otter~~04v:damage</OdxAnim>
+		<OdxAnim>wildlife_otter~~04v:idle</OdxAnim>
+		<OdxAnim>wildlife_otter~~04v:idle_look_around</OdxAnim>
+		<OdxAnim>wildlife_otter~~04v:idle_scratch</OdxAnim>
+		<OdxAnim>wildlife_otter~~04v:move</OdxAnim>
+		<OdxAnim>wildlife_rabbit~~04v:damage</OdxAnim>
+		<OdxAnim>wildlife_rabbit~~04v:hop</OdxAnim>
+		<OdxAnim>wildlife_rabbit~~04v:idle</OdxAnim>
+		<OdxAnim>wildlife_rabbit~~04v:idle_loop_scratch</OdxAnim>
+		<OdxAnim>wildlife_rabbit~~04v:idle_loop_seq</OdxAnim>
+		<OdxAnim>wildlife_rabbit~~04v:idle_shaketail</OdxAnim>
+		<OdxAnim>wildlife_rabbit~~04v:turn180_l</OdxAnim>
+		<OdxAnim>wildlife_rabbit~~04v:turn180_r</OdxAnim>
+	</References>
+</Level>

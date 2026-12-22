@@ -1,0 +1,470 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>0221C461-4158-79AA-28DB-069D23BBBBF2</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event</Name>
+			<Lox>joint</Lox>
+			<Parent>4070D0F2-4C31-CFED-7B65-7394F9BD0615</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B8C97D0A-4F2C-2A96-7E7F-9593F8818FCB</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event|fly_to</Name>
+			<Lox>joint</Lox>
+			<Parent>0221C461-4158-79AA-28DB-069D23BBBBF2</Parent>
+			<Attributes>
+				<Position type="Vector3">5.763572 13.845554 -6.971044</Position>
+				<Rotation type="Quat">0 3.130018 0 0</Rotation>
+				<Scale type="Vector3">0.001018 0.001018 0.001018</Scale>
+				<StartTrigger type="Link">0F114919-41DB-5F8E-9F7B-5596B9A9B507</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BDA02541-40A1-2712-DEAC-EEAF4E2EB3B2</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event|fly_to|fly_rot</Name>
+			<Lox>joint</Lox>
+			<Parent>B8C97D0A-4F2C-2A96-7E7F-9593F8818FCB</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>39B29B17-4C48-4370-49B5-55BD23FDCB53</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event|fly_to|fly_rot|fly_away</Name>
+			<Lox>joint</Lox>
+			<Parent>BDA02541-40A1-2712-DEAC-EEAF4E2EB3B2</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">4A7667D2-4B88-6B9C-C255-05A48AE3753E</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F455562A-4135-5CC9-D6FA-3287A5D6344F</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event|fly_to|fly_rot|fly_away|wildlife_robin_christmas2</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>39B29B17-4C48-4370-49B5-55BD23FDCB53</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.0 -0.02071 0</Position>
+				<Scale type="Vector3">1.220454 1.11038 1.268494</Scale>
+				<OdxVariation type="Enum">~christmas</OdxVariation>
+				<Odx type="String">wildlife_robin_christmas~~christmas</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">idle</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">true</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">0F114919-41DB-5F8E-9F7B-5596B9A9B507</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">fly</AnimationIdle>
+						<AnimationIdleStart type="String">fly_start</AnimationIdleStart>
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+					<Elem>
+						<Trigger type="Link">5CA9EF58-4A35-F1C9-808C-439784C6A608</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">idle_look_around</AnimationIdle>
+						<AnimationIdleStart type="String">landing</AnimationIdleStart>
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+					<Elem>
+						<Trigger type="Link">990D1D17-4242-DE2E-5381-D4ACF1FD6DF3</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">happy_standing_both</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+					<Elem>
+						<Trigger type="Link">4A7667D2-4B88-6B9C-C255-05A48AE3753E</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">fly</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">5</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">true</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5CA9EF58-4A35-F1C9-808C-439784C6A608</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event|delay_trigger</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>0221C461-4158-79AA-28DB-069D23BBBBF2</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.287632 9.345477 -3.995934</Position>
+				<Trigger type="Link">0F114919-41DB-5F8E-9F7B-5596B9A9B507</Trigger>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">2</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0F114919-41DB-5F8E-9F7B-5596B9A9B507</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event|trigger3</Name>
+			<Lox>trigger</Lox>
+			<Parent>0221C461-4158-79AA-28DB-069D23BBBBF2</Parent>
+			<Attributes>
+				<Position type="Vector3">5.607918 11.817056 -9.61794</Position>
+				<Rotation type="Quat">0 0.835527 0 0</Rotation>
+				<Scale type="Vector3">2.8123 1 2.523461</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>CF7F727A-4B10-4420-9AB6-1096D5D89FCC</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event|delay_trigger7</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>0221C461-4158-79AA-28DB-069D23BBBBF2</Parent>
+			<Attributes>
+				<Position type="Vector3">5.840757 11.790037 -8.234796</Position>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">1</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>813946F7-422A-A93A-4AD5-DF8D8AE225A6</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event1</Name>
+			<Lox>joint</Lox>
+			<Parent>4070D0F2-4C31-CFED-7B65-7394F9BD0615</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F52A2FC9-4FC2-71BD-C1A8-EF8BD89B4A40</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event1|fly_to</Name>
+			<Lox>joint</Lox>
+			<Parent>813946F7-422A-A93A-4AD5-DF8D8AE225A6</Parent>
+			<Attributes>
+				<Position type="Vector3">5.987612 13.845554 -6.971044</Position>
+				<Rotation type="Quat">0 3.130018 0 0</Rotation>
+				<Scale type="Vector3">0.001018 0.001018 0.001018</Scale>
+				<StartTrigger type="Link">D071B70B-4461-158E-0038-6696FAAF3A8F</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E13557C0-46EA-3953-B6EB-23BAB507E2F9</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event1|fly_to|fly_rot</Name>
+			<Lox>joint</Lox>
+			<Parent>F52A2FC9-4FC2-71BD-C1A8-EF8BD89B4A40</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F2006653-48D8-6682-A7B7-D49D7FB8AF16</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event1|fly_to|fly_rot|fly_away</Name>
+			<Lox>joint</Lox>
+			<Parent>E13557C0-46EA-3953-B6EB-23BAB507E2F9</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">4A7667D2-4B88-6B9C-C255-05A48AE3753E</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>84EF81F4-40F6-1226-BCD8-3E891F53DD18</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event1|fly_to|fly_rot|fly_away|wildlife_robin_christmas2</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>F2006653-48D8-6682-A7B7-D49D7FB8AF16</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.0 -0.02071 0</Position>
+				<Scale type="Vector3">1.220454 1.11038 1.268494</Scale>
+				<OdxVariation type="Enum">~christmas</OdxVariation>
+				<Odx type="String">wildlife_robin_christmas~~christmas</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">idle</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">true</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">D071B70B-4461-158E-0038-6696FAAF3A8F</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">fly</AnimationIdle>
+						<AnimationIdleStart type="String">fly_start</AnimationIdleStart>
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+					<Elem>
+						<Trigger type="Link">5CA9EF58-4A35-F1C9-808C-439784C6A608</Trigger>
+						<TriggerDelay type="Float">0.2</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">idle_look_around</AnimationIdle>
+						<AnimationIdleStart type="String">landing</AnimationIdleStart>
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+					<Elem>
+						<Trigger type="Link">990D1D17-4242-DE2E-5381-D4ACF1FD6DF3</Trigger>
+						<TriggerDelay type="Float">0.3</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">happy_standing_both</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+					<Elem>
+						<Trigger type="Link">4A7667D2-4B88-6B9C-C255-05A48AE3753E</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">fly</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">5</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">true</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D071B70B-4461-158E-0038-6696FAAF3A8F</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|hover_switch_event1|delay_trigger_unload_wildlife</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>813946F7-422A-A93A-4AD5-DF8D8AE225A6</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.287632 9.345477 -3.995934</Position>
+				<Trigger type="Link">0F114919-41DB-5F8E-9F7B-5596B9A9B507</Trigger>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0.3</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B15C60E9-475C-9E6D-E13C-A395ADC187F0</Uuid>
+			<Name>|level_animation_base|sublevel_locator_robin_event|delay_trigger_sublevel_unload</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>4070D0F2-4C31-CFED-7B65-7394F9BD0615</Parent>
+			<Attributes>
+				<Position type="Vector3">5.840757 11.790037 -8.234796</Position>
+				<Trigger type="Link">4A7667D2-4B88-6B9C-C255-05A48AE3753E</Trigger>
+				<OneShot type="Bool">false</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">3</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/wildlife_robin_christmas~~christmas</Odx>
+		<Lox>delay_trigger</Lox>
+		<Lox>joint</Lox>
+		<Lox>trigger</Lox>
+		<Lox>wildlife_multistate</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>wildlife_robin_christmas~~christmas:damage</OdxAnim>
+		<OdxAnim>wildlife_robin_christmas~~christmas:fly</OdxAnim>
+		<OdxAnim>wildlife_robin_christmas~~christmas:fly_start</OdxAnim>
+		<OdxAnim>wildlife_robin_christmas~~christmas:happy_standing_both</OdxAnim>
+		<OdxAnim>wildlife_robin_christmas~~christmas:idle</OdxAnim>
+		<OdxAnim>wildlife_robin_christmas~~christmas:idle_look_around</OdxAnim>
+		<OdxAnim>wildlife_robin_christmas~~christmas:landing</OdxAnim>
+	</References>
+</Level>

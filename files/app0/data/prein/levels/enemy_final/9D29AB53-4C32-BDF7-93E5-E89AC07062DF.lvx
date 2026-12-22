@@ -1,0 +1,115 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>1F34A017-4213-72E6-6AD2-EDB0BA1E0804</Uuid>
+			<Name>|final_turret_sublevel_locator|joint_final_turret_root</Name>
+			<Lox>joint</Lox>
+			<Parent>9D29AB53-4C32-BDF7-93E5-E89AC07062DF</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5BC1F2D6-40AB-0637-7C3D-BAB0FE59DD5E</Uuid>
+			<Name>|final_turret_sublevel_locator|joint_final_turret_root|joint_final_turret_appear</Name>
+			<Lox>joint</Lox>
+			<Parent>1F34A017-4213-72E6-6AD2-EDB0BA1E0804</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -0.062564 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+				<StartTrigger type="Link">94209BFC-4E57-92E0-4C26-7794339DCBBD</StartTrigger>
+				<StartTriggerType type="Enum">1</StartTriggerType>
+				<OneShot type="Bool">true</OneShot>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>31C9C048-45ED-C18A-E174-27AA28AC83DA</Uuid>
+			<Name>|final_turret_sublevel_locator|joint_final_turret_root|joint_final_turret_appear|gamemode_gadget_turret_base</Name>
+			<Lox>gamemode_gadget_turret_base</Lox>
+			<Parent>5BC1F2D6-40AB-0637-7C3D-BAB0FE59DD5E</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.0 -0.0</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<ShadowCastMode type="Enum">Normal</ShadowCastMode>
+				<IsDefaultGameMode type="Bool">false</IsDefaultGameMode>
+				<DisableSoundBussSwitching type="Bool">false</DisableSoundBussSwitching>
+				<GadgetTurret type="Link">C421D511-4F86-BBFE-1E25-8D9E3976604E</GadgetTurret>
+				<StartTrigger type="Link">BDDF4900-4FBA-E859-BFAE-328A7255CD33</StartTrigger>
+				<EndIfStartTriggerDeactivated type="Bool">true</EndIfStartTriggerDeactivated>
+				<IsOnce type="Bool">true</IsOnce>
+				<HeroMode type="Enum">2</HeroMode>
+				<HeroAttachType type="Enum">0</HeroAttachType>
+				<CameraLocator type="Link">1F77E70C-48F4-215E-EFA5-CCA7F050A0B6</CameraLocator>
+				<CameraFov type="Float">-1</CameraFov>
+				<OverrideCameraGyroParameters type="Bool">false</OverrideCameraGyroParameters>
+				<CameraGyroYawDirectionScale type="Float">0.029999</CameraGyroYawDirectionScale>
+				<CameraGyroPitchDirectionScale type="Float">0.029999</CameraGyroPitchDirectionScale>
+				<CameraGyroFilter type="Float">0.8</CameraGyroFilter>
+				<CanJumpFromControllerAlways type="Bool">false</CanJumpFromControllerAlways>
+				<JumpFromControllerDeactivateTriggerType type="Enum">1</JumpFromControllerDeactivateTriggerType>
+				<JumpAvailableTimerFirst type="Float">0.1</JumpAvailableTimerFirst>
+				<JumpAvailableTimerSecond type="Float">0.1</JumpAvailableTimerSecond>
+				<HeroLocator type="Link">08302D95-46FC-B649-C2DE-3EA551BA9C30</HeroLocator>
+				<UiGyroReset type="Level">ui_gyro_reset</UiGyroReset>
+				<UiGyroResetTimer type="Float">60</UiGyroResetTimer>
+			</Attributes>
+			<SubLevelAttr>UiGyroReset</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C421D511-4F86-BBFE-1E25-8D9E3976604E</Uuid>
+			<Name>|final_turret_sublevel_locator|joint_final_turret_root|joint_final_turret_appear|gamemode_gadget_turret_base|gadget_turret_base</Name>
+			<Lox>gadget_turret_base</Lox>
+			<Parent>31C9C048-45ED-C18A-E174-27AA28AC83DA</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<OdxVariation type="Enum">~~no_base</OdxVariation>
+				<Odx type="String">shooting_turret_stand~~~no_base</Odx>
+				<Type type="Enum">7</Type>
+				<PadOdx type="String" />
+				<PathLoop type="Bool">true</PathLoop>
+				<PathSpeed type="Float">-1</PathSpeed>
+				<AppearTrigger type="Link">64772463-46B0-BE71-D498-63B63B9FA6BA,0CD4EBC3-47F9-4E77-14F3-4990EB043BB2</AppearTrigger>
+				<AppearAnimation type="String">lvl_glider_slingshot_appear</AppearAnimation>
+				<AppearDelay type="Float">4</AppearDelay>
+				<PadScale type="Float">-1</PadScale>
+				<AutoCheckPoint type="Bool">false</AutoCheckPoint>
+				<EnableYawRange type="Bool">true</EnableYawRange>
+				<YawRange type="Float">50</YawRange>
+				<PitchAngleOffset type="Float">0</PitchAngleOffset>
+				<PitchAngleMax type="Float">30</PitchAngleMax>
+				<RollAngleMax type="Float">-1</RollAngleMax>
+				<EnableNoGyroRangeMode type="Bool">false</EnableNoGyroRangeMode>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>08302D95-46FC-B649-C2DE-3EA551BA9C30</Uuid>
+			<Name>|final_turret_sublevel_locator|joint_final_turret_root|joint_final_turret_appear|hero</Name>
+			<Lox>joint</Lox>
+			<Parent>5BC1F2D6-40AB-0637-7C3D-BAB0FE59DD5E</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.067651 -0.631798</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9AA9AA89-4810-B06A-A9AC-E1B4FE6CD06D</Uuid>
+			<Name>|final_turret_sublevel_locator|joint_final_turret_root|gadget_resources</Name>
+			<Lox>gadget_resources</Lox>
+			<Parent>1F34A017-4213-72E6-6AD2-EDB0BA1E0804</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/shooting_turret_stand~~~no_base</Odx>
+		<Lox>gadget_resources</Lox>
+		<Lox>gadget_turret_base</Lox>
+		<Lox>gamemode_gadget_turret_base</Lox>
+		<Lox>joint</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>shooting_turret_stand~~~no_base:lvl_glider_slingshot_appear</OdxAnim>
+	</References>
+</Level>

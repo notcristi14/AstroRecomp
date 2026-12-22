@@ -1,0 +1,86 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>6C58D978-4960-E9B9-7EFD-69AA9F71C7CE</Uuid>
+			<Name>|gamemode_cinematics</Name>
+			<Lox>gamemode_cinematics</Lox>
+			<Attributes>
+				<Position type="Vector3">-0.101711 0.609754 -9.250722</Position>
+				<IsDefaultGameMode type="Bool">true</IsDefaultGameMode>
+				<DisableSoundBussSwitching type="Bool">false</DisableSoundBussSwitching>
+				<Cinematics type="String">cinematics</Cinematics>
+				<CinematicsComponentList comp="cinematics_component" listType="Component" type="List">
+					<Elem>
+						<Cinematics type="String">ending_boss_after_credit</Cinematics>
+						<FadeInType type="Enum">-1</FadeInType>
+						<FadeInDuration type="Float">0</FadeInDuration>
+						<FadeInWaitDuration type="Float">0</FadeInWaitDuration>
+						<FadeOutType type="Enum">0</FadeOutType>
+						<FadeOutDuration type="Float">1</FadeOutDuration>
+						<FadeOutWaitDuration type="Float">0</FadeOutWaitDuration>
+						<InitialTime type="Float">0</InitialTime>
+						<BlendToGameDuration type="Float">0</BlendToGameDuration>
+					</Elem>
+				</CinematicsComponentList>
+				<IsOnce type="Bool">true</IsOnce>
+				<BackToPreviousGameMode type="Bool">false</BackToPreviousGameMode>
+				<BackToPlatformerGameMode type="Bool">false</BackToPlatformerGameMode>
+				<NextGameModeName type="String" />
+				<BlendDurationIn type="Float">0</BlendDurationIn>
+				<BlendDurationOut type="Float">0</BlendDurationOut>
+				<KeepPreviousCameraDirectionAfterFinish type="Bool">false</KeepPreviousCameraDirectionAfterFinish>
+				<PlayTrigger type="Link">3F08D56E-4251-AF56-99C5-7F9B41C08B2C</PlayTrigger>
+				<FinishEvent type="Link">F7552D99-4664-BE96-EF68-47800C466C5A</FinishEvent>
+				<KeepHide type="Bool">false</KeepHide>
+				<CreateHero type="Bool">false</CreateHero>
+				<HeroActionType type="Enum">0</HeroActionType>
+				<HeroFollowObjectName type="String">hero</HeroFollowObjectName>
+				<HeroFollowScale type="Bool">false</HeroFollowScale>
+				<IsHeroActive type="Bool">false</IsHeroActive>
+				<EnablePanTilt type="Bool">false</EnablePanTilt>
+				<PanTiltAngle type="Float">-1</PanTiltAngle>
+				<EnableZoom type="Bool">false</EnableZoom>
+				<ZoomFov type="Float">-1</ZoomFov>
+				<EnableSkip type="Bool">false</EnableSkip>
+				<MoveHeroToSkipLocatorAtFinish type="Bool">false</MoveHeroToSkipLocatorAtFinish>
+				<DummyHero type="String">astro</DummyHero>
+				<HeroAnimation type="String">rescue_celebrate</HeroAnimation>
+				<CustomCompletionTimeLeft type="Float">-1</CustomCompletionTimeLeft>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F7552D99-4664-BE96-EF68-47800C466C5A</Uuid>
+			<Name>|gamemode_cinematics|finish_event</Name>
+			<Lox>event_flag</Lox>
+			<Parent>6C58D978-4960-E9B9-7EFD-69AA9F71C7CE</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Activated type="Bool">false</Activated>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3F08D56E-4251-AF56-99C5-7F9B41C08B2C</Uuid>
+			<Name>|gamemode_cinematics|play_trigger_set_by_non_interactive_credit_level</Name>
+			<Lox>event_flag</Lox>
+			<Parent>6C58D978-4960-E9B9-7EFD-69AA9F71C7CE</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Activated type="Bool">false</Activated>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/astro</Odx>
+		<Lox>event_flag</Lox>
+		<Lox>gamemode_cinematics</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>astro:rescue_celebrate</OdxAnim>
+	</References>
+</Level>

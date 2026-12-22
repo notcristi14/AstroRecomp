@@ -1,0 +1,668 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>6FC20BAA-412B-4495-4373-F39D49B3EAD5</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_deer</Name>
+			<Lox>joint</Lox>
+			<Parent>FE530CB2-4E96-28E0-DDCE-D8AB64457B71</Parent>
+			<Attributes>
+				<Position type="Vector3">-1.313323 0.209485 0.235175</Position>
+				<Rotation type="Quat">0 1.174873 0 0</Rotation>
+				<Scale type="Vector3">6.676769 6.676769 6.676769</Scale>
+				<Delay type="Float">-0.016667</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>83DB38F4-428A-7033-4BE8-ACA6FB5C4B14</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_deer|gift_open</Name>
+			<Lox>joint</Lox>
+			<Parent>6FC20BAA-412B-4495-4373-F39D49B3EAD5</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.001798 -0.001164</Position>
+				<Rotation type="Quat">0 0.058442 0 0</Rotation>
+				<Scale type="Vector3">0.149773 0.149773 0.149773</Scale>
+				<StartTrigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">-0.016667</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DD3184FB-4D1E-9D55-65C0-0986485525BF</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_deer|gift_open|run_away</Name>
+			<Lox>joint</Lox>
+			<Parent>83DB38F4-428A-7033-4BE8-ACA6FB5C4B14</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<StartTrigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">-0.016667</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>702CA2C3-41AC-BF67-0AA6-FD925A914DEB</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_deer|gift_open|run_away|camera_dither_group9</Name>
+			<Lox>camera_dither_group</Lox>
+			<Parent>DD3184FB-4D1E-9D55-65C0-0986485525BF</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>DDD68E82-43D7-AE26-DFE2-56882C91C1DA</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_deer|gift_open|run_away|camera_dither_group9|wildlife_deer_christmas</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>702CA2C3-41AC-BF67-0AA6-FD925A914DEB</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.0 -0.0 0.0</Position>
+				<Scale type="Vector3">0.18 0.18 0.18</Scale>
+				<OdxVariation type="Enum">~1v</OdxVariation>
+				<OcclusionType type="Enum">1</OcclusionType>
+				<Odx type="String">wildlife_deer_christmas~~1v</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">christmas_idle_intro</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">move</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">false</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>331987E3-4BB1-0A09-3E9E-ED8F3D7EBD37</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_deer|gift_open|run_away|camera_dither_group9|wildlife_deer_christmas|astro_santa_hat3</Name>
+			<Lox>christmas_santahat</Lox>
+			<Parent>DDD68E82-43D7-AE26-DFE2-56882C91C1DA</Parent>
+			<ParentJoint>jnt_head</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.043187 -0.057041 -0.0</Position>
+				<Rotation type="Quat">3.125771 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">0.425953 0.425953 0.425953</Scale>
+				<OcclusionType type="Enum">1</OcclusionType>
+				<Odx type="String">astro_santa_hat</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>7C938DBD-4B9E-BE26-E133-79A0778AE1B6</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_rabbit</Name>
+			<Lox>joint</Lox>
+			<Parent>FE530CB2-4E96-28E0-DDCE-D8AB64457B71</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.913212 0.223577 0.738976</Position>
+				<Rotation type="Quat">0 2.967849 0 0</Rotation>
+				<Scale type="Vector3">6.277936 6.277936 6.277936</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4F7BBB7D-4C5F-5BAE-2D11-0F8E4348A0B0</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_rabbit|box_open</Name>
+			<Lox>joint</Lox>
+			<Parent>7C938DBD-4B9E-BE26-E133-79A0778AE1B6</Parent>
+			<Attributes>
+				<Position type="Vector3">0.000606 0.002038 -0.00109</Position>
+				<Rotation type="Quat">0.008064 0.062918 0.007913 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<StartTrigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</StartTrigger>
+				<Delay type="Float">-0.016667</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9C9036E0-4F23-DF3A-03A7-A19681FB28AB</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_rabbit|box_open|run_away</Name>
+			<Lox>joint</Lox>
+			<Parent>4F7BBB7D-4C5F-5BAE-2D11-0F8E4348A0B0</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.159288 0.159288 0.159288</Scale>
+				<StartTrigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">-0.016667</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5DC7BD25-4D00-A4F0-4E4C-55B9D2E5EA5E</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_rabbit|box_open|run_away|camera_dither_group6</Name>
+			<Lox>camera_dither_group</Lox>
+			<Parent>9C9036E0-4F23-DF3A-03A7-A19681FB28AB</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -0.0 0.0</Position>
+				<Rotation type="Quat">-3.133979 -0.11076 3.132853 0</Rotation>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1A1C1657-4858-155B-83E4-289D5404C609</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_rabbit|box_open|run_away|camera_dither_group6|wildlife_rabbit_christmas</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>5DC7BD25-4D00-A4F0-4E4C-55B9D2E5EA5E</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.0 0 0.0</Position>
+				<Rotation type="Quat">-3.134904 0.110819 3.133646 0</Rotation>
+				<Scale type="Vector3">0.685463 0.685463 0.685463</Scale>
+				<OcclusionType type="Enum">1</OcclusionType>
+				<Odx type="String">wildlife_rabbit_christmas</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">christmas_idle_intro</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">hop</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>34FE4909-4690-79C6-597A-C1AAE8D50CC4</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_rabbit|box_open|run_away|camera_dither_group6|wildlife_rabbit_christmas|astro_santa_hat1</Name>
+			<Lox>christmas_santahat</Lox>
+			<Parent>1A1C1657-4858-155B-83E4-289D5404C609</Parent>
+			<ParentJoint>head</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.001676 0.003954 -0.013506</Position>
+				<Rotation type="Quat">-0.433977 0.00669 0.014434 0</Rotation>
+				<Scale type="Vector3">0.109 0.109 0.109</Scale>
+				<OcclusionType type="Enum">1</OcclusionType>
+				<Odx type="String">astro_santa_hat</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BBE37008-4F7D-96C6-31AF-A2A42A1D44F7</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fawn</Name>
+			<Lox>joint</Lox>
+			<Parent>FE530CB2-4E96-28E0-DDCE-D8AB64457B71</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.768945 0.211923 -0.032778</Position>
+				<Rotation type="Quat">0 -0.298663 0 0</Rotation>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>417FEF9C-40C8-A764-EAB7-4090B23AC27A</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fawn|box_open</Name>
+			<Lox>joint</Lox>
+			<Parent>BBE37008-4F7D-96C6-31AF-A2A42A1D44F7</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.011904 -0.005259</Position>
+				<Rotation type="Quat">0 -0.077844 0 0</Rotation>
+				<Scale type="Vector3">7.536237 7.536237 7.536237</Scale>
+				<StartTrigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</StartTrigger>
+				<Delay type="Float">-0.016667</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F8DC2FBD-470B-02C9-55B4-D09E77027FB5</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fawn|box_open|run_away</Name>
+			<Lox>joint</Lox>
+			<Parent>417FEF9C-40C8-A764-EAB7-4090B23AC27A</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<StartTrigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">-0.016667</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>180F8CE1-4BC4-BE12-8EEA-38A908B2729B</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fawn|box_open|run_away|camera_dither_group8</Name>
+			<Lox>camera_dither_group</Lox>
+			<Parent>F8DC2FBD-470B-02C9-55B4-D09E77027FB5</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0.0 0</Position>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F53942E4-43D0-C20B-28AE-EEA04A4A6164</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fawn|box_open|run_away|camera_dither_group8|wildlife_fawn_christmas</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>180F8CE1-4BC4-BE12-8EEA-38A908B2729B</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 -0.002829</Position>
+				<Scale type="Vector3">0.023885 0.023885 0.023885</Scale>
+				<OdxVariation type="Enum">~2v~snow</OdxVariation>
+				<OcclusionType type="Enum">1</OcclusionType>
+				<Odx type="String">wildlife_fawn_christmas~~2v~snow</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">christmas_idle_intro</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">run</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>85E77152-4048-3FBE-9FF2-38AE131D3169</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fawn|box_open|run_away|camera_dither_group8|wildlife_fawn_christmas|astro_santa_hat</Name>
+			<Lox>christmas_santahat</Lox>
+			<Parent>F53942E4-43D0-C20B-28AE-EEA04A4A6164</Parent>
+			<ParentJoint>jnt_head</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.002088 -0.088516 -0.000769</Position>
+				<Rotation type="Quat">1.786866 -1.521257 1.408479 0</Rotation>
+				<Scale type="Vector3">0.577757 0.577757 0.577757</Scale>
+				<OcclusionType type="Enum">1</OcclusionType>
+				<Odx type="String">astro_santa_hat</Odx>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9A1050FE-49B2-23B9-580C-5F8BD6C5B910</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fox</Name>
+			<Lox>joint</Lox>
+			<Parent>FE530CB2-4E96-28E0-DDCE-D8AB64457B71</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.436032 0.227971 0.406628</Position>
+				<Rotation type="Quat">0 -1.172646 0 0</Rotation>
+				<Scale type="Vector3">1.0 1.0 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>782D2021-48AC-A544-7043-669CA17C589B</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fox|box_open</Name>
+			<Lox>joint</Lox>
+			<Parent>9A1050FE-49B2-23B9-580C-5F8BD6C5B910</Parent>
+			<Attributes>
+				<Position type="Vector3">0.002316 0.012753 0.025314</Position>
+				<Rotation type="Quat">0 -0.052676 0 0</Rotation>
+				<Scale type="Vector3">4.819579 4.819579 4.819579</Scale>
+				<StartTrigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</StartTrigger>
+				<Delay type="Float">-0.016667</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1AC7160B-4F1E-C403-26B5-5DA27D1E71A5</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fox|box_open|run_away</Name>
+			<Lox>joint</Lox>
+			<Parent>782D2021-48AC-A544-7043-669CA17C589B</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.207487 0.207487 0.207487</Scale>
+				<StartTrigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</StartTrigger>
+				<OneShot type="Bool">true</OneShot>
+				<Delay type="Float">-0.016667</Delay>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>07865036-445F-BF08-D68C-04981810C80C</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fox|box_open|run_away|camera_dither_group7</Name>
+			<Lox>camera_dither_group</Lox>
+			<Parent>1AC7160B-4F1E-C403-26B5-5DA27D1E71A5</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6C0943F8-4383-5ACB-BAC6-99A23B08930C</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fox|box_open|run_away|camera_dither_group7|wildlife_fox_christmas</Name>
+			<Lox>wildlife_multistate</Lox>
+			<Parent>07865036-445F-BF08-D68C-04981810C80C</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 -0.0 0</Position>
+				<Scale type="Vector3">0.22 0.22 0.22</Scale>
+				<OdxVariation type="Enum">~red</OdxVariation>
+				<OcclusionType type="Enum">1</OcclusionType>
+				<Odx type="String">wildlife_fox_christmas~~red</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<UseDisappearEffect type="Bool">true</UseDisappearEffect>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<LightModeCheck type="Bool">true</LightModeCheck>
+				<UnlockLevel1 type="String" />
+				<UnlockLevel2 type="String" />
+				<UnlockLevel3 type="String" />
+				<AnimationIdle type="String">christmas_idle_intro</AnimationIdle>
+				<AnimationDamage type="String">damage</AnimationDamage>
+				<AnimationIdleStartTime type="Float">0</AnimationIdleStartTime>
+				<Locomotion type="Bool">false</Locomotion>
+				<LookAt type="Bool">false</LookAt>
+				<StateList comp="wildlife_multistate_component" listType="Component" type="List">
+					<Elem>
+						<Trigger type="Link">DAB4F760-4DCA-FB43-07AD-D2B788BB5C46</Trigger>
+						<TriggerDelay type="Float">0</TriggerDelay>
+						<BlendDuration type="Float">-1</BlendDuration>
+						<AnimationIdle type="String">run</AnimationIdle>
+						<AnimationIdleStart type="String" />
+						<AnimationDamage type="String">damage</AnimationDamage>
+						<Locomotion type="Bool">false</Locomotion>
+						<LocomotionForIdleStart type="Bool">false</LocomotionForIdleStart>
+						<LookAt type="Bool">true</LookAt>
+						<ActiveDurationMin type="Float">-1</ActiveDurationMin>
+						<PlayIdleStartAtRespawn type="Bool">false</PlayIdleStartAtRespawn>
+						<RestoreAnimationTime type="Bool">false</RestoreAnimationTime>
+						<DoNotReplaySameAnim type="Bool">true</DoNotReplaySameAnim>
+					</Elem>
+				</StateList>
+				<LookAtComponent cmp="wildlife_lookat" type="Component">
+					<EnableLookAt type="Bool">true</EnableLookAt>
+					<EnableLookAtWhenHeroLanded type="Bool">false</EnableLookAtWhenHeroLanded>
+					<OverwriteAngleParams type="Bool">false</OverwriteAngleParams>
+					<AngleUpLimit type="Float">60</AngleUpLimit>
+					<AngleDownLimit type="Float">-40</AngleDownLimit>
+					<AngleSideLimit type="Float">60</AngleSideLimit>
+					<AngleTiltLimit type="Float">30</AngleTiltLimit>
+					<AngleOffset type="Vector3">0 0 0</AngleOffset>
+					<OverwriteDistanceParam type="Bool">false</OverwriteDistanceParam>
+					<Distance type="Float">2</Distance>
+					<OverwriteInterpParams type="Bool">false</OverwriteInterpParams>
+					<Filter type="Float">0.85</Filter>
+					<AnimBlendSpeedStart type="Float">2</AnimBlendSpeedStart>
+					<AnimBlendSpeedEnd type="Float">1.5</AnimBlendSpeedEnd>
+				</LookAtComponent>
+				<PairComponent cmp="wildlife_pair" type="Component">
+					<IncludeChildObjects type="Bool">false</IncludeChildObjects>
+					<RescueLostBotWhenAttacked type="Bool">true</RescueLostBotWhenAttacked>
+					<AttackWhenPairTriggered type="Bool">true</AttackWhenPairTriggered>
+				</PairComponent>
+				<DamageComponent cmp="wildlife_damage" type="Component">
+					<Enable type="Bool">true</Enable>
+					<NumAttacks type="Int">3</NumAttacks>
+					<NumCoinsNormal type="Int">1</NumCoinsNormal>
+					<NumCoinsLast type="Int">5</NumCoinsLast>
+					<IsCapturedByApeEscapeNet type="Bool">false</IsCapturedByApeEscapeNet>
+					<NumCoinsCaptured type="Int">5</NumCoinsCaptured>
+				</DamageComponent>
+				<SpawnComponent cmp="wildlife_spawn" type="Component">
+					<SpawnType type="Enum">0</SpawnType>
+					<SpawnDelay type="Float">0</SpawnDelay>
+					<AppearEffect type="Bool">false</AppearEffect>
+					<SpawnAndDisappearRepeatedly type="Bool">false</SpawnAndDisappearRepeatedly>
+					<JumpHeight type="Float">0.5</JumpHeight>
+					<Gravity type="Float">-8.1</Gravity>
+					<CheckInvisibleCollision type="Bool">false</CheckInvisibleCollision>
+					<AnimationUp type="String" />
+					<AnimationUpLoop type="String" />
+					<AnimationDown type="String" />
+					<AnimationDownLoop type="String" />
+					<AnimationLanding type="String" />
+					<OffsetFromPath type="Vector3">0 0 0</OffsetFromPath>
+					<MoveSpeed type="Float">0.5</MoveSpeed>
+					<MoveSpeedDownDistance type="Float">1</MoveSpeedDownDistance>
+					<MoveEndInterpDuration type="Float">0.5</MoveEndInterpDuration>
+					<AnimationMove type="String" />
+					<AnimationMoveEnd type="String" />
+					<AnimationNoMove type="String" />
+				</SpawnComponent>
+				<CollisionAutoResize type="Bool">false</CollisionAutoResize>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>0371863E-43F5-1386-2ADF-5BB8B48DC8B0</Uuid>
+			<Name>|level:level|level:sublevel_locator_outside|level:level_tutorial|level:present_set_8|level:christmas_present_8|level:present_box|level:sublevel_locator_first|sublevel_locator_box_wildlife|intro_box_fox|box_open|run_away|camera_dither_group7|wildlife_fox_christmas|astro_santa_hat2</Name>
+			<Lox>christmas_santahat</Lox>
+			<Parent>6C0943F8-4383-5ACB-BAC6-99A23B08930C</Parent>
+			<ParentJoint>joint_head</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.0665 -0.01638 0.003927</Position>
+				<Rotation type="Quat">-1.714574 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">0.416127 0.416127 0.416127</Scale>
+				<OcclusionType type="Enum">1</OcclusionType>
+				<Odx type="String">astro_santa_hat</Odx>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/astro_santa_hat</Odx>
+		<Odx>prein/characters/odx/wildlife_deer_christmas~~1v</Odx>
+		<Odx>prein/characters/odx/wildlife_fawn_christmas~~2v~snow</Odx>
+		<Odx>prein/characters/odx/wildlife_fox_christmas~~red</Odx>
+		<Odx>prein/characters/odx/wildlife_rabbit_christmas</Odx>
+		<Lox>camera_dither_group</Lox>
+		<Lox>christmas_santahat</Lox>
+		<Lox>joint</Lox>
+		<Lox>wildlife_multistate</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>wildlife_deer_christmas~~1v:christmas_idle_intro</OdxAnim>
+		<OdxAnim>wildlife_deer_christmas~~1v:damage</OdxAnim>
+		<OdxAnim>wildlife_deer_christmas~~1v:move</OdxAnim>
+		<OdxAnim>wildlife_fawn_christmas~~2v~snow:christmas_idle_intro</OdxAnim>
+		<OdxAnim>wildlife_fawn_christmas~~2v~snow:damage</OdxAnim>
+		<OdxAnim>wildlife_fawn_christmas~~2v~snow:run</OdxAnim>
+		<OdxAnim>wildlife_fox_christmas~~red:christmas_idle_intro</OdxAnim>
+		<OdxAnim>wildlife_fox_christmas~~red:damage</OdxAnim>
+		<OdxAnim>wildlife_fox_christmas~~red:run</OdxAnim>
+		<OdxAnim>wildlife_rabbit_christmas:christmas_idle_intro</OdxAnim>
+		<OdxAnim>wildlife_rabbit_christmas:damage</OdxAnim>
+		<OdxAnim>wildlife_rabbit_christmas:hop</OdxAnim>
+	</References>
+</Level>
