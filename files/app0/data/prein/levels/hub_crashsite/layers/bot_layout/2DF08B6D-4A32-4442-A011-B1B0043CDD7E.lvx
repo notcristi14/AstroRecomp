@@ -1,0 +1,81 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>A25B172C-4D04-708D-A32C-81ADC284CE29</Uuid>
+			<Name>|hubbot_instances|vip|scaled_joint|buzz_buzz|hubbot_root|buzz</Name>
+			<Lox>hubbot</Lox>
+			<Parent>2DF08B6D-4A32-4442-A011-B1B0043CDD7E</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">0.22 0.22 0.22</Scale>
+				<OdxVariation type="Enum">buzz</OdxVariation>
+				<Odx type="String">bot~buzz</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<AnimIdle type="String">buzz_idle</AnimIdle>
+				<AnimIdleStartTime type="Float">0</AnimIdleStartTime>
+				<LookAtEnabledAtPlayingIdle type="Bool">false</LookAtEnabledAtPlayingIdle>
+				<StorybotKeepLocomotion type="Bool">false</StorybotKeepLocomotion>
+				<AnimAttacked type="String">buzz_damage1</AnimAttacked>
+				<AnimAttackedList listType="String" type="List">
+					<Elem>buzz_damage2</Elem>
+				</AnimAttackedList>
+				<StorybotAnimAttackJoint type="String" />
+				<JxmAttachInterpDuration type="Float">-1</JxmAttachInterpDuration>
+				<EnableLodLocomotionOnly type="Bool">true</EnableLodLocomotionOnly>
+				<EnableAnimLod type="Bool">true</EnableAnimLod>
+				<EnableEffectLod type="Bool">true</EnableEffectLod>
+				<GroupName type="String" />
+				<FocusCameraDofType type="Enum">0</FocusCameraDofType>
+				<CanByeByeToShip type="Bool">false</CanByeByeToShip>
+				<JumpMoveHanging type="Bool">false</JumpMoveHanging>
+				<AnimNewIdleIndex type="Int">0</AnimNewIdleIndex>
+				<AnimNewIdleAlt type="String" />
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E3F50B36-408B-A8D6-E98C-F68124E17449</Uuid>
+			<Name>|hubbot_instances|vip|scaled_joint|buzz_buzz|hubbot_root|buzz|prop_buzz_controller</Name>
+			<Lox>hubbot_attachment_object</Lox>
+			<Parent>A25B172C-4D04-708D-A32C-81ADC284CE29</Parent>
+			<ParentJoint>prop_L</ParentJoint>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">-0.0 0 0</Position>
+				<Odx type="String">prop_buzz_controller</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">false</Landable>
+				<AnimMode type="Enum">0</AnimMode>
+				<AnimSingle type="String" />
+				<AnimFallback type="String" />
+				<AttachMode type="Enum">0</AttachMode>
+				<AttachJoint type="String" />
+				<KeepOffset type="Bool">false</KeepOffset>
+				<AutoRemove type="Bool">true</AutoRemove>
+				<RemoveChildren type="Bool">true</RemoveChildren>
+				<Attackable type="Bool">true</Attackable>
+				<StopCurrentAnimWhenSync type="Bool">true</StopCurrentAnimWhenSync>
+				<DisappearOnFollow type="Bool">true</DisappearOnFollow>
+				<VisibilityDebug type="Bool">false</VisibilityDebug>
+				<EnableLodLocomotionOnly type="Bool">true</EnableLodLocomotionOnly>
+				<EnableAnimLod type="Bool">true</EnableAnimLod>
+				<ModelName type="String" />
+				<CollisionDefaultLodLevel type="Enum">0</CollisionDefaultLodLevel>
+				<AttackableByHover type="Bool">true</AttackableByHover>
+				<EnableJxmAttachInterpolate type="Bool">true</EnableJxmAttachInterpolate>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/bot~buzz</Odx>
+		<Odx>prein/characters/odx/prop_buzz_controller</Odx>
+		<Lox>hubbot</Lox>
+		<Lox>hubbot_attachment_object</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>bot~buzz:buzz_damage1</OdxAnim>
+		<OdxAnim>bot~buzz:buzz_damage2</OdxAnim>
+		<OdxAnim>bot~buzz:buzz_idle</OdxAnim>
+	</References>
+</Level>

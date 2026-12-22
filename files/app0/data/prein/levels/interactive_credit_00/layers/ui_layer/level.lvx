@@ -1,0 +1,63 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>FCC47DF2-4A78-17DB-80FC-37BD2D00A026</Uuid>
+			<Name>|animBot</Name>
+			<Lox>joint</Lox>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>2E1D957E-4F50-8C5C-7972-6AA61E02AFB6</Uuid>
+			<Name>|animBot|animBot_Anim_Recovery_Scene_ID</Name>
+			<Lox>joint</Lox>
+			<Parent>FCC47DF2-4A78-17DB-80FC-37BD2D00A026</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4FA44F32-416B-4C3F-4F37-B0ACCBC79358</Uuid>
+			<Name>|ui_level_name_banner</Name>
+			<Lox>ui_level_name_banner</Lox>
+			<Attributes>
+				<Position type="Vector3">0.0 0.1 0.05</Position>
+				<Scene type="Enum">1</Scene>
+				<TransparentPriority type="Int">-1</TransparentPriority>
+				<LevelNameTextDefinition type="String">level_menu_credit_inst</LevelNameTextDefinition>
+				<AppearTrigger type="Link">E85D6D84-4A3C-BDCA-09D4-609A2524EBF5,:1</AppearTrigger>
+				<AppearDelay type="Float">0</AppearDelay>
+				<RescueStart type="Bool">false</RescueStart>
+				<LevelNameOffset type="Vector3">0 -4 0</LevelNameOffset>
+				<CheckHeroAlive type="Bool">true</CheckHeroAlive>
+				<DebugLevelId type="String" />
+				<UiLevel type="Level">ui_level_name_banner</UiLevel>
+			</Attributes>
+			<SubLevelAttr>UiLevel</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E85D6D84-4A3C-BDCA-09D4-609A2524EBF5</Uuid>
+			<Name>|ui_level_name_banner|delay_trigger_ui_banner</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>4FA44F32-416B-4C3F-4F37-B0ACCBC79358</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">2D7DE733-4F4D-6861-A360-55A5EF2DD841</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">3.0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<TextDefinition>level_menu_credit_inst</TextDefinition>
+		<Lox>delay_trigger</Lox>
+		<Lox>joint</Lox>
+		<Lox>ui_level_name_banner</Lox>
+	</Resources>
+	<References />
+</Level>

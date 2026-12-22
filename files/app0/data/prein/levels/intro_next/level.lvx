@@ -1,0 +1,324 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>A19B4195-4C7B-D491-21AA-5CBDD4D85F97</Uuid>
+			<Name>|camera_effect</Name>
+			<Lox>joint</Lox>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>498A211C-4AD8-0605-E2A4-5B9F82574F0B</Uuid>
+			<Name>|camera_effect|follow_joint</Name>
+			<Lox>follow_joint</Lox>
+			<Parent>A19B4195-4C7B-D491-21AA-5CBDD4D85F97</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Timing type="Enum">1</Timing>
+				<Target type="Enum">1</Target>
+				<Smooth type="Bool">false</Smooth>
+				<X type="Bool">true</X>
+				<Y type="Bool">true</Y>
+				<Z type="Bool">true</Z>
+				<OmegaX type="Float">10</OmegaX>
+				<OmegaY type="Float">10</OmegaY>
+				<OmegaZ type="Float">10</OmegaZ>
+				<Rot type="Bool">true</Rot>
+				<OmegaRotation type="Float">10</OmegaRotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E6411414-479E-92A9-B75D-4E8075EAC196</Uuid>
+			<Name>|camera_effect|follow_joint|bg_effect</Name>
+			<Lox>bg_effect</Lox>
+			<Parent>498A211C-4AD8-0605-E2A4-5B9F82574F0B</Parent>
+			<Attributes>
+				<OdxDir>prein/effects</OdxDir>
+				<Position type="Vector3">0 0 0.9</Position>
+				<Odx type="String">title_controller_ship_hyperspace_exit</Odx>
+				<Animation type="String">play</Animation>
+				<Trigger type="Link">63A23BF1-486E-6084-5238-3FA6F807BCA9</Trigger>
+				<TriggerType type="Enum">0</TriggerType>
+				<Delay type="Float">0</Delay>
+				<StopAnimation type="String" />
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<IsOnce type="Bool">false</IsOnce>
+				<ColorMul type="Vector3">1 1 1</ColorMul>
+				<AlphaMul type="Float">1</AlphaMul>
+				<SpawnMul type="Float">1</SpawnMul>
+				<TimeMul type="Float">1</TimeMul>
+				<RepeatType type="Enum">0</RepeatType>
+				<IntervalMin type="Float">0</IntervalMin>
+				<IntervalMax type="Float">1</IntervalMax>
+				<SpawnMulMin type="Float">0</SpawnMulMin>
+				<SpawnMulMax type="Float">1</SpawnMulMax>
+				<InheritVisibility type="Bool">true</InheritVisibility>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E2A50ECD-43C1-448A-B317-1581438A8EDA</Uuid>
+			<Name>|lights_between_transition</Name>
+			<Lox>joint</Lox>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6EE27DC3-4E0B-A97D-48D4-D1B67EC19961</Uuid>
+			<Name>|lights_between_transition|sky_ibl</Name>
+			<Lox>sky_ibl</Lox>
+			<Parent>E2A50ECD-43C1-448A-B317-1581438A8EDA</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">2.8 0 2.7</Position>
+				<Odx type="String">skybox_blank_desert_intro</Odx>
+				<Animation type="String" />
+				<AnimationStartTime type="Float">0</AnimationStartTime>
+				<AnimName type="String" />
+				<AnimDelayTime type="Float">0</AnimDelayTime>
+				<EnableTrigger type="Bool">false</EnableTrigger>
+				<TriggerPriority type="Int">0</TriggerPriority>
+				<TriggerDelay type="Float">0</TriggerDelay>
+				<TransitionTime type="Float">0</TransitionTime>
+				<IsSwitch type="Bool">false</IsSwitch>
+				<UseTriggerEdge type="Bool">false</UseTriggerEdge>
+				<EnableSky type="Bool">true</EnableSky>
+				<EnableIBL type="Bool">true</EnableIBL>
+				<EnableProceduralSky type="Bool">true</EnableProceduralSky>
+				<SkyFade type="Float">1</SkyFade>
+				<SkyScatteringFactor type="Float">0.001</SkyScatteringFactor>
+				<SkyCameraAltitudeOffset type="Float">0.1</SkyCameraAltitudeOffset>
+				<SkyMieScatteringColor type="Vector3">0.57735 0.57735 0.57735</SkyMieScatteringColor>
+				<SkyMieScatteringScale type="Float">0.006921</SkyMieScatteringScale>
+				<SkyRayleighScatteringColor type="Vector3">0.160114 0.374151 0.91344</SkyRayleighScatteringColor>
+				<SkyRayleighScatteringScale type="Float">0.060219</SkyRayleighScatteringScale>
+				<SkyAbsorptionExtinction type="Vector3">0 0 0</SkyAbsorptionExtinction>
+				<SkyElevation type="Float">45</SkyElevation>
+				<SkyAzimuth type="Float">90</SkyAzimuth>
+				<SkyManualColor type="Vector3">0 0 0</SkyManualColor>
+				<SkyManualIntensity type="Float">6</SkyManualIntensity>
+				<SkyManualExposure type="Float">0</SkyManualExposure>
+				<SkyTransmittanceScaleHeight type="Float">25</SkyTransmittanceScaleHeight>
+				<SkyIgnoreDirLightAngle type="Bool">false</SkyIgnoreDirLightAngle>
+				<SkyIgnoreDirLightColorTint type="Bool">false</SkyIgnoreDirLightColorTint>
+				<SkyIgnoreDirLightIntensity type="Bool">false</SkyIgnoreDirLightIntensity>
+				<SolarDiskScale type="Float">0</SolarDiskScale>
+				<EnableLightTransmittance type="Bool">true</EnableLightTransmittance>
+				<EnableSkyFog type="Bool">true</EnableSkyFog>
+				<SkyFogDistanceScale type="Float">2.5</SkyFogDistanceScale>
+				<SkyFogDistanceFadeNear type="Float">0</SkyFogDistanceFadeNear>
+				<SkyFogDistanceFadeFar type="Float">10</SkyFogDistanceFadeFar>
+				<SkyFogDistanceFadeBias type="Float">0.5</SkyFogDistanceFadeBias>
+				<EnableDynamicSkyIbl type="Bool">false</EnableDynamicSkyIbl>
+				<DynamicSkyIblGroundColor type="Vector3">1 0.69 0.255</DynamicSkyIblGroundColor>
+				<DynamicSkyIblGroundColorScale type="Float">1.67883</DynamicSkyIblGroundColorScale>
+				<DynamicSkyIblGroundColorBlendAngleRange type="Float">0.349635</DynamicSkyIblGroundColorBlendAngleRange>
+				<OverwriteIblIntensity type="Bool">false</OverwriteIblIntensity>
+				<IblIntensity type="Float">1</IblIntensity>
+				<IblColor type="Vector3">1 1 1</IblColor>
+				<IblAreaBlendEnable type="Bool">false</IblAreaBlendEnable>
+				<IblSphereRadius type="Float">100</IblSphereRadius>
+				<IblSphereFalloffStartRadius type="Float">100</IblSphereFalloffStartRadius>
+				<IblBlendWeight type="Float">1</IblBlendWeight>
+				<IblPriority type="Int">0</IblPriority>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>19092233-445B-7588-E4A7-94A707F7CE75</Uuid>
+			<Name>|lights_between_transition|scene_param_between_transition</Name>
+			<Lox>scene_param</Lox>
+			<Parent>E2A50ECD-43C1-448A-B317-1581438A8EDA</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.739193 0.925306 -0.505139</Position>
+				<Spx type="String">hub_tutorial_main</Spx>
+				<Layer type="Int">0</Layer>
+				<EnableTrigger type="Bool">false</EnableTrigger>
+				<triggerPriority type="Int">0</triggerPriority>
+				<transitionTime type="Float">0</transitionTime>
+				<isSwitch type="Bool">false</isSwitch>
+				<UseTriggerEdge type="Bool">false</UseTriggerEdge>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C856079C-4297-07EB-95BC-25A0AE46F3B0</Uuid>
+			<Name>|lights_between_transition|light_directional_between_transition</Name>
+			<Lox>light_directional</Lox>
+			<Parent>E2A50ECD-43C1-448A-B317-1581438A8EDA</Parent>
+			<Attributes>
+				<Position type="Vector3">1.00815 0.814291 3.519009</Position>
+				<Rotation type="Quat">1.790485 0.858118 2.715035 0</Rotation>
+				<Scale type="Vector3">81.100331 81.100331 81.100331</Scale>
+				<EnableTrigger type="Bool">false</EnableTrigger>
+				<triggerPriority type="Int">0</triggerPriority>
+				<triggerDelay type="Float">0</triggerDelay>
+				<transitionTime type="Float">1</transitionTime>
+				<isSwitch type="Bool">false</isSwitch>
+				<UseTriggerEdge type="Bool">false</UseTriggerEdge>
+				<Color type="Vector3">0.996 1 0.914</Color>
+				<Intensity type="Float">6</Intensity>
+				<EnableShadow type="Bool">true</EnableShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>42E2C387-4FC7-9C2E-7AE7-FFA99AFA6616</Uuid>
+			<Name>|lights_between_transition|light_ambient_between_transition</Name>
+			<Lox>light_ambient</Lox>
+			<Parent>E2A50ECD-43C1-448A-B317-1581438A8EDA</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 31.380636</Position>
+				<EnableTrigger type="Bool">false</EnableTrigger>
+				<triggerPriority type="Int">0</triggerPriority>
+				<triggerDelay type="Float">0</triggerDelay>
+				<transitionTime type="Float">0</transitionTime>
+				<isSwitch type="Bool">false</isSwitch>
+				<UseTriggerEdge type="Bool">false</UseTriggerEdge>
+				<Color type="Vector3">0.922 0.227 0</Color>
+				<Intensity type="Float">0.1</Intensity>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>24DC8013-46D6-1A13-733A-BCA9A80F5846</Uuid>
+			<Name>|opening_next_manager</Name>
+			<Lox>opening_next_manager</Lox>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<SubLevelLocatorSpace type="Link">BA8ED2DC-4A50-756E-1105-39A16AC655DB</SubLevelLocatorSpace>
+				<SubLevelLocatorHub type="Link">C7D67B71-4665-1F07-76D6-A7A30BE42B13</SubLevelLocatorHub>
+				<SpaceEventFlag type="Link">54E4BC33-4D2A-5ED5-5FDE-6B888930D0F9</SpaceEventFlag>
+				<HubEventFlag type="Link">C6FF8937-41AC-6314-1BCC-CDA70B549E4B</HubEventFlag>
+				<FinishEventFlag type="Link">5B59B533-454E-FD88-7F26-C68802C57A1D</FinishEventFlag>
+				<SpaceCinematicsFinishEventFlag type="Link">D7DD8DA5-4FE3-13DC-47FB-9ABF814CE415</SpaceCinematicsFinishEventFlag>
+				<SpaceCinematicsSkipEventFlag type="Link">1DA13D53-4E31-AEE3-E8FB-92AC33C49A15</SpaceCinematicsSkipEventFlag>
+				<HubCinematicsFinishEventFlag type="Link">22BCFA84-4193-E9E7-5BD1-8E90456AEA53</HubCinematicsFinishEventFlag>
+				<HubCinematicsSkipEventFlag type="Link">27EBF8F2-48E3-CEFE-5ACB-6FBC2621B51B</HubCinematicsSkipEventFlag>
+				<TransitionEffectEvent type="Link">63A23BF1-486E-6084-5238-3FA6F807BCA9</TransitionEffectEvent>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>54E4BC33-4D2A-5ED5-5FDE-6B888930D0F9</Uuid>
+			<Name>|opening_next_manager|opening_next_manager_space_event_flag</Name>
+			<Lox>event_flag</Lox>
+			<Parent>24DC8013-46D6-1A13-733A-BCA9A80F5846</Parent>
+			<Attributes>
+				<Position type="Vector3">-8.753047 7.270646 0.191136</Position>
+				<Activated type="Bool">false</Activated>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C6FF8937-41AC-6314-1BCC-CDA70B549E4B</Uuid>
+			<Name>|opening_next_manager|opening_next_manager_hub_event_flag</Name>
+			<Lox>event_flag</Lox>
+			<Parent>24DC8013-46D6-1A13-733A-BCA9A80F5846</Parent>
+			<Attributes>
+				<Position type="Vector3">-8.753047 7.270646 0.191136</Position>
+				<Activated type="Bool">false</Activated>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5B59B533-454E-FD88-7F26-C68802C57A1D</Uuid>
+			<Name>|opening_next_manager|opening_next_manager_finish_event_flag</Name>
+			<Lox>event_flag</Lox>
+			<Parent>24DC8013-46D6-1A13-733A-BCA9A80F5846</Parent>
+			<Attributes>
+				<Position type="Vector3">-8.753047 7.270646 0.191136</Position>
+				<Activated type="Bool">false</Activated>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>63A23BF1-486E-6084-5238-3FA6F807BCA9</Uuid>
+			<Name>|opening_next_manager|opening_next_manager_transition_effect_event_flag</Name>
+			<Lox>event_flag</Lox>
+			<Parent>24DC8013-46D6-1A13-733A-BCA9A80F5846</Parent>
+			<Attributes>
+				<Position type="Vector3">-8.753047 7.270646 0.191136</Position>
+				<Activated type="Bool">false</Activated>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A9D06E84-484E-A2CF-A558-0581765DCFB5</Uuid>
+			<Name>|opening_next_manager|hub_sky_ibl_activator</Name>
+			<Lox>event_flag_activator</Lox>
+			<Parent>24DC8013-46D6-1A13-733A-BCA9A80F5846</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<EventFlag type="Link">229274AC-432F-9C63-6A8A-C08919742D84</EventFlag>
+				<ActivateTrigger type="Link">D7DD8DA5-4FE3-13DC-47FB-9ABF814CE415</ActivateTrigger>
+				<ActivateTriggerType type="Enum">1</ActivateTriggerType>
+				<DeactivateTriggerType type="Enum">1</DeactivateTriggerType>
+				<CheckEveryFrame type="Bool">true</CheckEveryFrame>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C7D67B71-4665-1F07-76D6-A7A30BE42B13</Uuid>
+			<Name>|sublevel_locator_hub</Name>
+			<Lox>sublevel_locator</Lox>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Level type="Level">hub_crashsite_tutorial</Level>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">false</LoadFromStart>
+				<SuspendStart type="Bool">true</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<StreamIn type="Link">54E4BC33-4D2A-5ED5-5FDE-6B888930D0F9</StreamIn>
+				<ResumeTrigger type="Link">C6FF8937-41AC-6314-1BCC-CDA70B549E4B</ResumeTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>BA8ED2DC-4A50-756E-1105-39A16AC655DB</Uuid>
+			<Name>|sublevel_locator_space</Name>
+			<Lox>sublevel_locator</Lox>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">true</LoadFromStart>
+				<SuspendStart type="Bool">false</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<ResumeTrigger type="Link">54E4BC33-4D2A-5ED5-5FDE-6B888930D0F9</ResumeTrigger>
+				<SuspendTrigger type="Link">C6FF8937-41AC-6314-1BCC-CDA70B549E4B</SuspendTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/bg/odx/skybox_blank_desert_intro</Odx>
+		<Odx>prein/effects/odx/title_controller_ship_hyperspace_exit</Odx>
+		<Spx>prein/spx/hub_tutorial_main</Spx>
+		<Lox>bg_effect</Lox>
+		<Lox>event_flag</Lox>
+		<Lox>event_flag_activator</Lox>
+		<Lox>follow_joint</Lox>
+		<Lox>joint</Lox>
+		<Lox>light_ambient</Lox>
+		<Lox>light_directional</Lox>
+		<Lox>opening_next_manager</Lox>
+		<Lox>scene_param</Lox>
+		<Lox>sky_ibl</Lox>
+		<Lox>sublevel_locator</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>title_controller_ship_hyperspace_exit:play</OdxAnim>
+	</References>
+</Level>

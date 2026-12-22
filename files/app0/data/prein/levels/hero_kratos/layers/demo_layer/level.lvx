@@ -1,0 +1,84 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>2895A54E-460C-0143-E5F7-C88D600DBE2E</Uuid>
+			<Name>|level:cinematics|level:gamemode_cinematics_get_axe|demo</Name>
+			<Lox>joint</Lox>
+			<Parent>B88DBBB0-4870-9667-9336-BE965F4884EC</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<MultiplySpeed type="Bool">false</MultiplySpeed>
+				<StartTriggerType type="Enum">0</StartTriggerType>
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<StopBehavior type="Enum">0</StopBehavior>
+				<ReverseTriggerType type="Enum">0</ReverseTriggerType>
+				<Loop type="Bool">false</Loop>
+				<OneShot type="Bool">false</OneShot>
+				<Speed type="Float">1</Speed>
+				<ReverseSpeedRatio type="Float">1</ReverseSpeedRatio>
+				<Delay type="Float">0</Delay>
+				<StartTime type="Float">0</StartTime>
+				<Behavior type="Enum">0</Behavior>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<IsRestartAtRespawn type="Bool">false</IsRestartAtRespawn>
+				<IsRemoveAtRespawn type="Bool">false</IsRemoveAtRespawn>
+				<UseInitialAnim type="Bool">false</UseInitialAnim>
+				<StartBlendDuration type="Float">0</StartBlendDuration>
+				<StopBlendDuration type="Float">0</StopBlendDuration>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B2D788F3-43DC-277F-F36E-C7A067A947EF</Uuid>
+			<Name>|level:cinematics|level:gamemode_cinematics_get_axe|demo|demo_trigger</Name>
+			<Lox>demo_trigger</Lox>
+			<Parent>2895A54E-460C-0143-E5F7-C88D600DBE2E</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Demo type="Enum">3</Demo>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>639F5F24-43AF-D901-4534-129689083C8A</Uuid>
+			<Name>|level:cinematics|level:gamemode_cinematics_get_axe|demo|delay_trigger</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>2895A54E-460C-0143-E5F7-C88D600DBE2E</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">B2D788F3-43DC-277F-F36E-C7A067A947EF,C5B1695C-41C0-C1AF-34CD-C3A8F61B554D,:1</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">11.4</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>25ECD028-4E20-95B6-FF1D-A49D95C8C7CB</Uuid>
+			<Name>|level:cinematics|level:gamemode_cinematics_get_axe|demo|room_finisher</Name>
+			<Lox>room_finisher</Lox>
+			<Parent>2895A54E-460C-0143-E5F7-C88D600DBE2E</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Type type="Enum">0</Type>
+				<Trigger type="Link">639F5F24-43AF-D901-4534-129689083C8A,:1</Trigger>
+				<Delay type="Float">0</Delay>
+				<NextLevelId type="String" />
+				<NextLevelFileName type="String">demo_end</NextLevelFileName>
+				<SaveLevelClear type="Bool">false</SaveLevelClear>
+				<QuitRoom type="Bool">true</QuitRoom>
+				<ShipPieceType type="Enum">0</ShipPieceType>
+				<SymbolType type="Enum">0</SymbolType>
+				<BotId1 type="String" />
+				<BotId2 type="String" />
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Lox>delay_trigger</Lox>
+		<Lox>demo_trigger</Lox>
+		<Lox>joint</Lox>
+		<Lox>room_finisher</Lox>
+	</Resources>
+	<References />
+</Level>

@@ -1,0 +1,210 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>3EBEF71D-461F-ADA3-B0E9-6AB9EF0C72EB</Uuid>
+			<Name>|level:rock_island|level:on_memory|level:gameplay|level:group_actions|level:satellite_rock|level:satellite|level:satellite_pos_offset_move|level:satellite_pos_offset|level:hub_satellite3|trigger_in</Name>
+			<Lox>trigger</Lox>
+			<Parent>05A9CAD4-455C-0E2C-5743-16AE8AF34071</Parent>
+			<ParentJoint>jnt_root</ParentJoint>
+			<IgnoreParentRotation>true</IgnoreParentRotation>
+			<Attributes>
+				<Position type="Vector3">-0.0 -0.025 0.0</Position>
+				<Scale type="Vector3">6.818182 4.545455 6.818182</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">2</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>CC5B3C3A-4FF7-ED60-7A5A-D3A24856292D</Uuid>
+			<Name>|prompt_root</Name>
+			<Lox>joint</Lox>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>6DB9C034-4211-297B-F310-CE9BF98BB6B8</Uuid>
+			<Name>|prompt_root|satellite</Name>
+			<Lox>joint</Lox>
+			<Parent>CC5B3C3A-4FF7-ED60-7A5A-D3A24856292D</Parent>
+			<Attributes>
+				<Position type="Vector3">-10.741824 -0.263682 -6.894615</Position>
+				<Rotation type="Quat">0 1.047197 0 0</Rotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>546942BA-4465-1CFF-9BC8-B5A50CAEEC5C</Uuid>
+			<Name>|prompt_root|satellite|prompt</Name>
+			<Lox>prompt</Lox>
+			<Parent>6DB9C034-4211-297B-F310-CE9BF98BB6B8</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0 -0.0 0</Position>
+				<Scale type="Vector3">0.05 0.05 0.05</Scale>
+				<Odx type="String">holoboard2</Odx>
+				<PromptType type="Enum">105</PromptType>
+				<VideoName type="String">04_nx_punch_action</VideoName>
+				<PlayTrigger type="Link">3EBEF71D-461F-ADA3-B0E9-6AB9EF0C72EB</PlayTrigger>
+				<PlayTriggerType type="Enum">1</PlayTriggerType>
+				<StopTrigger type="Link">05A9CAD4-455C-0E2C-5743-16AE8AF34071</StopTrigger>
+				<CheckStopBeforePlay type="Bool">false</CheckStopBeforePlay>
+				<StartDelayTime type="Float">5</StartDelayTime>
+				<StopDelayTime type="Float">0</StopDelayTime>
+				<SecondTimeStartDelayTime type="Float">10</SecondTimeStartDelayTime>
+				<AccumulateDelayTimer type="Bool">true</AccumulateDelayTimer>
+				<AlignType type="Enum">0</AlignType>
+				<OverrideParamter type="Bool">false</OverrideParamter>
+				<VideoScale type="Float">1</VideoScale>
+				<VideoPosition type="Vector3">0 0 0</VideoPosition>
+				<InAnimation type="String">in</InAnimation>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<StayAnimation type="String">stay</StayAnimation>
+				<OutAnimation type="String">out</OutAnimation>
+				<ShowUntilStopTrigger type="Bool">false</ShowUntilStopTrigger>
+				<IsReplayable type="Bool">false</IsReplayable>
+				<CheckSecondTime type="Bool">true</CheckSecondTime>
+				<SecondTimeType type="Enum">0</SecondTimeType>
+				<DebugText type="String" />
+				<CheckAlive type="Bool">true</CheckAlive>
+				<NoRespawn type="Bool">false</NoRespawn>
+				<SkipActionReadyCheck type="Bool">false</SkipActionReadyCheck>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>84584EF7-4A8A-6EC7-FAD0-EEB440ADB916</Uuid>
+			<Name>|prompt_root|ship_launch</Name>
+			<Lox>joint</Lox>
+			<Parent>CC5B3C3A-4FF7-ED60-7A5A-D3A24856292D</Parent>
+			<Attributes>
+				<Position type="Vector3">-10.741824 -2.335096 -6.894615</Position>
+				<Rotation type="Quat">0 1.047197 0 0</Rotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8AB99D49-4F8D-038C-9D3C-75AEC35C718C</Uuid>
+			<Name>|prompt_root|ship_launch|prompt</Name>
+			<Lox>prompt</Lox>
+			<Parent>84584EF7-4A8A-6EC7-FAD0-EEB440ADB916</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">-0.0 -0.0 0.0</Position>
+				<Scale type="Vector3">0.05 0.05 0.05</Scale>
+				<Odx type="String">holoboard2</Odx>
+				<PromptType type="Enum">5</PromptType>
+				<VideoName type="String">05_nx_controllership_launch</VideoName>
+				<PlayTrigger type="Link">923BFC29-455C-6207-DBBA-F2A297E12BEB</PlayTrigger>
+				<PlayTriggerType type="Enum">1</PlayTriggerType>
+				<StopTrigger type="Link">7157291A-447C-1714-6A55-37B54F9D8EC6</StopTrigger>
+				<CheckStopBeforePlay type="Bool">false</CheckStopBeforePlay>
+				<StartDelayTime type="Float">3</StartDelayTime>
+				<StopDelayTime type="Float">0</StopDelayTime>
+				<SecondTimeStartDelayTime type="Float">15</SecondTimeStartDelayTime>
+				<AccumulateDelayTimer type="Bool">false</AccumulateDelayTimer>
+				<AlignType type="Enum">0</AlignType>
+				<OverrideParamter type="Bool">false</OverrideParamter>
+				<VideoScale type="Float">1</VideoScale>
+				<VideoPosition type="Vector3">0 0 0</VideoPosition>
+				<InAnimation type="String">in</InAnimation>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<StayAnimation type="String">stay</StayAnimation>
+				<OutAnimation type="String">out</OutAnimation>
+				<ShowUntilStopTrigger type="Bool">false</ShowUntilStopTrigger>
+				<IsReplayable type="Bool">true</IsReplayable>
+				<CheckSecondTime type="Bool">true</CheckSecondTime>
+				<SecondTimeType type="Enum">0</SecondTimeType>
+				<DebugText type="String" />
+				<CheckAlive type="Bool">false</CheckAlive>
+				<NoRespawn type="Bool">false</NoRespawn>
+				<SkipActionReadyCheck type="Bool">false</SkipActionReadyCheck>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3AC10654-4CC2-AE28-8995-06834CF2BB34</Uuid>
+			<Name>|prompt_root|hover_break_glass</Name>
+			<Lox>joint</Lox>
+			<Parent>CC5B3C3A-4FF7-ED60-7A5A-D3A24856292D</Parent>
+			<Attributes>
+				<Position type="Vector3">0.952766 -12.575 -8.650239</Position>
+				<Rotation type="Quat">0 5.759585 0 0</Rotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9D80F56A-4441-ADAE-BEAB-CBABBFC5B13F</Uuid>
+			<Name>|prompt_root|hover_break_glass|prompt</Name>
+			<Lox>prompt</Lox>
+			<Parent>3AC10654-4CC2-AE28-8995-06834CF2BB34</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0 -0.0 0</Position>
+				<Scale type="Vector3">0.05 0.05 0.05</Scale>
+				<Odx type="String">holoboard2</Odx>
+				<PromptType type="Enum">36</PromptType>
+				<VideoName type="String">36_nx_hover_glass</VideoName>
+				<PlayTrigger type="Link">90970535-42B8-C263-F2A9-2689DEF62E16</PlayTrigger>
+				<PlayTriggerType type="Enum">1</PlayTriggerType>
+				<StopTrigger type="Link">83022561-4EB2-4674-545C-6C91B44C3981</StopTrigger>
+				<CheckStopBeforePlay type="Bool">false</CheckStopBeforePlay>
+				<StartDelayTime type="Float">6</StartDelayTime>
+				<StopDelayTime type="Float">0</StopDelayTime>
+				<SecondTimeStartDelayTime type="Float">10</SecondTimeStartDelayTime>
+				<AccumulateDelayTimer type="Bool">true</AccumulateDelayTimer>
+				<AlignType type="Enum">0</AlignType>
+				<OverrideParamter type="Bool">false</OverrideParamter>
+				<VideoScale type="Float">1</VideoScale>
+				<VideoPosition type="Vector3">0 0 0</VideoPosition>
+				<InAnimation type="String">in</InAnimation>
+				<IdleAnimation type="String">idle</IdleAnimation>
+				<StayAnimation type="String">stay</StayAnimation>
+				<OutAnimation type="String">out</OutAnimation>
+				<ShowUntilStopTrigger type="Bool">false</ShowUntilStopTrigger>
+				<IsReplayable type="Bool">false</IsReplayable>
+				<CheckSecondTime type="Bool">true</CheckSecondTime>
+				<SecondTimeType type="Enum">0</SecondTimeType>
+				<DebugText type="String" />
+				<CheckAlive type="Bool">true</CheckAlive>
+				<NoRespawn type="Bool">false</NoRespawn>
+				<SkipActionReadyCheck type="Bool">false</SkipActionReadyCheck>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>90970535-42B8-C263-F2A9-2689DEF62E16</Uuid>
+			<Name>|prompt_root|hover_break_glass|trigger_in</Name>
+			<Lox>trigger</Lox>
+			<Parent>3AC10654-4CC2-AE28-8995-06834CF2BB34</Parent>
+			<Attributes>
+				<Position type="Vector3">-0.0 0.375 -0.0</Position>
+				<Rotation type="Quat">0 6.283184 0 0</Rotation>
+				<Scale type="Vector3">0.5 1 0.5</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/common/odx/holoboard2</Odx>
+		<Video>prein/video/04_nx_punch_action</Video>
+		<Video>prein/video/05_nx_controllership_launch</Video>
+		<Video>prein/video/36_nx_hover_glass</Video>
+		<Lox>joint</Lox>
+		<Lox>prompt</Lox>
+		<Lox>trigger</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>holoboard2:idle</OdxAnim>
+		<OdxAnim>holoboard2:in</OdxAnim>
+		<OdxAnim>holoboard2:out</OdxAnim>
+		<OdxAnim>holoboard2:stay</OdxAnim>
+	</References>
+</Level>

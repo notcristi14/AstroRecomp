@@ -1,0 +1,80 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>2C62EBC2-44CB-B75A-4955-01A0507F66BE</Uuid>
+			<Name>|hubbot_instances|vip|scaled_joint|horizon_tallneck|hub_prop_root|sublevel_locator|tallneck</Name>
+			<Lox>joint</Lox>
+			<Parent>07E8AD9C-406A-46FF-B852-30A2110DA649</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0 -0.0</Position>
+				<Scale type="Vector3">1 1.0 1.0</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>742F6610-4E5A-37BA-3B4B-A18FA3763991</Uuid>
+			<Name>|hubbot_instances|vip|scaled_joint|horizon_tallneck|hub_prop_root|sublevel_locator|tallneck|joint</Name>
+			<Lox>joint</Lox>
+			<Parent>2C62EBC2-44CB-B75A-4955-01A0507F66BE</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1 1 1.0</Scale>
+				<Loop type="Bool">true</Loop>
+			</Attributes>
+			<Locator />
+		</LevelObject>
+		<LevelObject>
+			<Uuid>3EBD2E62-4376-5FCD-1D54-0DB951C0717A</Uuid>
+			<Name>|hubbot_instances|vip|scaled_joint|horizon_tallneck|hub_prop_root|sublevel_locator|tallneck|joint|prop_horizon_tallneck_art_hub</Name>
+			<Lox>bg</Lox>
+			<Parent>742F6610-4E5A-37BA-3B4B-A18FA3763991</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 -1.4</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">0.15 0.15 0.15</Scale>
+				<Odx type="String">prop_horizon_tallneck_art_hub</Odx>
+				<Animation type="String">walk_around_hub</Animation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>29BDF24D-47AF-10B8-08E3-BBB64F701016</Uuid>
+			<Name>|hubbot_instances|vip|scaled_joint|horizon_tallneck|hub_prop_root|sublevel_locator|tallneck|joint|prop_horizon_tallneck_art_hub|hubbot_force_generator</Name>
+			<Lox>hubbot_force_generator</Lox>
+			<Parent>3EBD2E62-4376-5FCD-1D54-0DB951C0717A</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 2.47217 0.0</Position>
+				<Scale type="Vector3">6.666667 9.339 6.666667</Scale>
+				<Target type="Enum">0</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">2</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<Activate type="Bool">true</Activate>
+				<TriggerActivateType type="Enum">1</TriggerActivateType>
+				<TriggerDeactivateType type="Enum">1</TriggerDeactivateType>
+				<DeactivateIfInHero type="Bool">false</DeactivateIfInHero>
+				<ForceType type="Enum">0</ForceType>
+				<MinInfluenceRangeRatio type="Float">-1</MinInfluenceRangeRatio>
+				<MaxInfluenceRangeRatio type="Float">1</MaxInfluenceRangeRatio>
+				<Priority type="Int">5</Priority>
+				<TargetBot type="Bool">true</TargetBot>
+				<TargetSpecialCharacter type="Bool">true</TargetSpecialCharacter>
+				<EnableInHero type="Bool">true</EnableInHero>
+				<EnableGroupAction type="Bool">true</EnableGroupAction>
+				<NotCorrectionRepluseDirectionIfReached type="Bool">false</NotCorrectionRepluseDirectionIfReached>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/prop_horizon_tallneck_art_hub</Odx>
+		<Lox>bg</Lox>
+		<Lox>hubbot_force_generator</Lox>
+		<Lox>joint</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>prop_horizon_tallneck_art_hub:walk_around_hub</OdxAnim>
+	</References>
+</Level>

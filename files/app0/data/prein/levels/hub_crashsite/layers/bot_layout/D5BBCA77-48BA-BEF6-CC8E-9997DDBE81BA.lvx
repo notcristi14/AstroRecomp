@@ -1,0 +1,86 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>5C115BC8-44CE-8B4A-3FA6-13BC8788F5BB</Uuid>
+			<Name>|hubbot_instances|vip|scaled_joint|vibribon_vibri|hubbot_root|vibri</Name>
+			<Lox>hubbot</Lox>
+			<Parent>D5BBCA77-48BA-BEF6-CC8E-9997DDBE81BA</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0.01 0</Position>
+				<Scale type="Vector3">0.22 0.22 0.22</Scale>
+				<OdxVariation type="Enum">vib-ribbon</OdxVariation>
+				<Odx type="String">bot~vib-ribbon</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<AnimIdle type="String">vibribbon_vibri_idle</AnimIdle>
+				<AnimIdleStartTime type="Float">0</AnimIdleStartTime>
+				<LookAtEnabledAtPlayingIdle type="Bool">false</LookAtEnabledAtPlayingIdle>
+				<StorybotKeepLocomotion type="Bool">false</StorybotKeepLocomotion>
+				<AnimAttacked type="String">vibribbon_vibri_damage1</AnimAttacked>
+				<AnimAttackedList listType="String" type="List">
+					<Elem>vibribbon_vibri_damage2</Elem>
+					<Elem>vibribbon_vibri_damage3</Elem>
+				</AnimAttackedList>
+				<StorybotAnimAttackJoint type="String" />
+				<JxmAttachInterpDuration type="Float">-1</JxmAttachInterpDuration>
+				<EnableLodLocomotionOnly type="Bool">false</EnableLodLocomotionOnly>
+				<EnableAnimLod type="Bool">true</EnableAnimLod>
+				<EnableEffectLod type="Bool">true</EnableEffectLod>
+				<GroupName type="String" />
+				<FocusCameraDofType type="Enum">0</FocusCameraDofType>
+				<CanByeByeToShip type="Bool">false</CanByeByeToShip>
+				<JumpMoveHanging type="Bool">false</JumpMoveHanging>
+				<AnimNewIdleIndex type="Int">-1</AnimNewIdleIndex>
+				<AnimNewIdleAlt type="String" />
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F966BF2D-43A9-AD88-E7BA-849C17303258</Uuid>
+			<Name>|hubbot_instances|vip|scaled_joint|vibribon_vibri|hubbot_root|hubbot_mat_proto</Name>
+			<Lox>hubbot_mat</Lox>
+			<Parent>D5BBCA77-48BA-BEF6-CC8E-9997DDBE81BA</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<HideObjectOnFollow type="Link">4680D94E-45E6-5208-ACCF-FC8278E66B58</HideObjectOnFollow>
+				<PairBotId1 type="String" />
+				<PairBotId2 type="String" />
+				<PairBotId3 type="String" />
+				<PairDioramaPropId1 type="String" />
+				<PairDioramaPropId2 type="String" />
+				<PairDioramaPropId3 type="String" />
+				<PairSpecialCharacterId1 type="String" />
+				<PairSpecialCharacterId2 type="String" />
+				<PairSpecialCharacterId3 type="String" />
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4680D94E-45E6-5208-ACCF-FC8278E66B58</Uuid>
+			<Name>|hubbot_instances|vip|scaled_joint|vibribon_vibri|hubbot_root|hubbot_mat_proto|prop_vibribbon_mat</Name>
+			<Lox>bg</Lox>
+			<Parent>F966BF2D-43A9-AD88-E7BA-849C17303258</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0.0 -0.002301 0.168</Position>
+				<Rotation type="Quat">0 -1.570796 0 0</Rotation>
+				<Scale type="Vector3">0.9 0.9 0.9</Scale>
+				<OdxMaterial type="String">[{"name": "default", "isUsed": true, "replaceTo": "", "color": [0.0, 0.0, 0.0], "emissiveColor": [0.0, 0.0, 0.0]}]</OdxMaterial>
+				<Odx type="String">prop_vibribbon_mat</Odx>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/bot~vib-ribbon</Odx>
+		<Odx>prein/characters/odx/prop_vibribbon_mat</Odx>
+		<Lox>bg</Lox>
+		<Lox>hubbot</Lox>
+		<Lox>hubbot_mat</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>bot~vib-ribbon:vibribbon_vibri_damage1</OdxAnim>
+		<OdxAnim>bot~vib-ribbon:vibribbon_vibri_damage2</OdxAnim>
+		<OdxAnim>bot~vib-ribbon:vibribbon_vibri_damage3</OdxAnim>
+		<OdxAnim>bot~vib-ribbon:vibribbon_vibri_idle</OdxAnim>
+	</References>
+</Level>

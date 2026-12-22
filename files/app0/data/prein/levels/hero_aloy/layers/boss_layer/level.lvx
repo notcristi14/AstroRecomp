@@ -1,0 +1,404 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>D76D4821-41B3-C5FC-2B2E-5AADB8D60800</Uuid>
+			<Name>|aloy_time_stop_controller</Name>
+			<Lox>aloy_time_stop_controller</Lox>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DisableTrigger type="Link">FA3E8C73-46DA-E011-9851-C0B934396901</DisableTrigger>
+				<DisableTriggerType type="Enum">1</DisableTriggerType>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FA3E8C73-46DA-E011-9851-C0B934396901</Uuid>
+			<Name>|aloy_time_stop_controller|event_flag_disable_time_stop</Name>
+			<Lox>event_flag</Lox>
+			<Parent>D76D4821-41B3-C5FC-2B2E-5AADB8D60800</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Activated type="Bool">false</Activated>
+				<ActivateTrigger type="Link">B2B853A6-4B28-16E3-84CD-60AC6C465CD6</ActivateTrigger>
+				<DeactivateTrigger type="Link">AE27A516-4E61-C4D2-CB17-FC92FABBC0AD</DeactivateTrigger>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>B2B853A6-4B28-16E3-84CD-60AC6C465CD6</Uuid>
+			<Name>|aloy_time_stop_controller|event_flag_disable_time_stop|delay_trigger_start_disable_time_stop</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>FA3E8C73-46DA-E011-9851-C0B934396901</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">057143B2-439C-EA66-BDF5-628FD24C2F6A</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">true</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>AE27A516-4E61-C4D2-CB17-FC92FABBC0AD</Uuid>
+			<Name>|aloy_time_stop_controller|event_flag_disable_time_stop|delay_trigger_end_disable_time_stop</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>FA3E8C73-46DA-E011-9851-C0B934396901</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">B298586F-4B14-F644-BF0B-30BC81B33352</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">true</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C303FED9-4487-C99B-2423-F3967290B6DD</Uuid>
+			<Name>|group43</Name>
+			<Lox>joint</Lox>
+			<Attributes>
+				<Position type="Vector3">-45.956513 2.962478 -121.401622</Position>
+				<Rotation type="Quat">0 1.70162 0 0</Rotation>
+				<Scale type="Vector3">0.644176 0.644176 0.644176</Scale>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8374BBE8-478D-4110-8AA3-61BBF8493804</Uuid>
+			<Name>|group43|medium_far_bg_island_15</Name>
+			<Lox>joint</Lox>
+			<Parent>C303FED9-4487-C99B-2423-F3967290B6DD</Parent>
+			<Attributes>
+				<Position type="Vector3">39.448778 -18.465357 23.436766</Position>
+				<Rotation type="Quat">0 0.314317 0 0</Rotation>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C647D85F-47AE-7247-24F3-35950F73F61D</Uuid>
+			<Name>|group43|medium_far_bg_island_15|suspend_volume14</Name>
+			<Lox>suspend_volume</Lox>
+			<Parent>8374BBE8-478D-4110-8AA3-61BBF8493804</Parent>
+			<Attributes>
+				<Position type="Vector3">4.438072 12.95803 3.723156</Position>
+				<Scale type="Vector3">28.617902 66.559036 26.233801</Scale>
+				<NoSuspend type="Bool">false</NoSuspend>
+				<Targets type="Link">60BFD5EC-415D-D744-4066-CF87DA6AFFDF</Targets>
+				<Recursive type="Bool">true</Recursive>
+				<ControlVisible type="Bool">true</ControlVisible>
+				<MinimumDistance type="Float">10</MinimumDistance>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>06DA2470-4142-879F-F6BF-6BAA531A6D95</Uuid>
+			<Name>|horizon_blaze_explosion</Name>
+			<Lox>bg_effect</Lox>
+			<Attributes>
+				<OdxDir>prein/effects</OdxDir>
+				<Position type="Vector3">-55.351464 7.196429 -154.839663</Position>
+				<Scale type="Vector3">2 2 2</Scale>
+				<Odx type="String">horizon_blaze_explosion</Odx>
+				<Animation type="String">play</Animation>
+				<Trigger type="Link">734DFDD3-40D0-14CD-61B1-4CA5355B5C7B</Trigger>
+				<TriggerType type="Enum">0</TriggerType>
+				<Delay type="Float">0</Delay>
+				<StopAnimation type="String" />
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<IsOnce type="Bool">true</IsOnce>
+				<ColorMul type="Vector3">1 1 1</ColorMul>
+				<AlphaMul type="Float">1</AlphaMul>
+				<SpawnMul type="Float">1</SpawnMul>
+				<TimeMul type="Float">1</TimeMul>
+				<RepeatType type="Enum">0</RepeatType>
+				<IntervalMin type="Float">0</IntervalMin>
+				<IntervalMax type="Float">1</IntervalMax>
+				<SpawnMulMin type="Float">0</SpawnMulMin>
+				<SpawnMulMax type="Float">1</SpawnMulMax>
+				<InheritVisibility type="Bool">true</InheritVisibility>
+				<IsRespawn type="Bool">true</IsRespawn>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F5523B38-4A34-ECAA-4DAE-14BF110804CF</Uuid>
+			<Name>|joint3</Name>
+			<Lox>joint</Lox>
+			<Attributes>
+				<Position type="Vector3">-24.872329 7.010494 -67.224474</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8A0F09C4-4BBE-B961-FF68-03A87D4D4335</Uuid>
+			<Name>|joint3|trigger_load_area_goal</Name>
+			<Lox>trigger</Lox>
+			<Parent>F5523B38-4A34-ECAA-4DAE-14BF110804CF</Parent>
+			<Attributes>
+				<Position type="Vector3">2.171432 0.0 1.246504</Position>
+				<Rotation type="Quat">0 1.047197 0 0</Rotation>
+				<Scale type="Vector3">10 10 1</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<CheckTargetAfterTargetsLost type="Bool">true</CheckTargetAfterTargetsLost>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>5D66B456-496C-06F7-0EDA-7BB4A1CD44BF</Uuid>
+			<Name>|joint3|event_flag_frist_resume</Name>
+			<Lox>event_flag</Lox>
+			<Parent>F5523B38-4A34-ECAA-4DAE-14BF110804CF</Parent>
+			<Attributes>
+				<Position type="Vector3">-22.613717 -3.4251 -63.689125</Position>
+				<Rotation type="Quat">0 0.261799 0 0</Rotation>
+				<Activated type="Bool">false</Activated>
+				<ActivateTrigger type="Link">7353BD9A-4323-7728-AF4A-FEAF79FD4065</ActivateTrigger>
+				<DeactivateTrigger type="Link">B051D6B7-44A3-1411-AFC1-5E99216519D4</DeactivateTrigger>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>FEAB10A3-44B8-92AF-9AE4-C2BB8305B8CF</Uuid>
+			<Name>|joint3|delay_trigger_appear_scroller</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>F5523B38-4A34-ECAA-4DAE-14BF110804CF</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0.0 0.0</Position>
+				<Trigger type="Link">7353BD9A-4323-7728-AF4A-FEAF79FD4065</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">false</OneFrame>
+				<EnterDelay type="Float">0.1</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E50CAD16-42C9-8403-2426-A99944D2CCF5</Uuid>
+			<Name>|product_sequence</Name>
+			<Lox>joint</Lox>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>54233B55-4F3E-2501-D135-519E034DBA1C</Uuid>
+			<Name>|product_sequence|room_finisher</Name>
+			<Lox>room_finisher</Lox>
+			<Parent>E50CAD16-42C9-8403-2426-A99944D2CCF5</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Type type="Enum">1</Type>
+				<Delay type="Float">0</Delay>
+				<NextLevelId type="String" />
+				<NextLevelFileName type="String" />
+				<SaveLevelClear type="Bool">true</SaveLevelClear>
+				<ClearLevelId type="String" />
+				<QuitRoom type="Bool">true</QuitRoom>
+				<ShipPieceType type="Enum">4</ShipPieceType>
+				<SymbolType type="Enum">0</SymbolType>
+				<BotId1 type="String">235</BotId1>
+				<BotId2 type="String" />
+				<SetNextLevel type="Bool">false</SetNextLevel>
+				<FadeDeuration type="Float">-1</FadeDeuration>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>53A618B3-48FA-752E-87A3-968B40B7C1D3</Uuid>
+			<Name>|sublevel_locator_root</Name>
+			<Lox>sublevel_locator</Lox>
+			<Attributes>
+				<Position type="Vector3">-32.47581 7.010494 -58.601839</Position>
+				<Scale type="Vector3">1.0 1 1.0</Scale>
+				<IgnoreGlobalEnv type="Bool">true</IgnoreGlobalEnv>
+				<LoadFromStart type="Bool">false</LoadFromStart>
+				<SuspendStart type="Bool">true</SuspendStart>
+				<IndependentResume type="Bool">false</IndependentResume>
+				<DisableBlockingLoad type="Bool">false</DisableBlockingLoad>
+				<StreamIn type="Link">8A0F09C4-4BBE-B961-FF68-03A87D4D4335,8684B2D9-4936-C33E-7539-7F9CC544AE69</StreamIn>
+				<ResumeTrigger type="Link">5D66B456-496C-06F7-0EDA-7BB4A1CD44BF,96949F6A-41D0-527D-90E1-B3AFC5BF4216</ResumeTrigger>
+				<ProxyOdx type="String" />
+				<StartTime type="Float">0</StartTime>
+				<RequireChunk type="Int">0</RequireChunk>
+			</Attributes>
+			<SubLevelAttr>Level</SubLevelAttr>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>60FF21C9-468C-3D3E-DAEF-398D929FE14F</Uuid>
+			<Name>|bot_helper_setting</Name>
+			<Lox>joint</Lox>
+			<Attributes>
+				<Position type="Vector3">-34.493863 9.027045 -83.418907</Position>
+				<Rotation type="Quat">0 0.261799 0 0</Rotation>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4807D3FE-4914-F7F1-1627-97AB2704FC91</Uuid>
+			<Name>|bot_helper_setting|disappear_area</Name>
+			<Lox>joint</Lox>
+			<Parent>60FF21C9-468C-3D3E-DAEF-398D929FE14F</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E6B46B74-4016-BFCF-53CA-FE877BC950EE</Uuid>
+			<Name>|bot_helper_setting|disappear_area|bot_helper_trigger</Name>
+			<Lox>bot_helper_trigger</Lox>
+			<Parent>4807D3FE-4914-F7F1-1627-97AB2704FC91</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Scale type="Vector3">20 15 30.0</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<ActivateTrigger type="Link">9347F8EA-4F33-3220-0625-D790502DD0B2</ActivateTrigger>
+				<DeactivateTrigger type="Link">D62CFA39-4463-17C9-F0D1-C7884B0576B7</DeactivateTrigger>
+				<Activated type="Bool">false</Activated>
+				<BehaviorType type="Enum">2</BehaviorType>
+				<OverwriteParams type="Bool">true</OverwriteParams>
+				<OffsetX type="Float">0</OffsetX>
+				<OffsetY type="Float">10000</OffsetY>
+				<OffsetZ type="Float">0</OffsetZ>
+				<SpringY type="Float">25</SpringY>
+				<SpeedRate type="Float">1</SpeedRate>
+				<Filter type="Float">0.95</Filter>
+				<IgnoreInvisibleCollision type="Bool">false</IgnoreInvisibleCollision>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9347F8EA-4F33-3220-0625-D790502DD0B2</Uuid>
+			<Name>|bot_helper_setting|disappear_area|delay_trigger_helper_disappear</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>4807D3FE-4914-F7F1-1627-97AB2704FC91</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">057143B2-439C-EA66-BDF5-628FD24C2F6A</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">true</OneFrame>
+				<EnterDelay type="Float">3.5</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D62CFA39-4463-17C9-F0D1-C7884B0576B7</Uuid>
+			<Name>|bot_helper_setting|disappear_area|delay_trigger_helper_appear</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>4807D3FE-4914-F7F1-1627-97AB2704FC91</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">BAD54A6A-4087-D2F1-C9E9-65ABCA09FBC8</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">true</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>033736AF-4AEB-04D0-A1CC-D88BD9659860</Uuid>
+			<Name>|bot_helper_setting|offset_area</Name>
+			<Lox>joint</Lox>
+			<Parent>60FF21C9-468C-3D3E-DAEF-398D929FE14F</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<DelayAutoSet type="Bool">false</DelayAutoSet>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9993BDCA-40ED-E2AA-A9F3-8E9EE40E7B81</Uuid>
+			<Name>|bot_helper_setting|offset_area|bot_helper_trigger1</Name>
+			<Lox>bot_helper_trigger</Lox>
+			<Parent>033736AF-4AEB-04D0-A1CC-D88BD9659860</Parent>
+			<Attributes>
+				<Position type="Vector3">0.0 0 5.0</Position>
+				<Scale type="Vector3">20 15 20</Scale>
+				<Target type="Enum">1</Target>
+				<SkipFirstFrame type="Bool">true</SkipFirstFrame>
+				<Shape type="Enum">0</Shape>
+				<Condition type="Enum">0</Condition>
+				<OnceShot type="Bool">false</OnceShot>
+				<OnlyLocal type="Bool">false</OnlyLocal>
+				<InvertOutput type="Bool">false</InvertOutput>
+				<ActivateTrigger type="Link">87C2D247-4728-29F4-ED27-49A610998EFE</ActivateTrigger>
+				<DeactivateTrigger type="Link">1692CAD4-4E1A-EC6C-5F89-1FB2F414BCF1</DeactivateTrigger>
+				<Activated type="Bool">false</Activated>
+				<BehaviorType type="Enum">0</BehaviorType>
+				<OverwriteParams type="Bool">true</OverwriteParams>
+				<OffsetX type="Float">1</OffsetX>
+				<OffsetY type="Float">1</OffsetY>
+				<OffsetZ type="Float">0</OffsetZ>
+				<SpringY type="Float">25</SpringY>
+				<SpeedRate type="Float">0.5</SpeedRate>
+				<Filter type="Float">0.95</Filter>
+				<IgnoreInvisibleCollision type="Bool">false</IgnoreInvisibleCollision>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>87C2D247-4728-29F4-ED27-49A610998EFE</Uuid>
+			<Name>|bot_helper_setting|offset_area|delay_trigger_helper_offset_activate</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>033736AF-4AEB-04D0-A1CC-D88BD9659860</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">057143B2-439C-EA66-BDF5-628FD24C2F6A</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">true</OneFrame>
+				<EnterDelay type="Float">0</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1692CAD4-4E1A-EC6C-5F89-1FB2F414BCF1</Uuid>
+			<Name>|bot_helper_setting|offset_area|delay_trigger_helper_offset_deactivate</Name>
+			<Lox>delay_trigger</Lox>
+			<Parent>033736AF-4AEB-04D0-A1CC-D88BD9659860</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Trigger type="Link">057143B2-439C-EA66-BDF5-628FD24C2F6A</Trigger>
+				<OneShot type="Bool">true</OneShot>
+				<OneFrame type="Bool">true</OneFrame>
+				<EnterDelay type="Float">3.5</EnterDelay>
+				<EnterCancellable type="Bool">false</EnterCancellable>
+				<LeaveDelay type="Float">0</LeaveDelay>
+				<LeaveCancellable type="Bool">false</LeaveCancellable>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/effects/odx/horizon_blaze_explosion</Odx>
+		<Lox>aloy_time_stop_controller</Lox>
+		<Lox>bg_effect</Lox>
+		<Lox>bot_helper_trigger</Lox>
+		<Lox>delay_trigger</Lox>
+		<Lox>event_flag</Lox>
+		<Lox>joint</Lox>
+		<Lox>room_finisher</Lox>
+		<Lox>sublevel_locator</Lox>
+		<Lox>suspend_volume</Lox>
+		<Lox>trigger</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>horizon_blaze_explosion:play</OdxAnim>
+	</References>
+</Level>
