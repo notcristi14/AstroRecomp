@@ -1,0 +1,98 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>AA401D12-4051-15A1-0525-17A896007ABE</Uuid>
+			<Name>|level_main|enemy_ufo_thief|sublevel_locator_ufo|sidekick_aiming_target</Name>
+			<Lox>sidekick_aiming_target</Lox>
+			<Parent>464F4E33-4D45-2D94-025B-8FAF81E3110F</Parent>
+			<Attributes>
+				<Position type="Vector3">-6e-05 -0.85 -0.005728</Position>
+				<DeactivateTrigger type="Link">1CC6A6D2-4D66-FCE3-11F3-45A51695F94D</DeactivateTrigger>
+				<ActivateDelay type="Float">0</ActivateDelay>
+				<DeactivateDelay type="Float">0</DeactivateDelay>
+				<PriorityIncrease type="Int">0</PriorityIncrease>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>162FEC27-4829-5A4F-46FB-EFB13BC00498</Uuid>
+			<Name>|level_main|enemy_ufo_thief|sublevel_locator_ufo|enemy_ufo_thief1</Name>
+			<Lox>enemy_ufo_thief</Lox>
+			<Parent>464F4E33-4D45-2D94-025B-8FAF81E3110F</Parent>
+			<Attributes>
+				<OdxDir>prein/characters</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Odx type="String">enemy_ufo</Odx>
+				<IdleType type="Enum">0</IdleType>
+				<SpawnDelay type="Float">0</SpawnDelay>
+				<ChaseStartDelay type="Float">0</ChaseStartDelay>
+				<OriginLocator type="Link">162FEC27-4829-5A4F-46FB-EFB13BC00498</OriginLocator>
+				<MoveLocators type="Link">C9434B98-4E00-CEF9-B03B-9099147F50D6</MoveLocators>
+				<SpawnMoveLocators type="Link">D37908F6-462B-6651-C03C-1985CCA575B6</SpawnMoveLocators>
+				<SpawnMoveAnimation type="String">look_around</SpawnMoveAnimation>
+				<EventFlagDamaged type="Link">1CC6A6D2-4D66-FCE3-11F3-45A51695F94D</EventFlagDamaged>
+				<IsDebug type="Bool">false</IsDebug>
+				<InvisibleStart type="Bool">true</InvisibleStart>
+				<PickUpObject type="Link">FFCD08BF-418B-FC00-F9D3-81AC1FE59E11</PickUpObject>
+				<PickUpOffset type="Vector3">0 -0.4 0</PickUpOffset>
+				<TiltPickUpObject type="Bool">false</TiltPickUpObject>
+				<PickUpDropAttackRecursive type="Bool">false</PickUpDropAttackRecursive>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>1CC6A6D2-4D66-FCE3-11F3-45A51695F94D</Uuid>
+			<Name>|level_main|enemy_ufo_thief|sublevel_locator_ufo|enemy_ufo_thief1|event_flag_damaged</Name>
+			<Lox>event_flag</Lox>
+			<Parent>162FEC27-4829-5A4F-46FB-EFB13BC00498</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Activated type="Bool">false</Activated>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D37908F6-462B-6651-C03C-1985CCA575B6</Uuid>
+			<Name>|level_main|enemy_ufo_thief|sublevel_locator_ufo|enemy_ufo_thief_locator_spawn_01</Name>
+			<Lox>enemy_ufo_thief_locator</Lox>
+			<Parent>464F4E33-4D45-2D94-025B-8FAF81E3110F</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -0.85 0</Position>
+				<MoveType type="Enum">0</MoveType>
+				<StopDuration type="Float">-1</StopDuration>
+				<Speed type="Float">10</Speed>
+				<SpringY type="Float">40</SpringY>
+				<DamperY type="Float">-1</DamperY>
+				<MaxSpeedY type="Float">-1</MaxSpeedY>
+				<GoalLocator type="Bool">false</GoalLocator>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>C9434B98-4E00-CEF9-B03B-9099147F50D6</Uuid>
+			<Name>|level_main|enemy_ufo_thief|sublevel_locator_ufo|enemy_ufo_thief_locator_01_stop</Name>
+			<Lox>enemy_ufo_thief_locator</Lox>
+			<Parent>464F4E33-4D45-2D94-025B-8FAF81E3110F</Parent>
+			<Attributes>
+				<Position type="Vector3">0 -0.85 0</Position>
+				<Scale type="Vector3">1.0 1.0 1</Scale>
+				<MoveType type="Enum">1</MoveType>
+				<StopDuration type="Float">-1</StopDuration>
+				<Speed type="Float">4</Speed>
+				<SpringY type="Float">20</SpringY>
+				<DamperY type="Float">-1</DamperY>
+				<MaxSpeedY type="Float">-1</MaxSpeedY>
+				<GoalLocator type="Bool">true</GoalLocator>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/characters/odx/enemy_ufo</Odx>
+		<Lox>enemy_ufo_thief</Lox>
+		<Lox>enemy_ufo_thief_locator</Lox>
+		<Lox>event_flag</Lox>
+		<Lox>sidekick_aiming_target</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>enemy_ufo:look_around</OdxAnim>
+	</References>
+</Level>
