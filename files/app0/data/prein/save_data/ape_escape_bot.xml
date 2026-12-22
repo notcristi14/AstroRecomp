@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ApeEscapeBot>
+	<Debug>
+		<OverwritingRescueType>None</OverwritingRescueType>
+		<DebugRenderState>false</DebugRenderState>
+		<RenderHeroSensor>false</RenderHeroSensor>
+		<RenderPath>false</RenderPath>
+	</Debug>
+	<Model>
+		<PantsColorAfterRescued>+0.600 +0.600 +0.600</PantsColorAfterRescued>
+	</Model>
+	<Find>
+		<SensingRadiusDefault>0.700000</SensingRadiusDefault>
+		<SensingRadiusSneak>0.200000</SensingRadiusSneak>
+		<RotationInterpCoef>30.000000</RotationInterpCoef>
+		<JumpRotationInterpCoef>5.000000</JumpRotationInterpCoef>
+		<JumpHeight>0.100000</JumpHeight>
+		<InCameraViewCheck>false</InCameraViewCheck>
+	</Find>
+	<Escape>
+		<DoNotEscape>false</DoNotEscape>
+		<MoveSpeed>1.400000</MoveSpeed>
+		<RotationSpeed>1.000000</RotationSpeed>
+		<Jump>
+			<CastOffset>+0.000 +0.500 +0.300</CastOffset>
+			<CastRadius>0.020000</CastRadius>
+			<CastLength>1.000000</CastLength>
+			<HeightThreshold>0.150000</HeightThreshold>
+			<JumpDistance>0.150000</JumpDistance>
+			<JumpHeight>0.350000</JumpHeight>
+		</Jump>
+		<BotAvoiding>
+			<CastOffset>+0.000 +0.120 +0.150</CastOffset>
+			<CastRadius>0.080000</CastRadius>
+			<CastLength>0.400000</CastLength>
+			<JumpStartDistance>0.300000</JumpStartDistance>
+			<JumpDistance>0.250000</JumpDistance>
+			<JumpHeight>0.200000</JumpHeight>
+			<MoveSpeedRate>0.400000</MoveSpeedRate>
+			<MoveSpeedInterpCoef>30.000000</MoveSpeedInterpCoef>
+			<ArriveDistance>0.200000</ArriveDistance>
+		</BotAvoiding>
+	</Escape>
+	<Captured>
+		<RotationSpeed>1.000000</RotationSpeed>
+		<SilverCoinOffset>+0.000 +0.100 +0.000</SilverCoinOffset>
+		<SilverCoinGetVelocity>+0.000 +1.600 +0.000</SilverCoinGetVelocity>
+	</Captured>
+	<PipoHel>
+		<OffsetPos>+0.000 +0.000 +0.000</OffsetPos>
+		<OffsetRot>+0.000 +0.000 +0.000</OffsetRot>
+		<Scale>0.220000</Scale>
+	</PipoHel>
+	<Wind>
+		<Raidus>0.170000</Raidus>
+		<OffsetY>0.030000</OffsetY>
+		<OffsetZ>0.000000</OffsetZ>
+	</Wind>
+	<Specter>
+		<Debug>
+			<SkipToEscapePhase>false</SkipToEscapePhase>
+		</Debug>
+		<EnemyWave>
+			<Start>
+				<MoveSpeed>2.700000</MoveSpeed>
+				<MoveSpeedDownDistance>0.800000</MoveSpeedDownDistance>
+				<RotationSpeed>0.040000</RotationSpeed>
+				<Pitch>0.000000</Pitch>
+				<ReachedGoalDistance>0.050000</ReachedGoalDistance>
+			</Start>
+			<Idle>
+				<Pitch>0.000000</Pitch>
+				<Default>
+					<MoveSpeed>0.500000</MoveSpeed>
+					<MoveSpeedDownDistance>0.300000</MoveSpeedDownDistance>
+					<RotationSpeed>0.050000</RotationSpeed>
+				</Default>
+				<Angry>
+					<MoveSpeed>2.500000</MoveSpeed>
+					<MoveSpeedDownDistance>0.600000</MoveSpeedDownDistance>
+					<RotationSpeed>1.000000</RotationSpeed>
+				</Angry>
+				<FinalAngry>
+					<MoveSpeed>1.000000</MoveSpeed>
+					<MoveSpeedDownDistance>0.800000</MoveSpeedDownDistance>
+					<RotationSpeed>1.000000</RotationSpeed>
+					<SideMoveLength>0.600000</SideMoveLength>
+				</FinalAngry>
+			</Idle>
+			<Damage>
+				<JumpHeight>0.700000</JumpHeight>
+				<RotationInterpCoef>5.000000</RotationInterpCoef>
+				<ShakeCamera>
+					<Amplitude>0.020000</Amplitude>
+					<Duration>0.500000</Duration>
+					<Damping>1.000000</Damping>
+				</ShakeCamera>
+			</Damage>
+		</EnemyWave>
+		<EscapeWave>
+			<IdleDuration>0.500000</IdleDuration>
+			<InvincibleDuration>0.100000</InvincibleDuration>
+			<EscapeDistance>0.800000</EscapeDistance>
+			<MoveSpeed>4.000001</MoveSpeed>
+			<RotationSpeed>1.000000</RotationSpeed>
+			<TiredRunningCount>6</TiredRunningCount>
+			<TiredAnimNum>2</TiredAnimNum>
+			<TripTimeMin>0.300000</TripTimeMin>
+			<TripTimeMax>0.400000</TripTimeMax>
+			<TripDuration>0.500000</TripDuration>
+			<Easy>
+				<EasyTiredCountStart>1</EasyTiredCountStart>
+				<EasyTiredCountEnd>4</EasyTiredCountEnd>
+				<MoveSpeed>3.000000</MoveSpeed>
+				<TiredRunningCount>3</TiredRunningCount>
+				<TripDuration>1.400000</TripDuration>
+				<TripExponent>1.000000</TripExponent>
+			</Easy>
+			<LookAt>
+				<RotationLimitMin>+0.000 -70.000 +0.000</RotationLimitMin>
+				<RotationLimitMax>+0.000 +70.000 +0.000</RotationLimitMax>
+				<TargetInterpCoef>50.000000</TargetInterpCoef>
+				<RotationInterpCoef>50.000000</RotationInterpCoef>
+			</LookAt>
+		</EscapeWave>
+	</Specter>
+</ApeEscapeBot>

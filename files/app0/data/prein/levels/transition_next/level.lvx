@@ -1,0 +1,407 @@
+<Level>
+	<LevelObjects>
+		<LevelObject>
+			<Uuid>0271D7DB-4C3A-FB80-CE32-4B923395B18C</Uuid>
+			<Name>|gamemode_controller_ship</Name>
+			<Lox>gamemode_controller_ship</Lox>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">0 0 0.0 0</Rotation>
+				<IsDefaultGameMode type="Bool">true</IsDefaultGameMode>
+				<DisableSoundBussSwitching type="Bool">false</DisableSoundBussSwitching>
+				<Ship type="Link">A5FFC7B4-49EC-9F2E-293C-F38BDA1B4274</Ship>
+				<LaunchCameraTargetOffset type="Vector3">0 0 0</LaunchCameraTargetOffset>
+				<LaunchCameraEyeOffset type="Vector3">0 0 0</LaunchCameraEyeOffset>
+				<EndCinematics type="String" />
+				<StartCinematics type="String" />
+				<RegisterGoalAsCheckPoint type="Bool">false</RegisterGoalAsCheckPoint>
+				<EnableExitCameraPitchControl type="Bool">false</EnableExitCameraPitchControl>
+				<ExitCameraPitch type="Float">10</ExitCameraPitch>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>A5FFC7B4-49EC-9F2E-293C-F38BDA1B4274</Uuid>
+			<Name>|gamemode_controller_ship|controller_ship_v2</Name>
+			<Lox>controller_ship_v2</Lox>
+			<Parent>0271D7DB-4C3A-FB80-CE32-4B923395B18C</Parent>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Odx type="String">controller_ship_art</Odx>
+				<HasCollision type="Bool">true</HasCollision>
+				<Landable type="Bool">true</Landable>
+				<StartFromClosestPosition type="Bool">false</StartFromClosestPosition>
+				<AltitudeAssit type="Bool">false</AltitudeAssit>
+				<Speed type="Float">1</Speed>
+				<ControlBoardingParameters type="Bool">false</ControlBoardingParameters>
+				<BoardingJumpHeight type="Float">0.36</BoardingJumpHeight>
+				<BoardingGravity type="Float">-10</BoardingGravity>
+				<Shooting type="Bool">false</Shooting>
+				<RegisterDebugMoveLocator type="Bool">true</RegisterDebugMoveLocator>
+				<StartType type="Enum">6</StartType>
+				<CrashLandingType type="Enum">6</CrashLandingType>
+				<HeroExitType type="Enum">0</HeroExitType>
+				<HeroExitJumpHeight type="Float">0.5</HeroExitJumpHeight>
+				<HeroDummyOdx type="String">astro</HeroDummyOdx>
+				<HeroExitAnimation type="String" />
+				<ShipDummyOdx type="String">controller_ship_art</ShipDummyOdx>
+				<CrashLandingShipAnimationBlendDuration type="Float">0</CrashLandingShipAnimationBlendDuration>
+				<StopCrashShipAnimation type="String" />
+				<StopCrashHeroJumpTimer type="Float">0</StopCrashHeroJumpTimer>
+				<SlideCrashShipAnimation type="String" />
+				<SlideCrashShipAnimationLoop type="String" />
+				<SlideCrashGroundCast type="Bool">false</SlideCrashGroundCast>
+				<SlideCrashDuration type="Float">-1</SlideCrashDuration>
+				<SlideCrashHeroJumpTimer type="Float">-1</SlideCrashHeroJumpTimer>
+				<DamageLeftAnimation type="String" />
+				<DamageRightAnimation type="String" />
+				<CrashLandingRecoverTime type="Float">-1</CrashLandingRecoverTime>
+				<CrashLandingRecoverAnimation type="String" />
+				<CrashLandingDisappearAnimation type="String" />
+				<TitleUser type="Enum">-1</TitleUser>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>EA594E45-47A1-D3FD-E472-2E9D799CA1FF</Uuid>
+			<Name>|hero_locator_for_resource</Name>
+			<Lox>hero_locator</Lox>
+			<Attributes>
+				<Position type="Vector3">0.0 0.0 0.0</Position>
+				<PlayerId type="Int">0</PlayerId>
+				<AppearType type="Enum">0</AppearType>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>8AF64C66-42F1-F035-85DC-C79A1821A906</Uuid>
+			<Name>|level_transition_manager1</Name>
+			<Lox>level_transition_manager</Lox>
+			<Attributes>
+				<OdxDir>prein/common</OdxDir>
+				<Position type="Vector3">0 0 0</Position>
+				<Odx type="String">level_transition_manager</Odx>
+				<TransitionObjects type="Link">D8E0DD62-47F1-48B5-63DD-1486E7216698</TransitionObjects>
+				<Ship type="Link">A5FFC7B4-49EC-9F2E-293C-F38BDA1B4274</Ship>
+				<StartLoadLevelEvent type="Link">9D8BA11C-4CC3-74A6-7289-8CB1E83FEFEF</StartLoadLevelEvent>
+				<StartTransitionEvent type="Link">E3BB88B9-43B5-B3EF-823C-5BA1ED8FE416</StartTransitionEvent>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>D8E0DD62-47F1-48B5-63DD-1486E7216698</Uuid>
+			<Name>|level_transition_manager1|cloud</Name>
+			<Lox>joint</Lox>
+			<Parent>8AF64C66-42F1-F035-85DC-C79A1821A906</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<MultiplySpeed type="Bool">false</MultiplySpeed>
+				<StartTriggerType type="Enum">0</StartTriggerType>
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<StopBehavior type="Enum">0</StopBehavior>
+				<ReverseTriggerType type="Enum">0</ReverseTriggerType>
+				<Loop type="Bool">false</Loop>
+				<OneShot type="Bool">false</OneShot>
+				<Speed type="Float">1</Speed>
+				<ReverseSpeedRatio type="Float">1</ReverseSpeedRatio>
+				<Delay type="Float">0</Delay>
+				<StartTime type="Float">0</StartTime>
+				<Behavior type="Enum">0</Behavior>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<IsRestartAtRespawn type="Bool">false</IsRestartAtRespawn>
+				<IsRemoveAtRespawn type="Bool">false</IsRemoveAtRespawn>
+				<UseInitialAnim type="Bool">false</UseInitialAnim>
+				<StartBlendDuration type="Float">0</StartBlendDuration>
+				<StopBlendDuration type="Float">0</StopBlendDuration>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>242A9EBD-4210-AD2A-3A94-E49361170B07</Uuid>
+			<Name>|level_transition_manager1|cloud|transition_cloud_scroll1</Name>
+			<Lox>bg</Lox>
+			<Parent>D8E0DD62-47F1-48B5-63DD-1486E7216698</Parent>
+			<Attributes>
+				<OdxDir>prein/effects</OdxDir>
+				<Position type="Vector3">-0.0 0 7.5</Position>
+				<Rotation type="Quat">0 3.141592 0 0</Rotation>
+				<Odx type="String">transition_cloud_scroll</Odx>
+				<ShadowCastMode type="Enum">1</ShadowCastMode>
+				<Animation type="String" />
+				<StartTime type="Float">0</StartTime>
+				<HasCollision type="Bool">false</HasCollision>
+				<CollisionDefaultLodLevel type="Enum">0</CollisionDefaultLodLevel>
+				<CollisionDefaultLayer type="Int">0</CollisionDefaultLayer>
+				<Sequencer type="Sequencer">[{"anim": "play", "link": "9D8BA11C-4CC3-74A6-7289-8CB1E83FEFEF", "delay": 0.0, "duration": 0.0}]</Sequencer>
+				<Scene type="Enum">0</Scene>
+				<TransparentPriority type="Int">0</TransparentPriority>
+				<IsRespawn type="Bool">false</IsRespawn>
+				<StopFrame type="Int">-1</StopFrame>
+				<DecalShadow type="Bool">false</DecalShadow>
+				<FixedDecalShadowHeight type="Bool">false</FixedDecalShadowHeight>
+				<FixedDecalShadowScale type="Float">1</FixedDecalShadowScale>
+				<UseAllAnimations type="Bool">false</UseAllAnimations>
+				<NotBuildingContactDataWithParticleWhenStatic type="Bool">true</NotBuildingContactDataWithParticleWhenStatic>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>12ECAD1F-44B0-8CDC-1704-14A6C8072B90</Uuid>
+			<Name>|level_transition_manager1|lighting</Name>
+			<Lox>joint</Lox>
+			<Parent>8AF64C66-42F1-F035-85DC-C79A1821A906</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<MultiplySpeed type="Bool">false</MultiplySpeed>
+				<StartTriggerType type="Enum">0</StartTriggerType>
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<StopBehavior type="Enum">0</StopBehavior>
+				<ReverseTriggerType type="Enum">0</ReverseTriggerType>
+				<Loop type="Bool">false</Loop>
+				<OneShot type="Bool">false</OneShot>
+				<Speed type="Float">1</Speed>
+				<ReverseSpeedRatio type="Float">1</ReverseSpeedRatio>
+				<Delay type="Float">0</Delay>
+				<StartTime type="Float">0</StartTime>
+				<Behavior type="Enum">0</Behavior>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<IsRestartAtRespawn type="Bool">false</IsRestartAtRespawn>
+				<IsRemoveAtRespawn type="Bool">false</IsRemoveAtRespawn>
+				<UseInitialAnim type="Bool">false</UseInitialAnim>
+				<StartBlendDuration type="Float">0</StartBlendDuration>
+				<StopBlendDuration type="Float">0</StopBlendDuration>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>ABE0A2DF-46F9-1A62-E3B2-778838122DE7</Uuid>
+			<Name>|level_transition_manager1|lighting|sky_ibl_default</Name>
+			<Lox>sky_ibl</Lox>
+			<Parent>12ECAD1F-44B0-8CDC-1704-14A6C8072B90</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 -0.0 0</Position>
+				<Scale type="Vector3">2 2 2</Scale>
+				<Odx type="String">skybox_nx_pd_space_cmn</Odx>
+				<Animation type="String" />
+				<AnimationStartTime type="Float">0</AnimationStartTime>
+				<AnimName type="String" />
+				<AnimDelayTime type="Float">0</AnimDelayTime>
+				<EnableTrigger type="Bool">true</EnableTrigger>
+				<Trigger type="Link">9D8BA11C-4CC3-74A6-7289-8CB1E83FEFEF</Trigger>
+				<TriggerPriority type="Int">-2</TriggerPriority>
+				<TriggerDelay type="Float">0</TriggerDelay>
+				<TransitionTime type="Float">0</TransitionTime>
+				<IsSwitch type="Bool">false</IsSwitch>
+				<UseTriggerEdge type="Bool">false</UseTriggerEdge>
+				<EnableSky type="Bool">true</EnableSky>
+				<EnableIBL type="Bool">true</EnableIBL>
+				<EnableProceduralSky type="Bool">false</EnableProceduralSky>
+				<SkyFade type="Float">1</SkyFade>
+				<SkyScatteringFactor type="Float">0.001</SkyScatteringFactor>
+				<SkyCameraAltitudeOffset type="Float">0.1</SkyCameraAltitudeOffset>
+				<SkyMieScatteringColor type="Vector3">0.57735 0.57735 0.57735</SkyMieScatteringColor>
+				<SkyMieScatteringScale type="Float">0.006921</SkyMieScatteringScale>
+				<SkyRayleighScatteringColor type="Vector3">0.160114 0.374151 0.91344</SkyRayleighScatteringColor>
+				<SkyRayleighScatteringScale type="Float">0.036236</SkyRayleighScatteringScale>
+				<SkyAbsorptionExtinction type="Vector3">0 0 0</SkyAbsorptionExtinction>
+				<SkyElevation type="Float">45</SkyElevation>
+				<SkyAzimuth type="Float">90</SkyAzimuth>
+				<SkyManualColor type="Vector3">0 0 0</SkyManualColor>
+				<SkyManualIntensity type="Float">1</SkyManualIntensity>
+				<SkyManualExposure type="Float">0</SkyManualExposure>
+				<SkyTransmittanceScaleHeight type="Float">25</SkyTransmittanceScaleHeight>
+				<SkyIgnoreDirLightAngle type="Bool">false</SkyIgnoreDirLightAngle>
+				<SkyIgnoreDirLightColorTint type="Bool">false</SkyIgnoreDirLightColorTint>
+				<SkyIgnoreDirLightIntensity type="Bool">false</SkyIgnoreDirLightIntensity>
+				<SolarDiskScale type="Float">0</SolarDiskScale>
+				<EnableLightTransmittance type="Bool">false</EnableLightTransmittance>
+				<EnableSkyFog type="Bool">false</EnableSkyFog>
+				<SkyFogDistanceScale type="Float">1</SkyFogDistanceScale>
+				<SkyFogDistanceFadeNear type="Float">0</SkyFogDistanceFadeNear>
+				<SkyFogDistanceFadeFar type="Float">10</SkyFogDistanceFadeFar>
+				<SkyFogDistanceFadeBias type="Float">0.5</SkyFogDistanceFadeBias>
+				<EnableDynamicSkyIbl type="Bool">false</EnableDynamicSkyIbl>
+				<DynamicSkyIblGroundColor type="Vector3">0 0 0</DynamicSkyIblGroundColor>
+				<DynamicSkyIblGroundColorScale type="Float">1</DynamicSkyIblGroundColorScale>
+				<DynamicSkyIblGroundColorBlendAngleRange type="Float">0.5</DynamicSkyIblGroundColorBlendAngleRange>
+				<OverwriteIblIntensity type="Bool">false</OverwriteIblIntensity>
+				<IblIntensity type="Float">1</IblIntensity>
+				<IblColor type="Vector3">1 1 1</IblColor>
+				<IblAreaBlendEnable type="Bool">false</IblAreaBlendEnable>
+				<IblSphereRadius type="Float">100</IblSphereRadius>
+				<IblSphereFalloffStartRadius type="Float">100</IblSphereFalloffStartRadius>
+				<IblBlendWeight type="Float">1</IblBlendWeight>
+				<IblPriority type="Int">0</IblPriority>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>533A412F-4B43-3510-EE47-7A8BF2F23925</Uuid>
+			<Name>|level_transition_manager1|lighting|sky_ibl_start</Name>
+			<Lox>sky_ibl</Lox>
+			<Parent>12ECAD1F-44B0-8CDC-1704-14A6C8072B90</Parent>
+			<Attributes>
+				<OdxDir>prein/bg</OdxDir>
+				<Position type="Vector3">0.0 -0.0 0</Position>
+				<Scale type="Vector3">2 2 2</Scale>
+				<Odx type="String">skybox_nx_pd_cloudy_daylight</Odx>
+				<Animation type="String" />
+				<AnimationStartTime type="Float">0</AnimationStartTime>
+				<AnimName type="String" />
+				<AnimDelayTime type="Float">0</AnimDelayTime>
+				<EnableTrigger type="Bool">true</EnableTrigger>
+				<Trigger type="Link">E3BB88B9-43B5-B3EF-823C-5BA1ED8FE416</Trigger>
+				<TriggerPriority type="Int">-1</TriggerPriority>
+				<TriggerDelay type="Float">0</TriggerDelay>
+				<TransitionTime type="Float">0</TransitionTime>
+				<IsSwitch type="Bool">false</IsSwitch>
+				<UseTriggerEdge type="Bool">false</UseTriggerEdge>
+				<EnableSky type="Bool">true</EnableSky>
+				<EnableIBL type="Bool">true</EnableIBL>
+				<EnableProceduralSky type="Bool">false</EnableProceduralSky>
+				<SkyFade type="Float">1</SkyFade>
+				<SkyScatteringFactor type="Float">0.001</SkyScatteringFactor>
+				<SkyCameraAltitudeOffset type="Float">0.1</SkyCameraAltitudeOffset>
+				<SkyMieScatteringColor type="Vector3">0.57735 0.57735 0.57735</SkyMieScatteringColor>
+				<SkyMieScatteringScale type="Float">0.006921</SkyMieScatteringScale>
+				<SkyRayleighScatteringColor type="Vector3">0.160114 0.374151 0.91344</SkyRayleighScatteringColor>
+				<SkyRayleighScatteringScale type="Float">0.036236</SkyRayleighScatteringScale>
+				<SkyAbsorptionExtinction type="Vector3">0 0 0</SkyAbsorptionExtinction>
+				<SkyElevation type="Float">45</SkyElevation>
+				<SkyAzimuth type="Float">90</SkyAzimuth>
+				<SkyManualColor type="Vector3">0 0 0</SkyManualColor>
+				<SkyManualIntensity type="Float">1</SkyManualIntensity>
+				<SkyManualExposure type="Float">0</SkyManualExposure>
+				<SkyTransmittanceScaleHeight type="Float">25</SkyTransmittanceScaleHeight>
+				<SkyIgnoreDirLightAngle type="Bool">false</SkyIgnoreDirLightAngle>
+				<SkyIgnoreDirLightColorTint type="Bool">false</SkyIgnoreDirLightColorTint>
+				<SkyIgnoreDirLightIntensity type="Bool">false</SkyIgnoreDirLightIntensity>
+				<SolarDiskScale type="Float">0</SolarDiskScale>
+				<EnableLightTransmittance type="Bool">false</EnableLightTransmittance>
+				<EnableSkyFog type="Bool">false</EnableSkyFog>
+				<SkyFogDistanceScale type="Float">1</SkyFogDistanceScale>
+				<SkyFogDistanceFadeNear type="Float">0</SkyFogDistanceFadeNear>
+				<SkyFogDistanceFadeFar type="Float">10</SkyFogDistanceFadeFar>
+				<SkyFogDistanceFadeBias type="Float">0.5</SkyFogDistanceFadeBias>
+				<EnableDynamicSkyIbl type="Bool">false</EnableDynamicSkyIbl>
+				<DynamicSkyIblGroundColor type="Vector3">0 0 0</DynamicSkyIblGroundColor>
+				<DynamicSkyIblGroundColorScale type="Float">1</DynamicSkyIblGroundColorScale>
+				<DynamicSkyIblGroundColorBlendAngleRange type="Float">0.5</DynamicSkyIblGroundColorBlendAngleRange>
+				<OverwriteIblIntensity type="Bool">false</OverwriteIblIntensity>
+				<IblIntensity type="Float">1</IblIntensity>
+				<IblColor type="Vector3">1 1 1</IblColor>
+				<IblAreaBlendEnable type="Bool">false</IblAreaBlendEnable>
+				<IblSphereRadius type="Float">100</IblSphereRadius>
+				<IblSphereFalloffStartRadius type="Float">100</IblSphereFalloffStartRadius>
+				<IblBlendWeight type="Float">1</IblBlendWeight>
+				<IblPriority type="Int">0</IblPriority>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>067EEAB5-4250-45FE-E76A-4B86D738DF91</Uuid>
+			<Name>|level_transition_manager1|lighting|light_directional</Name>
+			<Lox>light_directional</Lox>
+			<Parent>12ECAD1F-44B0-8CDC-1704-14A6C8072B90</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Rotation type="Quat">11.566141 3.183691 -13.067174 0</Rotation>
+				<EnableTrigger type="Bool">true</EnableTrigger>
+				<Trigger type="Link">E3BB88B9-43B5-B3EF-823C-5BA1ED8FE416</Trigger>
+				<triggerPriority type="Int">1</triggerPriority>
+				<triggerDelay type="Float">0.1</triggerDelay>
+				<transitionTime type="Float">0.5</transitionTime>
+				<isSwitch type="Bool">false</isSwitch>
+				<UseTriggerEdge type="Bool">false</UseTriggerEdge>
+				<Color type="Vector3">0.808 0.933 1</Color>
+				<Intensity type="Float">3</Intensity>
+				<EnableShadow type="Bool">false</EnableShadow>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>F23F6F06-457B-AEA7-1422-66BFF85B20DC</Uuid>
+			<Name>|level_transition_manager1|lighting|scene_param</Name>
+			<Lox>scene_param</Lox>
+			<Parent>12ECAD1F-44B0-8CDC-1704-14A6C8072B90</Parent>
+			<Attributes>
+				<Position type="Vector3">2.668748 -10.186724 -2.243564</Position>
+				<Spx type="String">transition_next</Spx>
+				<Layer type="Int">0</Layer>
+				<EnableTrigger type="Bool">true</EnableTrigger>
+				<Trigger type="Link">E3BB88B9-43B5-B3EF-823C-5BA1ED8FE416</Trigger>
+				<triggerPriority type="Int">-1</triggerPriority>
+				<transitionTime type="Float">0</transitionTime>
+				<isSwitch type="Bool">false</isSwitch>
+				<UseTriggerEdge type="Bool">false</UseTriggerEdge>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>4631CA28-4469-A075-1034-C787FF94AB76</Uuid>
+			<Name>|level_transition_manager1|event</Name>
+			<Lox>joint</Lox>
+			<Parent>8AF64C66-42F1-F035-85DC-C79A1821A906</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<MultiplySpeed type="Bool">false</MultiplySpeed>
+				<StartTriggerType type="Enum">0</StartTriggerType>
+				<StopTriggerType type="Enum">0</StopTriggerType>
+				<StopBehavior type="Enum">0</StopBehavior>
+				<ReverseTriggerType type="Enum">0</ReverseTriggerType>
+				<Loop type="Bool">false</Loop>
+				<OneShot type="Bool">false</OneShot>
+				<Speed type="Float">1</Speed>
+				<ReverseSpeedRatio type="Float">1</ReverseSpeedRatio>
+				<Delay type="Float">0</Delay>
+				<StartTime type="Float">0</StartTime>
+				<Behavior type="Enum">0</Behavior>
+				<IsRespawn type="Bool">true</IsRespawn>
+				<IsRestartAtRespawn type="Bool">false</IsRestartAtRespawn>
+				<IsRemoveAtRespawn type="Bool">false</IsRemoveAtRespawn>
+				<UseInitialAnim type="Bool">false</UseInitialAnim>
+				<StartBlendDuration type="Float">0</StartBlendDuration>
+				<StopBlendDuration type="Float">0</StopBlendDuration>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>E3BB88B9-43B5-B3EF-823C-5BA1ED8FE416</Uuid>
+			<Name>|level_transition_manager1|event|start_transition_event</Name>
+			<Lox>event_flag</Lox>
+			<Parent>4631CA28-4469-A075-1034-C787FF94AB76</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Activated type="Bool">false</Activated>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+		<LevelObject>
+			<Uuid>9D8BA11C-4CC3-74A6-7289-8CB1E83FEFEF</Uuid>
+			<Name>|level_transition_manager1|event|start_level_load_event</Name>
+			<Lox>event_flag</Lox>
+			<Parent>4631CA28-4469-A075-1034-C787FF94AB76</Parent>
+			<Attributes>
+				<Position type="Vector3">0 0 0</Position>
+				<Activated type="Bool">false</Activated>
+				<SkipInitialEnter type="Bool">false</SkipInitialEnter>
+				<AllowPhotoModeUpdate type="Bool">false</AllowPhotoModeUpdate>
+				<Invert type="Bool">false</Invert>
+			</Attributes>
+		</LevelObject>
+	</LevelObjects>
+	<Resources>
+		<Odx>prein/bg/odx/skybox_nx_pd_cloudy_daylight</Odx>
+		<Odx>prein/bg/odx/skybox_nx_pd_space_cmn</Odx>
+		<Odx>prein/characters/odx/astro</Odx>
+		<Odx>prein/common/odx/controller_ship_art</Odx>
+		<Odx>prein/common/odx/level_transition_manager</Odx>
+		<Odx>prein/effects/odx/transition_cloud_scroll</Odx>
+		<Spx>prein/spx/transition_next</Spx>
+		<Lox>bg</Lox>
+		<Lox>controller_ship_v2</Lox>
+		<Lox>event_flag</Lox>
+		<Lox>gamemode_controller_ship</Lox>
+		<Lox>hero_locator</Lox>
+		<Lox>joint</Lox>
+		<Lox>level_transition_manager</Lox>
+		<Lox>light_directional</Lox>
+		<Lox>scene_param</Lox>
+		<Lox>sky_ibl</Lox>
+	</Resources>
+	<References>
+		<OdxAnim>transition_cloud_scroll:play</OdxAnim>
+	</References>
+</Level>

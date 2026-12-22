@@ -1,0 +1,480 @@
+<LevelObjectDefinition>
+	<ShapeType>ODX</ShapeType>
+	<Odx>jungle_temple_miniboss</Odx>
+	<Color>1.0 1.0 1.0 1.0</Color>
+	<Height>1.0</Height>
+	<Resources />
+	<Attributes>
+		<Attribute>
+			<Name>Odx</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>Position</Name>
+			<Type>Vector3</Type>
+			<Value>0.0 0.0 0.0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Rotation</Name>
+			<Type>Quat</Type>
+			<Value>0.0 0.0 0.0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Scale</Name>
+			<Type>Vector3</Type>
+			<Value>0.0 0.0 0.0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>OdxTex</Name>
+			<Type>String</Type>
+			<Value />
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>OdxMaterial</Name>
+			<Type>String</Type>
+			<Value />
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>ModelAttribute</Name>
+			<Type>String</Type>
+			<Value />
+			<Hidden>true</Hidden>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>OcclusionType</Name>
+			<Type>Enum</Type>
+			<Value>4</Value>
+			<EnumName>None=0:Dither=1:Object=2:Wall=3:Derived=4</EnumName>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>ShadowCastMode</Name>
+			<Type>Enum</Type>
+			<Value>0</Value>
+			<EnumName>Normal=0:DisableAll=1</EnumName>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>DisableRenderReflection</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+			<Hidden>true</Hidden>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>HasGiMesh</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+			<Hidden>true</Hidden>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>SpawnJumpTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>CancelSpawnTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+			<Hidden>true</Hidden>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>SpawnJumpDelay</Name>
+			<Type>Float</Type>
+			<Value>0.0</Value>
+			<Min>-10000.0</Min>
+			<Max>10000.0</Max>
+			<Step>0.1</Step>
+		</Attribute>
+		<Attribute>
+			<Name>SpawnJumpLocator</Name>
+			<Type>Link</Type>
+			<Value />
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>SpawnJumpHeight</Name>
+			<Type>Float</Type>
+			<Value>0.5</Value>
+			<Hidden>true</Hidden>
+			<Min>-10000.0</Min>
+			<Max>10000.0</Max>
+			<Step>0.1</Step>
+		</Attribute>
+		<Attribute>
+			<Name>SpawnJumpLookAt</Name>
+			<Type>Bool</Type>
+			<Value>0</Value>
+			<Hidden>true</Hidden>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>ChaseArea</Name>
+			<Type>Link</Type>
+			<Value />
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>EventFinalHeld</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventFinalTakeGpu</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventFinalJumpOnGpu</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>ChaseStartTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>ChaseStartDelay</Name>
+			<Type>Float</Type>
+			<Value>0.0</Value>
+			<Hidden>true</Hidden>
+			<Min>-10000.0</Min>
+			<Max>10000.0</Max>
+			<Step>0.1</Step>
+		</Attribute>
+		<Attribute>
+			<Name>Is2DMode</Name>
+			<Type>Bool</Type>
+			<Value>0</Value>
+			<Hidden>true</Hidden>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>AttachModel1</Name>
+			<Type>String</Type>
+			<Value />
+			<Hidden>true</Hidden>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>AttachNode1</Name>
+			<Type>String</Type>
+			<Value />
+			<Hidden>true</Hidden>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>AttachModel2</Name>
+			<Type>String</Type>
+			<Value />
+			<Hidden>true</Hidden>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>AttachNode2</Name>
+			<Type>String</Type>
+			<Value />
+			<Hidden>true</Hidden>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>FinalBattleBossStartPos</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>NoCoin</Name>
+			<Type>Bool</Type>
+			<Value>0</Value>
+			<Hidden>true</Hidden>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>EventBossStartDie</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>StartPointLocator</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>Path</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>MoveSpeedAccelOnStart</Name>
+			<Type>Float</Type>
+			<Value>1.0</Value>
+			<Min>-10000.0</Min>
+			<Max>10000.0</Max>
+			<Step>0.1</Step>
+		</Attribute>
+		<Attribute>
+			<Name>MoveSpeedOnPath</Name>
+			<Type>Float</Type>
+			<Value>1.0</Value>
+			<Min>-10000.0</Min>
+			<Max>10000.0</Max>
+			<Step>0.1</Step>
+		</Attribute>
+		<Attribute>
+			<Name>InitialDelayTime</Name>
+			<Type>Float</Type>
+			<Value>0.0</Value>
+			<Min>-10000.0</Min>
+			<Max>10000.0</Max>
+			<Step>0.1</Step>
+		</Attribute>
+		<Attribute>
+			<Name>DebugTriggerShortcutToFinalBattle</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>FinalBattleGpuStartPos</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>FinalBattleGoalStartPos</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>CameraPath</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>JumpOnGoalTargetTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>LaserObjectTemplate</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>MinionObjectTemplate</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EndPointLocator</Name>
+			<Type>Link</Type>
+			<Value />
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>Gpu</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>Goal</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventFlagFirstAppear</Name>
+			<Type>Link</Type>
+			<Value />
+			<UseRange>false</UseRange>
+		</Attribute>
+	</Attributes>
+	<DisplayAttributes>
+		<Attribute>
+			<ScreenName>Base</ScreenName>
+			<Attribute>
+				<Name>ShadowCastMode</Name>
+				<ScreenName>ShadowCastMode</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>DisableRenderReflection</Name>
+				<ScreenName>DisableRenderReflection</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>HasGiMesh</Name>
+				<ScreenName>HasGiMesh</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>SpawnJumpLookAt</Name>
+				<ScreenName>SpawnJumpLookAt</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>Is2DMode</Name>
+				<ScreenName>Is2DMode</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>ChaseArea</Name>
+				<ScreenName>ChaseArea</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>ChaseStartTrigger</Name>
+				<ScreenName>ChaseStartTrigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>ChaseStartDelay</Name>
+				<ScreenName>ChaseStartDelay</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>AttachModel1</Name>
+				<ScreenName>AttachModel1</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>AttachNode1</Name>
+				<ScreenName>AttachNode1</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>AttachModel2</Name>
+				<ScreenName>AttachModel2</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>AttachNode2</Name>
+				<ScreenName>AttachNode2</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>NoCoin</Name>
+				<ScreenName>NoCoin</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Spawn</ScreenName>
+			<Attribute>
+				<Name>SpawnJumpTrigger</Name>
+				<ScreenName>SpawnJumpTrigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>SpawnJumpDelay</Name>
+				<ScreenName>SpawnJumpDelay</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>SpawnJumpLocator</Name>
+				<ScreenName>SpawnJumpLocator</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>SpawnJumpHeight</Name>
+				<ScreenName>SpawnJumpHeight</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>CancelSpawnTrigger</Name>
+				<ScreenName>CancelSpawnTrigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>StartPointLocator</Name>
+				<ScreenName>StartPointLocator</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Event</ScreenName>
+			<Attribute>
+				<Name>EventFlagFirstAppear</Name>
+				<ScreenName>FirstAppear</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventFinalJumpOnGpu</Name>
+				<ScreenName>FinalJumpOnGpu</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventFinalTakeGpu</Name>
+				<ScreenName>FinalTakeGpu</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventFinalHeld</Name>
+				<ScreenName>FinalHeld</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventBossStartDie</Name>
+				<ScreenName>StartDie</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Path</ScreenName>
+			<Attribute>
+				<Name>Path</Name>
+				<ScreenName>Path</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>InitialDelayTime</Name>
+				<ScreenName>Initial Delay Time</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>MoveSpeedAccelOnStart</Name>
+				<ScreenName>MoveSpeedAccelOnStart</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>MoveSpeedOnPath</Name>
+				<ScreenName>MoveSpeedOnPath</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>CameraPath</Name>
+				<ScreenName>Camera Path</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Laser Attack</ScreenName>
+			<Attribute>
+				<Name>LaserObjectTemplate</Name>
+				<ScreenName>LaserObjectTemplate</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Minion Attack</ScreenName>
+			<Attribute>
+				<Name>MinionObjectTemplate</Name>
+				<ScreenName>MinionObjectTemplate</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Final Battle</ScreenName>
+			<Attribute>
+				<Name>JumpOnGoalTargetTrigger</Name>
+				<ScreenName>SceneStartTrigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EndPointLocator</Name>
+				<ScreenName>EndPointLocator</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>FinalBattleBossStartPos</Name>
+				<ScreenName>BossStartPos Locator</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>Gpu</Name>
+				<ScreenName>GPU (first time)</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>FinalBattleGpuStartPos</Name>
+				<ScreenName>GpuStartPos Locator</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>Goal</Name>
+				<ScreenName>Goal (second time)</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>FinalBattleGoalStartPos</Name>
+				<ScreenName>GoalStartPos Locator</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Debug</ScreenName>
+			<Expanted>false</Expanted>
+			<Attribute>
+				<Name>DebugTriggerShortcutToFinalBattle</Name>
+				<ScreenName>[Debug] Trigger ShortcutToFinalBattle</ScreenName>
+			</Attribute>
+		</Attribute>
+	</DisplayAttributes>
+</LevelObjectDefinition>

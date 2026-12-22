@@ -1,0 +1,201 @@
+<LevelObjectDefinition>
+	<ShapeType>ODX</ShapeType>
+	<Odx>enemy_spitter_oil</Odx>
+	<Color>1.0 1.0 1.0 1.0</Color>
+	<Height>1.0</Height>
+	<Resources>
+		<Odx>prein/common/odx/gatcha_capsule_can</Odx>
+		<Odx>prein/bg/odx/beach_sandcastel_bucket</Odx>
+		<Odx>prein/bg/odx/beach_sandcastel_shovel_c</Odx>
+		<Odx>prein/bg/odx/beach_chell_b~~color_1</Odx>
+		<Odx>prein/bg/odx/beach_seaweed_c</Odx>
+		<Odx>prein/bg/odx/beach_starfish</Odx>
+		<Odx>prein/bg/odx/labo_beach_ball</Odx>
+		<Odx>prein/proto/odx/fluid_debug_sphere_oil</Odx>
+		<Odx>prein/bg/odx/beach_sandcastel_pot</Odx>
+		<Odx>prein/characters/odx/enemy_spitted_oil_proto</Odx>
+		<Odx>prein/characters/odx/enemy_ironball_ball</Odx>
+		<Odx>prein/characters/odx/enemy_ironball_ball_broken</Odx>
+		<Odx>prein/bg/odx/garbage_bottle_oil_a~~alien</Odx>
+		<Odx>prein/bg/odx/garbage_pet_bottles_b~~alien</Odx>
+		<Odx>prein/bg/odx/garbage_glass_bottle_a</Odx>
+		<Odx>prein/bg/odx/garbage_bottle_oil_a</Odx>
+		<Odx>prein/common/odx/ps5_builder_spray~~alien</Odx>
+		<Odx>prein/bg/odx/garbage_can_a~~alien</Odx>
+		<Odx>prein/bg/odx/garbage_glass_bottle_a~~alien</Odx>
+		<Odx>prein/characters/odx/enemy_spike_ironball_2</Odx>
+		<Lox>interactive_water_generator</Lox>
+	</Resources>
+	<Attributes>
+		<Attribute>
+			<Name>Position</Name>
+			<Type>Vector3</Type>
+			<Value>0.0 0.0 0.0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Rotation</Name>
+			<Type>Quat</Type>
+			<Value>0.0 0.0 0.0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>ChaseArea</Name>
+			<Type>Link</Type>
+			<Value />
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>ChaseStartDelay</Name>
+			<Type>Float</Type>
+			<Value>0.0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>EventBattleFinished</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>ChaseStartTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>AttackActionType</Name>
+			<Type>Enum</Type>
+			<Value>0</Value>
+			<EnumName>ShootOilBall=0:ShootSpikeBall=1</EnumName>
+		</Attribute>
+		<Attribute>
+			<Name>SpikeBallModel</Name>
+			<Type>String</Type>
+			<Value />
+			<Semantic>ODX</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>SpikeBallBrokenModel</Name>
+			<Type>String</Type>
+			<Value />
+			<Semantic>ODX</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>EventBattleStarted</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventWhileInBattle</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>GarbageObjectCounter</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>DeleteObjectsOnSpawn</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>IgnoreCollisionObjects</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>Scale</Name>
+			<Type>Vector3</Type>
+			<Value>0.0 0.0 0.0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Odx</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>SpawnJumpTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>SpawnJumpDelay</Name>
+			<Type>Float</Type>
+			<Value>0.0</Value>
+		</Attribute>
+	</Attributes>
+	<DisplayAttributes>
+		<Attribute>
+			<ScreenName>Enemy Basic Information</ScreenName>
+			<Attribute>
+				<Name>SpawnJumpTrigger</Name>
+				<ScreenName>SpawnJumpTrigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>SpawnJumpDelay</Name>
+				<ScreenName>SpawnJumpDelay</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>ChaseArea</Name>
+				<ScreenName>ChaseArea</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>ChaseStartTrigger</Name>
+				<ScreenName>ChaseStartTrigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>ChaseStartDelay</Name>
+				<ScreenName>ChaseStartDelay</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Before Battle Sequence</ScreenName>
+			<Attribute>
+				<Name>GarbageObjectCounter</Name>
+				<ScreenName>Garbage Object Counter</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>DeleteObjectsOnSpawn</Name>
+				<ScreenName>DeleteObjectsOnSpawn</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Attack</ScreenName>
+			<Attribute>
+				<Name>AttackActionType</Name>
+				<ScreenName>AttackActionType</ScreenName>
+			</Attribute>
+			<Attribute>
+				<ScreenName>Spike Ball</ScreenName>
+				<Attribute>
+					<Name>SpikeBallModel</Name>
+					<ScreenName>Ball Model</ScreenName>
+				</Attribute>
+				<Attribute>
+					<Name>SpikeBallBrokenModel</Name>
+					<ScreenName>Broken Model</ScreenName>
+				</Attribute>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Events</ScreenName>
+			<Attribute>
+				<Name>EventBattleStarted</Name>
+				<ScreenName>BattleStarted</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventWhileInBattle</Name>
+				<ScreenName>WhileInBattle</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventBattleFinished</Name>
+				<ScreenName>BattleFinished</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Physics</ScreenName>
+			<Attribute>
+				<Name>IgnoreCollisionObjects</Name>
+				<ScreenName>IgnoreCollisionObjects</ScreenName>
+			</Attribute>
+		</Attribute>
+	</DisplayAttributes>
+</LevelObjectDefinition>

@@ -1,0 +1,224 @@
+<LevelObjectDefinition>
+	<ShapeType>Sphere</ShapeType>
+	<Odx />
+	<Color>1.0 0.078 0.494 0.2</Color>
+	<Height>1.0</Height>
+	<Resources />
+	<Attributes>
+		<Attribute>
+			<Name>Odx</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>Position</Name>
+			<Type>Vector3</Type>
+			<Value>0 0 0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Rotation</Name>
+			<Type>Quat</Type>
+			<Value>0 0 0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Scale</Name>
+			<Type>Vector3</Type>
+			<Value>1 1 1</Value>
+		</Attribute>
+		<Attribute>
+			<Name>OdxTex</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>OdxMaterial</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>ModelAttribute</Name>
+			<Type>String</Type>
+			<Value />
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>OcclusionType</Name>
+			<Type>Enum</Type>
+			<Value>Derived</Value>
+			<EnumName>None=0:Dither=1:Object=2:Wall=3:Derived=4</EnumName>
+		</Attribute>
+		<Attribute>
+			<Name>ShadowCastMode</Name>
+			<Type>Enum</Type>
+			<Value>Normal</Value>
+			<EnumName>Normal=0:DisableAll=1</EnumName>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>DisableRenderReflection</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>HasGiMesh</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>Type</Name>
+			<Type>Enum</Type>
+			<Value>Impact</Value>
+			<EnumName>Impact=0:JumpToLocator=1:Velocity=2:ImpactAndStop=4</EnumName>
+		</Attribute>
+		<Attribute>
+			<Name>HeroJumpToLocatorAnimType</Name>
+			<Type>Enum</Type>
+			<Value>Default</Value>
+			<EnumName>Default=0:Fall=1</EnumName>
+		</Attribute>
+		<Attribute>
+			<Name>StartTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>StartDelay</Name>
+			<Type>Float</Type>
+			<Value>0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>StopTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>StopDelay</Name>
+			<Type>Float</Type>
+			<Value>0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Height</Name>
+			<Type>Float</Type>
+			<Value>0.3</Value>
+		</Attribute>
+		<Attribute>
+			<Name>JumpArea</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>JumpLocator</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>JumpHeight</Name>
+			<Type>Float</Type>
+			<Value>-1</Value>
+		</Attribute>
+		<Attribute>
+			<Name>JumpGravity</Name>
+			<Type>Float</Type>
+			<Value>-1</Value>
+		</Attribute>
+		<Attribute>
+			<Name>CheckLand</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Velocity</Name>
+			<Type>Vector3</Type>
+			<Value>0 0 0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>IgnoreObjects</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+	</Attributes>
+	<DisplayAttributes>
+		<Attribute>
+			<Name>DisableRenderReflection</Name>
+			<ScreenName>DisableRenderReflection</ScreenName>
+		</Attribute>
+		<Attribute>
+			<Name>ShadowCastMode</Name>
+			<ScreenName>ShadowCastMode</ScreenName>
+		</Attribute>
+		<Attribute>
+			<Name>HasGiMesh</Name>
+			<ScreenName>HasGiMesh</ScreenName>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Common</ScreenName>
+			<Attribute>
+				<Name>Type</Name>
+				<ScreenName>Type</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>StartTrigger</Name>
+				<ScreenName>Start Trigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>StartDelay</Name>
+				<ScreenName>Start Delay</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>StopTrigger</Name>
+				<ScreenName>Stop Trigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>StopDelay</Name>
+				<ScreenName>Stop Delay</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>IgnoreObjects</Name>
+				<ScreenName>Ignored Objects</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Impact</ScreenName>
+			<Attribute>
+				<Name>Height</Name>
+				<ScreenName>Height</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>JumpToLocator</ScreenName>
+			<Attribute>
+				<Name>HeroJumpToLocatorAnimType</Name>
+				<ScreenName>Anim Type</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>JumpArea</Name>
+				<ScreenName>Jump Area</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>JumpLocator</Name>
+				<ScreenName>Jump Locator</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>JumpHeight</Name>
+				<ScreenName>Jump Height</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>JumpGravity</Name>
+				<ScreenName>Jump Gravity</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>CheckLand</Name>
+				<ScreenName>Check Land</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Velocity</ScreenName>
+			<Attribute>
+				<Name>Velocity</Name>
+				<ScreenName>Velocity</ScreenName>
+			</Attribute>
+		</Attribute>
+	</DisplayAttributes>
+</LevelObjectDefinition>

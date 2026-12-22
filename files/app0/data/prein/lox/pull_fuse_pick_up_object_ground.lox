@@ -1,0 +1,246 @@
+<LevelObjectDefinition>
+	<ShapeType>ODX</ShapeType>
+	<Odx>fuse_a_base</Odx>
+	<Scale>0.22</Scale>
+	<Color>1.0 1.0 1.0 1.0</Color>
+	<Height>1.0</Height>
+	<Resources />
+	<Attributes>
+		<Attribute>
+			<Name>Odx</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>Position</Name>
+			<Type>Vector3</Type>
+			<Value>0.0 0.0 0.0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Rotation</Name>
+			<Type>Quat</Type>
+			<Value>0.0 0.0 0.0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Scale</Name>
+			<Type>Vector3</Type>
+			<Value>0.0 0.0 0.0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>OdxTex</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>OdxMaterial</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>ModelAttribute</Name>
+			<Type>String</Type>
+			<Value />
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>OcclusionType</Name>
+			<Type>Enum</Type>
+			<Value>4</Value>
+			<EnumName>None=0:Dither=1:Object=2:Wall=3:Derived=4</EnumName>
+		</Attribute>
+		<Attribute>
+			<Name>DisableRenderReflection</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+		</Attribute>
+		<Attribute>
+			<Name>HasGiMesh</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>HasCollision</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Landable</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>Type</Name>
+			<Type>Enum</Type>
+			<Value>0</Value>
+			<EnumName>Grab=0:Quick=1:Long=2:SuperQuick=3:Special=4:QuickGrab=5</EnumName>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>CameraType</Name>
+			<Type>Enum</Type>
+			<Value>0</Value>
+			<EnumName>None=0:DirectionZ=1</EnumName>
+		</Attribute>
+		<Attribute>
+			<Name>FuseOdx</Name>
+			<Type>String</Type>
+			<Value>fuse_a_plug</Value>
+			<Semantic>ODX</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>BrokenFuseOdx</Name>
+			<Type>String</Type>
+			<Value>fuse_a_broken</Value>
+			<Semantic>ODX</Semantic>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>SpawnTime</Name>
+			<Type>Float</Type>
+			<Value>-1.0</Value>
+			<Min>-10000</Min>
+			<Max>10000</Max>
+			<Step>0.1</Step>
+		</Attribute>
+		<Attribute>
+			<Name>CoinNum</Name>
+			<Type>Int</Type>
+			<Value>5</Value>
+			<Min>-10000</Min>
+			<Max>10000</Max>
+			<Step>1</Step>
+		</Attribute>
+		<Attribute>
+			<Name>SpawnTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>SpawnDelay</Name>
+			<Type>Float</Type>
+			<Value>0.0</Value>
+			<Min>-10000</Min>
+			<Max>10000</Max>
+			<Step>0.1</Step>
+		</Attribute>
+		<Attribute>
+			<Name>SpawnCheckHeroGrab</Name>
+			<Type>Bool</Type>
+			<Value>0</Value>
+			<UseRange>false</UseRange>
+		</Attribute>
+		<Attribute>
+			<Name>GrabbableTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>DisableShadow</Name>
+			<Type>Bool</Type>
+			<Value>0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>OnlineShapesMode</Name>
+			<Type>Bool</Type>
+			<Value>0</Value>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>PickUpObject</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>IsPickUpQuick</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+			<UseRange>false</UseRange>
+		</Attribute>
+	</Attributes>
+	<DisplayAttributes>
+		<Attribute>
+			<ScreenName>Common</ScreenName>
+			<Expanted>false</Expanted>
+			<Attribute>
+				<Name>HasGiMesh</Name>
+				<ScreenName>HasGiMesh</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>HasCollision</Name>
+				<ScreenName>Has Collision</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>Landable</Name>
+				<ScreenName>Landable</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>DisableShadow</Name>
+				<ScreenName>DisableShadow</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>DisableRenderReflection</Name>
+				<ScreenName>DisableRenderReflection</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Pull / PickUp</ScreenName>
+			<Attribute>
+				<Name>Type</Name>
+				<ScreenName>Type</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>FuseOdx</Name>
+				<ScreenName>Fuse Odx</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>BrokenFuseOdx</Name>
+				<ScreenName>Broken Fuse Odx</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>PickUpObject</Name>
+				<ScreenName>Pick Up Object</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>IsPickUpQuick</Name>
+				<ScreenName>Is Quick</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>CameraType</Name>
+				<ScreenName>Camera Type</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GrabbableTrigger</Name>
+				<ScreenName>Grabbable Trigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>CoinNum</Name>
+				<ScreenName>Coin Num</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>OnlineShapesMode</Name>
+				<ScreenName>Online Shapes Mode</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Spawn</ScreenName>
+			<Attribute>
+				<Name>SpawnTrigger</Name>
+				<ScreenName>Trigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>SpawnDelay</Name>
+				<ScreenName>Delay</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>SpawnTime</Name>
+				<ScreenName>Timer</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>SpawnCheckHeroGrab</Name>
+				<ScreenName>CheckHeroGrab</ScreenName>
+			</Attribute>
+		</Attribute>
+	</DisplayAttributes>
+</LevelObjectDefinition>

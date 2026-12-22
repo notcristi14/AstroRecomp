@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Properties>
+	<Manager>
+		<DefaultTimeStop>
+			<Physics>
+				<LinearDamping type="float" min="0.000000" max="1000.000000" unit="0.100000">3.000000</LinearDamping>
+				<AngularDamping type="float" min="0.000000" max="1000.000000" unit="0.100000">3.000000</AngularDamping>
+				<MaxLinearVelocityInStopping type="float" min="0.000000" max="1000.000000" unit="0.100000">1.000000</MaxLinearVelocityInStopping>
+				<MaxAngularVelocityInStopping type="float" min="0.000000" max="1000.000000" unit="1.000000">180.000000</MaxAngularVelocityInStopping>
+				<MaxLinearVelocityAfterStopping type="float" min="0.000000" max="1000.000000" unit="0.100000">340.000000</MaxLinearVelocityAfterStopping>
+				<MaxAngularVelocityAfterStopping type="float" min="0.000000" max="1000.000000" unit="1.000000">1000.000000</MaxAngularVelocityAfterStopping>
+			</Physics>
+			<WhenBroken>
+				<DeltaTimeMultiplierScale type="float" min="0.000000" max="1000.000000" unit="0.100000">20.000000</DeltaTimeMultiplierScale>
+			</WhenBroken>
+			<Sound>
+				<PitchDown>
+					<ForStopper type="float" min="0.000000" max="100.000000" unit="0.010000">0.660000</ForStopper>
+					<ForAllOthers type="float" min="0.000000" max="100.000000" unit="0.010000">0.450000</ForAllOthers>
+				</PitchDown>
+			</Sound>
+		</DefaultTimeStop>
+	</Manager>
+	<Powerup>
+		<UseLongTimeStop type="bool">0</UseLongTimeStop>
+		<ShortTimeStop>
+			<DeltaTimeMultiplier type="float" min="0.000000" max="1000.000000" unit="0.001000">0.008000</DeltaTimeMultiplier>
+			<StopDuration type="float" min="0.000000" max="1000.000000" unit="0.100000">5.500000</StopDuration>
+			<BlendDurationIn type="float" min="0.010000" max="1000.000000" unit="0.010000">0.100000</BlendDurationIn>
+			<BlendDurationOut type="float" min="0.010000" max="1000.000000" unit="0.010000">0.300000</BlendDurationOut>
+			<HurryupDuration type="float" min="0.000000" max="1000.000000" unit="0.100000">2.000000</HurryupDuration>
+			<AlarmDuration type="float" min="0.000000" max="1000.000000" unit="0.100000">1.000000</AlarmDuration>
+			<DispTimerHud type="bool">0</DispTimerHud>
+		</ShortTimeStop>
+		<LongTimeStop>
+			<DeltaTimeMultiplier type="float" min="0.000000" max="1000.000000" unit="0.001000">0.008000</DeltaTimeMultiplier>
+			<StopDuration type="float" min="0.000000" max="1000.000000" unit="0.100000">9.000000</StopDuration>
+			<BlendDurationIn type="float" min="0.010000" max="1000.000000" unit="0.010000">0.300000</BlendDurationIn>
+			<BlendDurationOut type="float" min="0.010000" max="1000.000000" unit="0.010000">0.300000</BlendDurationOut>
+			<HurryupDuration type="float" min="0.000000" max="1000.000000" unit="0.100000">2.500000</HurryupDuration>
+			<AlarmDuration type="float" min="0.000000" max="1000.000000" unit="0.100000">1.200000</AlarmDuration>
+			<DispTimerHud type="bool">1</DispTimerHud>
+		</LongTimeStop>
+		<Equipments>
+			<Backpack>
+				<Scale type="float" min="0.000000" max="10.000000" unit="0.010000">1.000000</Scale>
+				<LocalPosition type="vector3" min="-10.000000:-10.000000:-10.000000" max="10.000000:10.000000:10.000000" unit="0.010000:0.010000:0.010000">0.000000 -0.020000 -0.130000</LocalPosition>
+				<LocalRotation type="vector3" min="-180.000000:-180.000000:-180.000000" max="180.000000:180.000000:180.000000" unit="1.000000:1.000000:1.000000">10.000000 0.000000 0.000000</LocalRotation>
+			</Backpack>
+			<GoogleUp>
+				<Scale type="float" min="0.000000" max="10.000000" unit="0.010000">1.000000</Scale>
+				<LocalPosition type="vector3" min="-10.000000:-10.000000:-10.000000" max="10.000000:10.000000:10.000000" unit="0.010000:0.010000:0.010000">0.000000 0.110000 0.060000</LocalPosition>
+				<LocalRotation type="vector3" min="-180.000000:-180.000000:-180.000000" max="180.000000:180.000000:180.000000" unit="1.000000:1.000000:1.000000">-34.000000 0.000000 0.000000</LocalRotation>
+			</GoogleUp>
+			<GoogleDown>
+				<Scale type="float" min="0.000000" max="10.000000" unit="0.010000">1.000000</Scale>
+				<LocalPosition type="vector3" min="-10.000000:-10.000000:-10.000000" max="10.000000:10.000000:10.000000" unit="0.010000:0.010000:0.010000">0.000000 0.000000 0.000000</LocalPosition>
+				<LocalRotation type="vector3" min="-180.000000:-180.000000:-180.000000" max="180.000000:180.000000:180.000000" unit="1.000000:1.000000:1.000000">0.000000 0.000000 0.000000</LocalRotation>
+			</GoogleDown>
+		</Equipments>
+		<AdaptiveTrigger>
+			<StartingTimeStop>
+				<StartPosition type="float" min="0.000000" max="1.000000" unit="0.100000">0.100000</StartPosition>
+				<EndPosition type="float" min="0.000000" max="1.000000" unit="0.100000">0.200000</EndPosition>
+				<Strength type="float" min="0.000000" max="1.000000" unit="0.100000">0.100000</Strength>
+			</StartingTimeStop>
+		</AdaptiveTrigger>
+	</Powerup>
+	<SpecialBehavior>
+		<BreakableGlass>
+			<DtMultiplierInStopping type="float" min="0.000000" max="1000.000000" unit="0.100000">100.000000</DtMultiplierInStopping>
+			<PieceTimeStepMultiplier type="float" min="0.000000" max="1000.000000" unit="0.100000">50.000000</PieceTimeStepMultiplier>
+		</BreakableGlass>
+		<SmallEnemy>
+			<RigidbodyTimeStepOnDamage type="float" min="0.000000" max="5000.000000" unit="1.000000">200.000000</RigidbodyTimeStepOnDamage>
+			<FlyDurationInDamageState type="float" min="0.000000" max="100.000000" unit="0.010000">0.070000</FlyDurationInDamageState>
+		</SmallEnemy>
+	</SpecialBehavior>
+	<Hud>
+		<PositionX type="float" min="-100.000000" max="100.000000" unit="0.100000">0.000000</PositionX>
+		<PositionY type="float" min="-100.000000" max="100.000000" unit="0.100000">8.000000</PositionY>
+		<Scale type="float" min="0.000000" max="100.000000" unit="0.010000">0.700000</Scale>
+	</Hud>
+</Properties>

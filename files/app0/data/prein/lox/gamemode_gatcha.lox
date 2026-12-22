@@ -1,0 +1,256 @@
+<LevelObjectDefinition>
+	<ShapeType>Locator</ShapeType>
+	<Odx />
+	<Color>1.0 1.0 1.0 1.0</Color>
+	<Height>1.0</Height>
+	<Resources>
+		<Odx>prein/common/odx/robotic_arm</Odx>
+		<Odx>prein/common/odx/gatcha_capsule</Odx>
+		<Odx>prein/common/odx/gatcha_capsule_break</Odx>
+		<Odx>prein/common/odx/gatcha_capsule_can</Odx>
+		<Odx>prein/common/odx/gatcha_capsule_metal</Odx>
+		<Odx>prein/common/odx/gatcha_capsule_metal_break</Odx>
+		<Odx>prein/common/odx/gatcha_capsule_rock</Odx>
+		<Odx>prein/common/odx/gatcha_capsule_rock_break</Odx>
+		<Odx>prein/common/odx/coin</Odx>
+		<Odx>prein/common/odx/gatcha_hand_reactor</Odx>
+		<Odx>prein/common/odx/gatcha_capsule_glass_01</Odx>
+		<Odx>prein/common/odx/gatcha_capsule_glass_01_break</Odx>
+		<Odx>prein/common/odx/camera</Odx>
+		<Odx>prein/common/odx/treasure_box_artifact</Odx>
+		<Odx>prein/common/odx/treasure_box_artifact_breakable</Odx>
+		<Odx>prein/effects/odx/ef_collection_complete_firework</Odx>
+		<Odx>prein/effects/odx/ef_collection_grabber_firework_01</Odx>
+		<Odx>prein/ui/odx/gatcha_prop_player</Odx>
+		<Odx>prein/proto/odx/blueprint_proto</Odx>
+	</Resources>
+	<Attributes>
+		<Attribute>
+			<Name>Odx</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>Position</Name>
+			<Type>Vector3</Type>
+			<Value>0 0 0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Rotation</Name>
+			<Type>Quat</Type>
+			<Value>0 0 0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Scale</Name>
+			<Type>Vector3</Type>
+			<Value>1 1 1</Value>
+		</Attribute>
+		<Attribute>
+			<Name>OdxTex</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>OdxMaterial</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>ModelAttribute</Name>
+			<Type>String</Type>
+			<Value />
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>OcclusionType</Name>
+			<Type>Enum</Type>
+			<Value>Derived</Value>
+			<EnumName>None=0:Dither=1:Object=2:Wall=3:Derived=4</EnumName>
+		</Attribute>
+		<Attribute>
+			<Name>ShadowCastMode</Name>
+			<Type>Enum</Type>
+			<Value>Normal</Value>
+			<EnumName>Normal=0:DisableAll=1</EnumName>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>DisableRenderReflection</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>HasGiMesh</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>IsDefaultGameMode</Name>
+			<Type>Bool</Type>
+			<Value>0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>DisableSoundBussSwitching</Name>
+			<Type>Bool</Type>
+			<Value>0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>GatchaMachine</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>HeroDestinationLocator</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>GatchaInGameTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>GatchaNotInGameTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>GatchaExitEventFlag</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>PropLightEventFlag</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>PropFullSetLightEventFlag</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>BlueprintLightEventFlag</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>PullLeverEventFlag</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>HoldCapsuleEventFlag</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>UiLevel</Name>
+			<Type>Level</Type>
+			<Value />
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>CollectibleViewerItemLevel</Name>
+			<Type>Level</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>SoundBussName</Name>
+			<Type>ConstString</Type>
+			<Value>multi_platformer_buss</Value>
+			<Hidden>true</Hidden>
+		</Attribute>
+	</Attributes>
+	<DisplayAttributes>
+		<Attribute>
+			<ScreenName>Game Mode</ScreenName>
+			<Attribute>
+				<Name>DisableRenderReflection</Name>
+				<ScreenName>DisableRenderReflection</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>HasGiMesh</Name>
+				<ScreenName>HasGiMesh</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>IsDefaultGameMode</Name>
+				<ScreenName>IsDefaultGameMode</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>DisableSoundBussSwitching</Name>
+				<ScreenName>DisableSoundBussSwitching</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>SoundBussName</Name>
+				<ScreenName>SoundBussName</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>ShadowCastMode</Name>
+				<ScreenName>ShadowCastMode</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Gatcha</ScreenName>
+			<Attribute>
+				<Name>GatchaMachine</Name>
+				<ScreenName>GatchaMachine</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>HeroDestinationLocator</Name>
+				<ScreenName>HeroDestinationLocator</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GatchaInGameTrigger</Name>
+				<ScreenName>GatchaInGameTrigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GatchaNotInGameTrigger</Name>
+				<ScreenName>GatchaNotInGameTrigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>UiLevel</Name>
+				<ScreenName>UiLevel</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Event Flag</ScreenName>
+			<Attribute>
+				<Name>GatchaExitEventFlag</Name>
+				<ScreenName>GatchaExit</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>PropLightEventFlag</Name>
+				<ScreenName>PropLight</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>PropFullSetLightEventFlag</Name>
+				<ScreenName>PropFullSetLight</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>PullLeverEventFlag</Name>
+				<ScreenName>PullLever</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>HoldCapsuleEventFlag</Name>
+				<ScreenName>HoldCapsule</ScreenName>
+			</Attribute>
+			<Attribute>
+				<ScreenName>Deprecated</ScreenName>
+				<Attribute>
+					<Name>BlueprintLightEventFlag</Name>
+					<ScreenName>BlueprintLight</ScreenName>
+				</Attribute>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>CollectibleItem</ScreenName>
+			<Attribute>
+				<Name>CollectibleViewerItemLevel</Name>
+				<ScreenName>CollectibleViewerItemLevel</ScreenName>
+			</Attribute>
+		</Attribute>
+	</DisplayAttributes>
+</LevelObjectDefinition>

@@ -1,0 +1,375 @@
+<LevelObjectDefinition>
+	<ShapeType>ODX</ShapeType>
+	<Odx>enemy_pirate_mini_boss</Odx>
+	<Color>1.0 1.0 1.0 1.0</Color>
+	<Height>1.0</Height>
+	<Resources>
+		<Odx>prein/common/odx/climbing_hold_normal</Odx>
+		<Odx>prein/common/odx/climbing_hold_suspension_prototype</Odx>
+		<Odx>prein/common/odx/big_hand_block</Odx>
+		<Odx>prein/common/odx/big_hand_block_coin</Odx>
+		<Odx>prein/common/odx/big_hand_moving_block</Odx>
+	</Resources>
+	<Attributes>
+		<Attribute>
+			<Name>Odx</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>Position</Name>
+			<Type>Vector3</Type>
+			<Value>0 0 0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Rotation</Name>
+			<Type>Quat</Type>
+			<Value>0 0 0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>Scale</Name>
+			<Type>Vector3</Type>
+			<Value>1 1 1</Value>
+		</Attribute>
+		<Attribute>
+			<Name>OdxTex</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>OdxMaterial</Name>
+			<Type>String</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>ModelAttribute</Name>
+			<Type>String</Type>
+			<Value />
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>OcclusionType</Name>
+			<Type>Enum</Type>
+			<Value>Derived</Value>
+			<EnumName>None=0:Dither=1:Object=2:Wall=3:Derived=4</EnumName>
+		</Attribute>
+		<Attribute>
+			<Name>ShadowCastMode</Name>
+			<Type>Enum</Type>
+			<Value>Normal</Value>
+			<EnumName>Normal=0:DisableAll=1</EnumName>
+		</Attribute>
+		<Attribute>
+			<Name>DisableRenderReflection</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>HasGiMesh</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+			<Hidden>true</Hidden>
+		</Attribute>
+		<Attribute>
+			<Name>StartTrigger</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>StartTriggerDelay</Name>
+			<Type>Float</Type>
+			<Value>0</Value>
+		</Attribute>
+		<Attribute>
+			<Name>SetUpClimbingBlocks</Name>
+			<Type>Bool</Type>
+			<Value>1</Value>
+		</Attribute>
+		<Attribute>
+			<Name>ClimbingHoldMoving</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>ClimbingHoldMovingPath</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>ChestAttackCollision</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>Goal</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>GoalObject</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>GoalLocator</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>LegArmor</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>GoalDummyOdx</Name>
+			<Type>String</Type>
+			<Value />
+			<Semantic>ODX</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>GoalWaitAnim</Name>
+			<Type>String</Type>
+			<Value />
+			<Semantic>Animation</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>GoalBossAnim</Name>
+			<Type>String</Type>
+			<Value />
+			<Semantic>Animation</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>GoalFlyAnim</Name>
+			<Type>String</Type>
+			<Value />
+			<Semantic>Animation</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>GoalLandAnim</Name>
+			<Type>String</Type>
+			<Value />
+			<Semantic>Animation</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>GoalIdleAnim</Name>
+			<Type>String</Type>
+			<Value />
+			<Semantic>Animation</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>ShockwaveOdx</Name>
+			<Type>String</Type>
+			<Value />
+			<Semantic>ODX</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>SmallStoneOdx</Name>
+			<Type>String</Type>
+			<Value>boulders_to_pick_small</Value>
+			<Semantic>ODX</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>GrabHandleOdx</Name>
+			<Type>String</Type>
+			<Value>big_hand_handle</Value>
+			<Semantic>ODX</Semantic>
+		</Attribute>
+		<Attribute>
+			<Name>EventAppear</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventBattle</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventStomp</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventChestAttack</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventHeadGrab</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventDestroyStart</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventDestroyHead</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventDestroyBody</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>EventGoalLand</Name>
+			<Type>Link</Type>
+			<Value />
+		</Attribute>
+		<Attribute>
+			<Name>BrokenModelOdx</Name>
+			<Type>String</Type>
+			<Value>enemy_pirate_mini_boss_breakable</Value>
+			<Semantic>ODX</Semantic>
+		</Attribute>
+	</Attributes>
+	<DisplayAttributes>
+		<Attribute>
+			<Name>DisableRenderReflection</Name>
+			<ScreenName>DisableRenderReflection</ScreenName>
+		</Attribute>
+		<Attribute>
+			<Name>HasGiMesh</Name>
+			<ScreenName>HasGiMesh</ScreenName>
+		</Attribute>
+		<Attribute>
+			<Name>ShadowCastMode</Name>
+			<ScreenName>ShadowCastMode</ScreenName>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Trigger</ScreenName>
+			<Attribute>
+				<Name>StartTrigger</Name>
+				<ScreenName>StartTrigger</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>StartTriggerDelay</Name>
+				<ScreenName>StartTriggerDelay</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Object</ScreenName>
+			<Attribute>
+				<Name>SetUpClimbingBlocks</Name>
+				<ScreenName>SetUpClimbingBlocks</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>ClimbingHoldMoving</Name>
+				<ScreenName>ClimbingHoldMoving</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>ClimbingHoldMovingPath</Name>
+				<ScreenName>ClimbingHoldMovingPath</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>ChestAttackCollision</Name>
+				<ScreenName>ChestAttackCollision</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>LegArmor</Name>
+				<ScreenName>LegArmor</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>SmallStoneOdx</Name>
+				<ScreenName>SmallStoneOdx</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GrabHandleOdx</Name>
+				<ScreenName>GrabHandleOdx</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>BrokenModelOdx</Name>
+				<ScreenName>BrokenModelOdx</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Goal</ScreenName>
+			<Attribute>
+				<Name>Goal</Name>
+				<ScreenName>Root Locator</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GoalObject</Name>
+				<ScreenName>Goal Object</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GoalLocator</Name>
+				<ScreenName>Locator</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GoalDummyOdx</Name>
+				<ScreenName>ODX (Dummy)</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GoalWaitAnim</Name>
+				<ScreenName>WaitAnim</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GoalBossAnim</Name>
+				<ScreenName>BossAnim</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GoalFlyAnim</Name>
+				<ScreenName>FlyAnim</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GoalLandAnim</Name>
+				<ScreenName>LandAnim</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>GoalIdleAnim</Name>
+				<ScreenName>IdleAnim</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Effect</ScreenName>
+			<Attribute>
+				<Name>ShockwaveOdx</Name>
+				<ScreenName>ShockwaveOdx</ScreenName>
+			</Attribute>
+		</Attribute>
+		<Attribute>
+			<ScreenName>Event</ScreenName>
+			<Attribute>
+				<Name>EventAppear</Name>
+				<ScreenName>EventAppear</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventBattle</Name>
+				<ScreenName>EventBattle</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventStomp</Name>
+				<ScreenName>EventStomp</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventChestAttack</Name>
+				<ScreenName>EventChestAttack</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventHeadGrab</Name>
+				<ScreenName>EventHeadGrab</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventDestroyStart</Name>
+				<ScreenName>EventDestroyStart</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventDestroyHead</Name>
+				<ScreenName>EventDestroyHead</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventDestroyBody</Name>
+				<ScreenName>EventDestroyBody</ScreenName>
+			</Attribute>
+			<Attribute>
+				<Name>EventGoalLand</Name>
+				<ScreenName>EventGoalLand</ScreenName>
+			</Attribute>
+		</Attribute>
+	</DisplayAttributes>
+</LevelObjectDefinition>

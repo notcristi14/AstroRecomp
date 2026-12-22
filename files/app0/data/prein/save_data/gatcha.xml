@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Gatcha>
+	<Game>
+		<CapsuleNumInDispenser>22</CapsuleNumInDispenser>
+		<SpawnCapsuleInterval>0.200000</SpawnCapsuleInterval>
+		<Emission>
+			<Blueprint>true</Blueprint>
+			<DioramaProp>true</DioramaProp>
+			<HubProp>true</HubProp>
+			<ControllerSkin>true</ControllerSkin>
+			<AstroSkin>true</AstroSkin>
+			<Can>true</Can>
+		</Emission>
+		<EmissionFrequency>
+			<Rock>0.000000</Rock>
+			<Can>0.050001</Can>
+			<DioramaProp>6.000001</DioramaProp>
+			<ControllerSkin>2.000000</ControllerSkin>
+			<AstroSkin>2.000000</AstroSkin>
+		</EmissionFrequency>
+		<PlayCoinNum>100</PlayCoinNum>
+	</Game>
+	<Sequence>
+		<DebugDraw>false</DebugDraw>
+		<ArmAppearDuration>0.500000</ArmAppearDuration>
+		<ArmDisappearDuration>0.500000</ArmDisappearDuration>
+		<ExitDelay>0.500000</ExitDelay>
+		<DeactivateDelay>1.500000</DeactivateDelay>
+		<NotificationEmpty>
+			<ArmDisappearDelay>0.500000</ArmDisappearDelay>
+			<NotificationAppearDelay>1.000000</NotificationAppearDelay>
+		</NotificationEmpty>
+		<Complete>
+			<CapsuleDisappearDuration>0.500000</CapsuleDisappearDuration>
+			<FireworkOffsetFromMachine>+0.000 -0.400 -0.120</FireworkOffsetFromMachine>
+		</Complete>
+	</Sequence>
+	<Input>
+		<Accel>
+			<Filter>0.960000</Filter>
+		</Accel>
+		<Accessibility/>
+	</Input>
+	<Machine>
+		<Mix>
+			<Enabled>true</Enabled>
+			<HalfLength>+0.500 +0.050 +0.010</HalfLength>
+			<RotationDegY>45.000000</RotationDegY>
+			<MixDuration>0.300000</MixDuration>
+			<InsertDuration>0.100000</InsertDuration>
+			<EjectDuration>0.100000</EjectDuration>
+		</Mix>
+		<PortTrigger>
+			<Enabled>true</Enabled>
+			<OffsetFromMachine>+0.230 +1.250 +0.040</OffsetFromMachine>
+			<HalfLength>+0.100 +0.100 +0.100</HalfLength>
+		</PortTrigger>
+		<CoinCounter>
+			<TransitionDuration>1.000000</TransitionDuration>
+			<FlashInterval>0.100000</FlashInterval>
+			<FlashDuration>0.600000</FlashDuration>
+			<Color>+1.000 +1.000 +1.000</Color>
+			<ColorEmpty>+1.000 +0.000 +0.000</ColorEmpty>
+			<ColorScale>2.000000</ColorScale>
+			<ColorScaleTransition>0.500000</ColorScaleTransition>
+			<ColorScaleBlink>0.200000</ColorScaleBlink>
+			<Emissive>2.000000</Emissive>
+		</CoinCounter>
+	</Machine>
+	<Arm>
+		<Right>
+			<DebugDraw>false</DebugDraw>
+			<Offset>+0.050 +0.000 +0.000</Offset>
+			<OffsetPrizeView>+0.050 -0.150 +0.000</OffsetPrizeView>
+			<Rotation>+0.000 +0.000 +0.000</Rotation>
+			<VibOffset>0.001000</VibOffset>
+			<HandAnimationFilter>0.700000</HandAnimationFilter>
+			<IkMethod>CCD</IkMethod>
+			<HandBaseMoveScaleByAccel>0.500000</HandBaseMoveScaleByAccel>
+			<HandBaseMove>
+				<DebugDraw>false</DebugDraw>
+				<Enabled>true</Enabled>
+				<UseCalibration>true</UseCalibration>
+				<OriginOffset>+0.000 +0.300 +0.100</OriginOffset>
+				<Radius>0.350000</Radius>
+				<Scale>+0.800 +0.400 +0.550</Scale>
+			</HandBaseMove>
+			<HandRotation>
+				<Enabled>true</Enabled>
+				<PitchScale>1.000000</PitchScale>
+				<PitchLimitMin>-30.000000</PitchLimitMin>
+				<PitchLimitMax>60.000000</PitchLimitMax>
+				<RollScale>1.300000</RollScale>
+				<RollScaleForeArm>0.700000</RollScaleForeArm>
+				<RollLimitMin>-60.000000</RollLimitMin>
+				<RollLimitMax>60.000000</RollLimitMax>
+				<YawAngle>0.000000</YawAngle>
+				<RotationBaseFilter>0.650000</RotationBaseFilter>
+				<RotationReverseFilter>0.980000</RotationReverseFilter>
+				<RotationFilterFilter>0.930000</RotationFilterFilter>
+				<StickAngle>22.500000</StickAngle>
+				<Easing>EaseOutQuad</Easing>
+			</HandRotation>
+			<HandReactor>
+				<Offset>+0.000 +0.076 +0.000</Offset>
+				<Rotation>+180.000 +0.000 +0.000</Rotation>
+				<Scale>+1.000 +1.350 +1.000</Scale>
+				<DisappearScale>+0.010 +0.010 +0.010</DisappearScale>
+				<GrabScale>+0.200 +1.000 +0.200</GrabScale>
+				<AppearDuration>1.000000</AppearDuration>
+				<DisappearDuration>0.500000</DisappearDuration>
+			</HandReactor>
+			<Feedback>
+				<ArmMove>
+					<UseSoundVariable>false</UseSoundVariable>
+					<SpeedThreshold>0.200000</SpeedThreshold>
+					<SoundVolumeMin>0.000000</SoundVolumeMin>
+					<SoundVolumeMax>0.250000</SoundVolumeMax>
+					<SoundVolumeDamping>0.700000</SoundVolumeDamping>
+					<SoundVolumeRatio>0.200000</SoundVolumeRatio>
+					<SoundPitchMin>1.500000</SoundPitchMin>
+					<SoundPitchMax>2.000000</SoundPitchMax>
+					<SoundPitchRatio>0.600000</SoundPitchRatio>
+					<HapticsVolumeMin>0.000000</HapticsVolumeMin>
+					<HapticsVolumeMax>0.250000</HapticsVolumeMax>
+					<HapticsVolumeDamping>0.700000</HapticsVolumeDamping>
+					<HapticsVolumeRatio>0.200001</HapticsVolumeRatio>
+					<HapticsFcChangesMax>200.000000</HapticsFcChangesMax>
+					<HapticsFcChangesRatio>20.000000</HapticsFcChangesRatio>
+				</ArmMove>
+				<HandClose>
+					<UseSoundVariable>false</UseSoundVariable>
+					<SpeedThreshold>0.100000</SpeedThreshold>
+					<SoundVolumeMin>0.000000</SoundVolumeMin>
+					<SoundVolumeMax>0.400000</SoundVolumeMax>
+					<SoundVolumeDamping>0.800000</SoundVolumeDamping>
+					<SoundVolumeRatio>0.200001</SoundVolumeRatio>
+					<SoundPitchMin>1.000000</SoundPitchMin>
+					<SoundPitchMax>1.500000</SoundPitchMax>
+					<SoundPitchRatio>0.500000</SoundPitchRatio>
+					<HapticsVolumeMin>0.000000</HapticsVolumeMin>
+					<HapticsVolumeMax>0.200000</HapticsVolumeMax>
+					<HapticsVolumeDamping>0.800000</HapticsVolumeDamping>
+					<HapticsVolumeRatio>1.000000</HapticsVolumeRatio>
+					<HapticsFcChangesMax>50.000000</HapticsFcChangesMax>
+					<HapticsFcChangesRatio>0.200000</HapticsFcChangesRatio>
+				</HandClose>
+			</Feedback>
+		</Right>
+		<Left>
+			<AdaptiveTriggerGunActivate>
+				<StartPosition>0.100000</StartPosition>
+				<EndPosition>0.800000</EndPosition>
+				<Strength>1.000000</Strength>
+			</AdaptiveTriggerGunActivate>
+			<AdaptiveTriggerSimplePositionNoCoin>
+				<StartPosition>0.100000</StartPosition>
+				<Strength>1.000000</Strength>
+			</AdaptiveTriggerSimplePositionNoCoin>
+		</Left>
+	</Arm>
+	<Capsule>
+		<EmitType>Glass</EmitType>
+		<Gravity>-9.800000</Gravity>
+		<MoveToVentDuration>0.300000</MoveToVentDuration>
+		<Friction>0.100000</Friction>
+		<MinAngularVelocity>36.099945</MinAngularVelocity>
+		<Mass>1.000000</Mass>
+		<SpawnOffset>+0.000 +0.140 +0.000</SpawnOffset>
+		<Emit>
+			<DebugDraw>false</DebugDraw>
+			<Duration>0.700000</Duration>
+			<P1OffsetY>0.600000</P1OffsetY>
+			<P1ToDirRatio>0.500000</P1ToDirRatio>
+			<P2OffsetY>0.600000</P2OffsetY>
+			<P2ToDirRatio>0.800000</P2ToDirRatio>
+		</Emit>
+		<Juggle>
+			<PitchVelocityThreshold>3.999999</PitchVelocityThreshold>
+			<AccelVelocityThreshold>2.000000</AccelVelocityThreshold>
+			<RollLimit>20.000000</RollLimit>
+			<SpeedScale>0.900000</SpeedScale>
+			<SpeedScaleForFeedback>1.200000</SpeedScaleForFeedback>
+			<SpeedMin>2.000001</SpeedMin>
+			<SpeedMax>5.000000</SpeedMax>
+			<GoalDistanceThreshold>0.100000</GoalDistanceThreshold>
+		</Juggle>
+		<BreakForce>100.000000</BreakForce>
+		<WaitDurationForDisappearing>1.000000</WaitDurationForDisappearing>
+		<Glass>
+			<Offset>+0.000 +0.000 +0.000</Offset>
+			<Rotation>-10.000 +180.000 +174.000</Rotation>
+			<Scale>+0.800 +0.800 +0.800</Scale>
+			<GrabbedScale>+0.780 +0.800 +0.800</GrabbedScale>
+			<GrabbedAnimMaxTriggerInput>0.100000</GrabbedAnimMaxTriggerInput>
+			<GrabbedAnimMaxProgress>0.120000</GrabbedAnimMaxProgress>
+			<StrainHapticsScale>1.000000</StrainHapticsScale>
+			<VibScale>1.000000</VibScale>
+			<Rotatable>true</Rotatable>
+			<RigidBodyBaseRadius>0.102000</RigidBodyBaseRadius>
+			<AdaptiveTriggerGun>
+				<StartPosition>0.000000</StartPosition>
+				<EndPosition>0.600000</EndPosition>
+				<Strength>1.000000</Strength>
+			</AdaptiveTriggerGun>
+		</Glass>
+		<GlassCrack>
+			<Offset>+0.000 +0.000 +0.000</Offset>
+			<Rotation>-10.000 +180.000 +174.000</Rotation>
+			<Scale>+0.800 +0.800 +0.800</Scale>
+			<GrabbedScale>+0.780 +0.800 +0.800</GrabbedScale>
+			<GrabbedAnimMaxTriggerInput>0.100000</GrabbedAnimMaxTriggerInput>
+			<GrabbedAnimMaxProgress>1.000000</GrabbedAnimMaxProgress>
+			<StrainHapticsScale>1.000000</StrainHapticsScale>
+			<VibScale>1.000000</VibScale>
+			<Rotatable>true</Rotatable>
+			<AdaptiveTriggerGun>
+				<StartPosition>0.000000</StartPosition>
+				<EndPosition>0.700000</EndPosition>
+				<Strength>1.000000</Strength>
+			</AdaptiveTriggerGun>
+			<RigidBodyBaseRadius>0.102000</RigidBodyBaseRadius>
+			<TriggerInputThreshold1>0.500000</TriggerInputThreshold1>
+			<TriggerInputThreshold2>0.600001</TriggerInputThreshold2>
+			<TriggerInputThreshold3>0.650002</TriggerInputThreshold3>
+			<TriggerInputThreshold4>0.700000</TriggerInputThreshold4>
+			<CrackTimer1>0.000000</CrackTimer1>
+			<CrackTimer2>0.000000</CrackTimer2>
+			<CrackTimer3>0.000000</CrackTimer3>
+			<CrackTimer4>0.000000</CrackTimer4>
+			<ShakeCamera>
+				<Crack>
+					<Amplitude>0.003000</Amplitude>
+					<Duration>0.100000</Duration>
+					<Damping>3.000000</Damping>
+				</Crack>
+				<Crush>
+					<Amplitude>0.020000</Amplitude>
+					<Duration>0.200000</Duration>
+					<Damping>3.000000</Damping>
+				</Crush>
+			</ShakeCamera>
+		</GlassCrack>
+		<Metal>
+			<Offset>+0.000 +0.000 +0.000</Offset>
+			<Rotation>-10.000 +180.000 +174.000</Rotation>
+			<Scale>+0.800 +0.800 +0.800</Scale>
+			<GrabbedScale>+0.780 +0.800 +0.780</GrabbedScale>
+			<GrabbedAnimMaxTriggerInput>0.300000</GrabbedAnimMaxTriggerInput>
+			<GrabbedAnimMaxProgress>1.000000</GrabbedAnimMaxProgress>
+			<StrainHapticsScale>1.500000</StrainHapticsScale>
+			<VibScale>1.000000</VibScale>
+			<Rotatable>true</Rotatable>
+			<RigidBodyBaseRadius>0.102000</RigidBodyBaseRadius>
+			<BreakTriggerInputThreshold>0.750000</BreakTriggerInputThreshold>
+			<BreakTimer>0.030000</BreakTimer>
+			<AdaptiveTriggerSimplePosition>
+				<StartPosition>0.000000</StartPosition>
+				<Strength>1.000000</Strength>
+			</AdaptiveTriggerSimplePosition>
+			<ShakeCamera>
+				<Crush>
+					<Amplitude>0.030000</Amplitude>
+					<Duration>0.200000</Duration>
+					<Damping>3.000000</Damping>
+				</Crush>
+			</ShakeCamera>
+		</Metal>
+		<Rock>
+			<Offset>+0.000 +0.000 +0.000</Offset>
+			<Rotation>+90.000 -60.000 +0.000</Rotation>
+			<Scale>+1.700 +1.700 +1.700</Scale>
+			<GrabbedScale>+1.000 +1.000 +1.000</GrabbedScale>
+			<GrabbedAnimMaxTriggerInput>0.350000</GrabbedAnimMaxTriggerInput>
+			<GrabbedAnimMaxProgress>0.200000</GrabbedAnimMaxProgress>
+			<StrainHapticsScale>1.500000</StrainHapticsScale>
+			<VibScale>1.000000</VibScale>
+			<Rotatable>true</Rotatable>
+			<AdaptiveTriggerSimplePosition>
+				<StartPosition>0.000000</StartPosition>
+				<Strength>1.000000</Strength>
+			</AdaptiveTriggerSimplePosition>
+			<RigidBodyBaseRadius>0.048000</RigidBodyBaseRadius>
+			<TriggerInputThreshold1>0.150000</TriggerInputThreshold1>
+			<TriggerInputThreshold2>0.300000</TriggerInputThreshold2>
+			<TriggerInputThreshold3>0.500000</TriggerInputThreshold3>
+			<TriggerInputThreshold4>0.700000</TriggerInputThreshold4>
+			<CrackTimer1>0.020000</CrackTimer1>
+			<CrackTimer2>0.020000</CrackTimer2>
+			<CrackTimer3>0.020000</CrackTimer3>
+			<CrackTimer4>0.020000</CrackTimer4>
+		</Rock>
+		<Can>
+			<Offset>+0.000 -0.020 +0.000</Offset>
+			<Rotation>+180.000 +0.000 +0.000</Rotation>
+			<Scale>+1.500 +1.500 +1.500</Scale>
+			<GrabbedScale>+1.000 +1.000 +1.000</GrabbedScale>
+			<GrabbedAnimMaxTriggerInput>1.000000</GrabbedAnimMaxTriggerInput>
+			<GrabbedAnimMaxProgress>1.000000</GrabbedAnimMaxProgress>
+			<StrainHapticsScale>0.000000</StrainHapticsScale>
+			<VibScale>0.000000</VibScale>
+			<Rotatable>false</Rotatable>
+			<RigidBodyBaseRadius>0.030000</RigidBodyBaseRadius>
+			<RigidBodyBaseHalfLength>0.060000</RigidBodyBaseHalfLength>
+			<RigidBodyOffset>+0.000 +0.000 +0.000</RigidBodyOffset>
+			<SqueezeMaxScale>0.200000</SqueezeMaxScale>
+			<TriggerInputThresholdForPreparingAT>0.100000</TriggerInputThresholdForPreparingAT>
+			<ReleaseTriggerInputThreshold>0.300000</ReleaseTriggerInputThreshold>
+			<GrabAnimLocalTimeOffset>0.000000</GrabAnimLocalTimeOffset>
+			<SqueezeContinuously>false</SqueezeContinuously>
+			<SqueezeTriggerDelta>0.200000</SqueezeTriggerDelta>
+			<AdaptiveTriggerSimplePosition>
+				<StartPosition>0.000000</StartPosition>
+				<Strength>1.000000</Strength>
+			</AdaptiveTriggerSimplePosition>
+			<ForceOnThrowing>+0.000 +0.000 +0.000</ForceOnThrowing>
+			<ShakeCamera>
+				<Squeeze>
+					<Amplitude>0.001000</Amplitude>
+					<Duration>0.050000</Duration>
+					<Damping>3.000000</Damping>
+				</Squeeze>
+			</ShakeCamera>
+		</Can>
+	</Capsule>
+	<Prize>
+		<General>
+			<Dof>
+				<TransitionDuration>0.500000</TransitionDuration>
+				<RadiusScale>2.000000</RadiusScale>
+				<StartDistance>1.100000</StartDistance>
+				<DebugMode>false</DebugMode>
+			</Dof>
+		</General>
+		<Puzzle>
+			<InCapsule>
+				<Offset>+0.000 +0.000 +0.000</Offset>
+				<Rotation>+0.000 +0.000 +0.000</Rotation>
+				<Scale>0.420001</Scale>
+			</InCapsule>
+			<Appear>
+				<OffsetFromMachine>+0.000 +0.950 +1.200</OffsetFromMachine>
+				<Rotation>+0.000 +0.000 +0.000</Rotation>
+				<Scale>0.300000</Scale>
+				<Duration>0.300000</Duration>
+				<Force>4.999958</Force>
+				<Damping>0.800000</Damping>
+			</Appear>
+			<View>
+				<RotationSpeed>120.000000</RotationSpeed>
+				<BounceSpeed>5.000000</BounceSpeed>
+				<BounceAmount>0.005000</BounceAmount>
+			</View>
+			<Disappear>
+				<OffsetFromCurrentPosition>+0.000 +0.150 +0.000</OffsetFromCurrentPosition>
+				<FinalScale>0.100000</FinalScale>
+				<RotationSpeed>360.000000</RotationSpeed>
+				<Duration>0.700000</Duration>
+			</Disappear>
+			<DebugDraw>false</DebugDraw>
+		</Puzzle>
+		<Prop>
+			<ViewFullSet>true</ViewFullSet>
+			<CollectibleItemRootOffsetPos>+0.000 -0.060 +0.000</CollectibleItemRootOffsetPos>
+			<CloseHelpAppearDelayIfViewFullSet>1.860000</CloseHelpAppearDelayIfViewFullSet>
+			<InCapsule>
+				<Offset>+0.000 +0.000 +0.000</Offset>
+				<Rotation>+0.000 +0.000 +0.000</Rotation>
+				<Scale>1.000000</Scale>
+			</InCapsule>
+			<Appear>
+				<OffsetFromMachine>+0.000 +0.880 +1.200</OffsetFromMachine>
+				<Rotation>+0.000 +0.000 +0.000</Rotation>
+				<Scale>1.000000</Scale>
+				<Duration>0.300000</Duration>
+				<Force>5.000000</Force>
+				<Damping>0.800000</Damping>
+			</Appear>
+			<ViewProp>
+				<Offset>+0.000 +0.020 +0.000</Offset>
+			</ViewProp>
+			<ViewPropBeforeTransition>
+				<Duration>0.700000</Duration>
+			</ViewPropBeforeTransition>
+			<Transition>
+				<ScaleDuration>0.150000</ScaleDuration>
+				<ScalePower>2.000000</ScalePower>
+				<Duration>0.460000</Duration>
+			</Transition>
+			<AppearFullSet>
+				<StopCollectibleItemsAnim>true</StopCollectibleItemsAnim>
+				<Duration>0.300000</Duration>
+				<GoalScale>0.600000</GoalScale>
+				<ScalePower>1.000000</ScalePower>
+			</AppearFullSet>
+			<Disappear>
+				<OffsetFromViewPosition>+0.000 +0.250 +0.000</OffsetFromViewPosition>
+				<FinalScale>0.100000</FinalScale>
+				<RotationSpeed>360.000000</RotationSpeed>
+				<Duration>0.700000</Duration>
+			</Disappear>
+			<Interaction>
+				<BlendDuration>0.300000</BlendDuration>
+				<RotationPivot>+0.000 +0.000 +0.000</RotationPivot>
+				<GyroFilter>0.010000</GyroFilter>
+				<AccelScale>0.100000</AccelScale>
+				<AccelScaleWhileZoom>0.050000</AccelScaleWhileZoom>
+				<AccelFilter>0.950000</AccelFilter>
+				<ZoomScale>1.500000</ZoomScale>
+				<ZoomFilter>0.800000</ZoomFilter>
+				<HoldWaitTime>0.300000</HoldWaitTime>
+				<AdaptiveTriggerSimplePositionZoom>
+					<StartPosition>0.000000</StartPosition>
+					<Strength>0.300000</Strength>
+				</AdaptiveTriggerSimplePositionZoom>
+			</Interaction>
+			<DebugDraw>false</DebugDraw>
+		</Prop>
+		<PropInArm>
+			<Offset>+0.000 -0.120 +0.000</Offset>
+			<Rotation>+180.000 +0.000 +0.000</Rotation>
+			<Scale>0.200000</Scale>
+			<ViewScale>0.500000</ViewScale>
+			<AppearDuration>0.500000</AppearDuration>
+			<DisappearDuration>0.200000</DisappearDuration>
+			<TouchPad>
+				<RotateVelocityScale>4.000000</RotateVelocityScale>
+				<RotateVelocityDamping>0.950000</RotateVelocityDamping>
+				<ScaleDiffScale>1.000002</ScaleDiffScale>
+				<ScaleVelocityDamping>0.700000</ScaleVelocityDamping>
+				<MinScale>0.200000</MinScale>
+			</TouchPad>
+		</PropInArm>
+		<Artifact>
+			<OffsetFromMachine>+0.000 +0.400 +1.000</OffsetFromMachine>
+			<AppearOffsetFromMachine>+0.000 +1.260 +0.780</AppearOffsetFromMachine>
+			<DebugDraw>false</DebugDraw>
+		</Artifact>
+		<Diorama>
+			<Offset>+0.000 -0.060 +0.010</Offset>
+			<Rotation>+180.000 +0.000 +0.000</Rotation>
+			<ViewScale>2.000000</ViewScale>
+			<AppearDuration>0.300000</AppearDuration>
+			<DisappearDuration>0.200000</DisappearDuration>
+			<TouchPad>
+				<RotateVelocityScale>4.000000</RotateVelocityScale>
+				<RotateVelocityDamping>0.950000</RotateVelocityDamping>
+				<ScaleDiffScale>4.000000</ScaleDiffScale>
+				<ScaleVelocityDamping>0.600000</ScaleVelocityDamping>
+				<MinScale>1.000000</MinScale>
+			</TouchPad>
+		</Diorama>
+		<Can>
+			<CoinNum>0</CoinNum>
+			<SpawnVelocity>+0.000 +1.200 +0.000</SpawnVelocity>
+		</Can>
+	</Prize>
+	<Hero>
+		<SkipJumpToMachine>false</SkipJumpToMachine>
+		<JumpToMachine>
+			<Gravity>-8.000000</Gravity>
+			<JumpWaitDuration>0.200000</JumpWaitDuration>
+			<JumpSpeed>2.999999</JumpSpeed>
+		</JumpToMachine>
+		<ReturnToPlatform>
+			<JumpSpeed>2.500001</JumpSpeed>
+		</ReturnToPlatform>
+		<LookAt>
+			<OffsetForBall>+0.000 +0.050 +0.250</OffsetForBall>
+			<OffsetForPuzzle>-0.050 +0.120 +0.000</OffsetForPuzzle>
+			<OffsetForProp>-0.050 +0.100 +0.000</OffsetForProp>
+			<OffsetForArtifact>-0.100 +0.750 +0.000</OffsetForArtifact>
+			<OffsetForCamera>+0.020 -0.080 +0.000</OffsetForCamera>
+			<OffsetFromRightHand>+0.000 +0.000 +0.250</OffsetFromRightHand>
+		</LookAt>
+		<Idle>
+			<BoringTimerMin>10.000000</BoringTimerMin>
+			<BoringTimerMax>15.000000</BoringTimerMax>
+		</Idle>
+	</Hero>
+	<Camera>
+		<Default>
+			<Rotation>+0.000 +0.000 +0.000</Rotation>
+			<Distance>1.580001</Distance>
+			<Offset>+0.000 +0.900 +0.000</Offset>
+			<Fov>50.000000</Fov>
+			<SwitchDuration>1.000000</SwitchDuration>
+		</Default>
+		<GateOpen>
+			<Rotation>+0.000 +0.000 +0.000</Rotation>
+			<Distance>2.300001</Distance>
+			<Offset>+0.000 +0.900 +0.000</Offset>
+			<Fov>50.000000</Fov>
+			<SwitchDuration>0.500000</SwitchDuration>
+		</GateOpen>
+		<Game>
+			<Rotation>+0.000 +0.000 +0.000</Rotation>
+			<Distance>1.580001</Distance>
+			<Offset>+0.000 +0.900 +0.000</Offset>
+			<Fov>50.000000</Fov>
+			<SwitchDuration>1.000000</SwitchDuration>
+		</Game>
+		<GateClose>
+			<Rotation>+0.000 +0.000 +0.000</Rotation>
+			<Distance>2.300001</Distance>
+			<Offset>+0.000 +0.900 +0.000</Offset>
+			<Fov>50.000000</Fov>
+			<SwitchDuration>1.000000</SwitchDuration>
+		</GateClose>
+		<Debug>
+			<DebugDraw>false</DebugDraw>
+			<Override>false</Override>
+			<OverrideCamera>GateOpen</OverrideCamera>
+		</Debug>
+	</Camera>
+	<Ui>
+		<ShowControlGuide>false</ShowControlGuide>
+		<NonControlDuration>10.000000</NonControlDuration>
+		<AppearFinishDelay>1.000000</AppearFinishDelay>
+		<BotIconAppearDelayAfterZoomedOut>0.500000</BotIconAppearDelayAfterZoomedOut>
+		<UseHoldOnPropPrizeView>false</UseHoldOnPropPrizeView>
+		<Debug>
+			<DisableAllUi>false</DisableAllUi>
+		</Debug>
+	</Ui>
+	<Prompt>
+		<DisableAllPropmt>false</DisableAllPropmt>
+	</Prompt>
+</Gatcha>

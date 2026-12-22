@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Properties>
+	<Debug>
+		<DebugRender type="bool">1</DebugRender>
+	</Debug>
+	<Test>
+		<BallNum type="int" min="1" max="100" unit="1">1</BallNum>
+		<BallRadius type="float" min="0.010000" max="100.000000" unit="0.010000">0.030000</BallRadius>
+	</Test>
+	<Camera>
+		<OverwritePos type="bool">0</OverwritePos>
+		<BasePos type="vector3" min="-10000.000000:-10000.000000:-10000.000000" max="10000.000000:10000.000000:10000.000000" unit="0.010000:0.010000:0.010000">0.000000 0.000000 0.000000</BasePos>
+		<OffsetAngle type="vector3" min="-10000.000000:-10000.000000:-10000.000000" max="10000.000000:10000.000000:10000.000000" unit="0.100000:0.100000:0.100000">0.000000 0.000000 0.000000</OffsetAngle>
+		<Fov type="float" min="1.000000" max="1800.000000" unit="1.000000">60.000000</Fov>
+	</Camera>
+	<Model>
+		<BasePos type="vector3" min="-10000.000000:-10000.000000:-10000.000000" max="10000.000000:10000.000000:10000.000000" unit="0.010000:0.010000:0.010000">0.000000 1.000000 0.000000</BasePos>
+		<BaseAngle type="vector3" min="-180.000000:-180.000000:-180.000000" max="180.000000:180.000000:180.000000" unit="1.000000:1.000000:1.000000">0.000000 0.000000 0.000000</BaseAngle>
+		<Scale type="float" min="0.000000" max="10.000000" unit="0.010000">1.000000</Scale>
+		<Size type="vector3" min="0.100000:0.100000:0.100000" max="100.000000:100.000000:100.000000" unit="0.010000:0.010000:0.010000">0.750000 0.400000 0.500000</Size>
+	</Model>
+	<Shake>
+		<Enable type="bool">1</Enable>
+		<PosFilter type="float" min="0.000000" max="1.000000" unit="0.010000">0.700000</PosFilter>
+		<AccelFilter type="float" min="0.000000" max="1.000000" unit="0.010000">0.000000</AccelFilter>
+		<AccelScale type="float" min="0.000000" max="1000.000000" unit="0.100000">0.100000</AccelScale>
+		<VelDamping type="float" min="0.000000" max="100.000000" unit="1.000000">4.000000</VelDamping>
+	</Shake>
+	<Gyro>
+		<Enable type="bool">1</Enable>
+		<OffsetAngle type="vector3" min="-180.000000:-180.000000:-180.000000" max="180.000000:180.000000:180.000000" unit="1.000000:1.000000:1.000000">0.000000 0.000000 0.000000</OffsetAngle>
+		<Filter type="float" min="0.000000" max="1.000000" unit="0.010000">0.000000</Filter>
+	</Gyro>
+	<BallSimulation>
+		<Enable type="bool">1</Enable>
+		<Debug>
+			<DebugRender type="bool">1</DebugRender>
+			<DebugRenderScale type="float" min="0.010000" max="10.000000" unit="0.010000">1.000000</DebugRenderScale>
+		</Debug>
+		<Control>
+			<RotFilter type="float" min="0.000000" max="1.000000" unit="0.010000">0.500000</RotFilter>
+			<AccelScale type="vector3" min="0.000000:0.000000:0.000000" max="10000.000000:10000.000000:10000.000000" unit="1.000000:1.000000:1.000000">1.000000 1.000000 1.000000</AccelScale>
+			<VelocityScale type="float" min="0.010000" max="100.000000" unit="0.100000">0.310000</VelocityScale>
+		</Control>
+		<Physics>
+			<SimScale type="float" min="0.010000" max="100.000000" unit="0.010000">1.000000</SimScale>
+			<BoxThickness type="float" min="0.010000" max="100.000000" unit="0.010000">10.000000</BoxThickness>
+			<BoxRestitution type="float" min="0.000000" max="1.000000" unit="0.010000">0.100000</BoxRestitution>
+			<BoxFriction type="float" min="0.000000" max="1.000000" unit="0.010000">0.500000</BoxFriction>
+			<BoxRollingFriction type="float" min="0.000000" max="1.000000" unit="0.010000">0.000000</BoxRollingFriction>
+			<BallMass type="float" min="1.000000" max="1000.000000" unit="1.000000">1.000000</BallMass>
+			<BallInitVelocity type="float" min="0.010000" max="100.000000" unit="0.010000">0.010000</BallInitVelocity>
+			<BallFriction type="float" min="0.000000" max="1.000000" unit="0.010000">0.500000</BallFriction>
+			<BallRollingFriction type="float" min="0.000000" max="1.000000" unit="0.010000">0.000000</BallRollingFriction>
+			<BallRestitution type="float" min="0.000000" max="1.000000" unit="0.010000">0.100000</BallRestitution>
+			<BallLinearDamping type="float" min="0.000000" max="100.000000" unit="0.010000">0.980000</BallLinearDamping>
+			<BallAngularDamping type="float" min="0.000000" max="1.000000" unit="0.010000">0.980000</BallAngularDamping>
+			<BallForceFromWall type="float" min="0.000000" max="10000.000000" unit="1.000000">0.000000</BallForceFromWall>
+		</Physics>
+	</BallSimulation>
+	<Feedback>
+		<StereoDist type="float" min="0.000000" max="10.000000" unit="0.010000">0.200000</StereoDist>
+		<Hit>
+			<Enable type="bool">1</Enable>
+			<MinForce type="float" min="0.000000" max="10000.000000" unit="1.000000">15.000000</MinForce>
+			<MaxForce type="float" min="0.100000" max="10000.000000" unit="1.000000">300.000000</MaxForce>
+			<VolPow type="float" min="0.000000" max="100.000000" unit="0.010000">1.250000</VolPow>
+			<StereoMidVol type="float" min="0.000000" max="1.000000" unit="0.010000">0.700000</StereoMidVol>
+			<EnableScaleByWall type="bool">1</EnableScaleByWall>
+			<VolScaleByWall type="vector3" min="0.000000:0.000000:0.000000" max="100.000000:100.000000:100.000000" unit="0.010000:0.010000:0.010000">1.250000 1.000000 1.000000</VolScaleByWall>
+			<Sound>
+				<Enable type="bool">1</Enable>
+				<VolScale type="float" min="0.100000" max="10.000000" unit="0.100000">0.500000</VolScale>
+				<PitchBaseScale type="float" min="0.100000" max="100.000000" unit="0.100000">1.000000</PitchBaseScale>
+				<PitchVolScale type="float" min="-100.000000" max="100.000000" unit="0.100000">0.200000</PitchVolScale>
+				<PitchRandScale type="float" min="0.000000" max="100.000000" unit="0.100000">0.100000</PitchRandScale>
+			</Sound>
+			<Haptics>
+				<Enable type="bool">1</Enable>
+				<VolScale type="float" min="0.100000" max="10.000000" unit="0.100000">0.300000</VolScale>
+				<Impact>
+					<Type type="enum" names="Sine=0:Square=1:Triangle=3:Sawtooth=2">0</Type>
+					<Freq type="float" min="1.000000" max="1000.000000" unit="1.000000">88.000000</Freq>
+					<Num type="float" min="0.000000" max="1000.000000" unit="1.000000">5.000000</Num>
+					<VolL type="float" min="0.000000" max="10.000000" unit="0.100000">1.000000</VolL>
+					<VolR type="float" min="0.000000" max="10.000000" unit="0.100000">1.000000</VolR>
+					<DirL type="float" min="-1.000000" max="1.000000" unit="0.100000">0.000000</DirL>
+					<DirR type="float" min="-1.000000" max="1.000000" unit="0.100000">0.000000</DirR>
+					<Decay type="float" min="0.000000" max="100.000000" unit="0.100000">0.000000</Decay>
+					<Delay type="float" min="0.000000" max="100.000000" unit="0.100000">0.000000</Delay>
+				</Impact>
+				<Reverb>
+					<Type type="enum" names="Sine=0:Square=1:Triangle=3:Sawtooth=2">0</Type>
+					<Freq type="float" min="1.000000" max="1000.000000" unit="1.000000">88.000000</Freq>
+					<Num type="float" min="0.000000" max="1000.000000" unit="1.000000">5.000000</Num>
+					<VolL type="float" min="0.000000" max="10.000000" unit="0.100000">1.000000</VolL>
+					<VolR type="float" min="0.000000" max="10.000000" unit="0.100000">1.000000</VolR>
+					<DirL type="float" min="-1.000000" max="1.000000" unit="0.100000">0.000000</DirL>
+					<DirR type="float" min="-1.000000" max="1.000000" unit="0.100000">0.000000</DirR>
+					<Decay type="float" min="0.000000" max="100.000000" unit="0.100000">0.000000</Decay>
+					<Delay type="float" min="0.000000" max="100.000000" unit="0.100000">0.000000</Delay>
+				</Reverb>
+				<ImpactVolScale type="float" min="0.000000" max="10.000000" unit="0.100000">1.000000</ImpactVolScale>
+				<ImpactFreqRandom type="float" min="0.000000" max="1000.000000" unit="1.000000">5.000000</ImpactFreqRandom>
+				<ReverbVolScale type="float" min="0.000000" max="10.000000" unit="0.100000">1.000000</ReverbVolScale>
+				<OverwriteReverbFreq type="bool">1</OverwriteReverbFreq>
+				<ReverbFreqBase type="float" min="0.000000" max="1000.000000" unit="1.000000">200.000000</ReverbFreqBase>
+				<ReverbFreqRandom type="float" min="0.000000" max="1000.000000" unit="1.000000">50.000000</ReverbFreqRandom>
+				<ReverbFreqAdd type="float" min="0.000000" max="1000.000000" unit="1.000000">100.000000</ReverbFreqAdd>
+				<ReverbDelay type="float" min="0.000000" max="1000.000000" unit="0.001000">0.000000</ReverbDelay>
+			</Haptics>
+		</Hit>
+		<Move>
+			<Enable type="bool">1</Enable>
+			<MaxSpeed type="float" min="0.000000" max="1000.000000" unit="0.100000">2.999999</MaxSpeed>
+			<MinSpeed type="float" min="0.000000" max="1000.000000" unit="0.010000">0.100000</MinSpeed>
+			<VolPow type="float" min="0.000000" max="10.000000" unit="0.010000">1.000000</VolPow>
+			<VolFilter type="float" min="0.000000" max="1.000000" unit="0.010000">0.899999</VolFilter>
+			<VolFilterStop type="float" min="0.000000" max="1.000000" unit="0.010000">0.500000</VolFilterStop>
+			<StereoMidVol type="float" min="0.000000" max="1.000000" unit="0.010000">0.700000</StereoMidVol>
+			<Sound>
+				<Enable type="bool">1</Enable>
+				<VolScale type="float" min="0.100000" max="10.000000" unit="0.010000">1.000000</VolScale>
+				<PitchBaseScale type="float" min="0.100000" max="100.000000" unit="0.100000">1.000000</PitchBaseScale>
+				<PitchVolScale type="float" min="-100.000000" max="100.000000" unit="0.100000">0.000000</PitchVolScale>
+			</Sound>
+			<Haptics>
+				<Enable type="bool">1</Enable>
+				<VolScale type="float" min="0.100000" max="10.000000" unit="0.010000">1.000000</VolScale>
+				<PitchScale type="float" min="0.100000" max="100.000000" unit="0.100000">1.000000</PitchScale>
+			</Haptics>
+		</Move>
+	</Feedback>
+</Properties>

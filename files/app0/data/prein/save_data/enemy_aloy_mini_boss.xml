@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<AloyMiniBoss>
+	<Debug>
+		<Shortcut>None</Shortcut>
+		<DisableHeroDamage>false</DisableHeroDamage>
+		<DisableMissileAttack>false</DisableMissileAttack>
+		<DispDebugInfoOnScreen>false</DispDebugInfoOnScreen>
+		<Log>
+			<DebugDisableLog>false</DebugDisableLog>
+			<DebugDrawEventFlag>false</DebugDrawEventFlag>
+			<DebugDrawWeakPointLog>false</DebugDrawWeakPointLog>
+			<LogPos>+1536.000 +512.000 +0.000</LogPos>
+			<StateLogOffset>+0.000 +256.000 +0.000</StateLogOffset>
+		</Log>
+		<Test>
+			<TestNeckAngleEnable>false</TestNeckAngleEnable>
+			<TestNeckAngleY>0.000000</TestNeckAngleY>
+			<TestNeckAngle>+0.000 +0.000 +0.000</TestNeckAngle>
+			<TestEyeAngleEnable>false</TestEyeAngleEnable>
+			<TestEyeAngle>+0.000 +0.000 +0.000</TestEyeAngle>
+		</Test>
+	</Debug>
+	<Common>
+		<CastGroundStartOffsetY>0.300000</CastGroundStartOffsetY>
+		<CastGroundEndOffsetY>-0.010000</CastGroundEndOffsetY>
+		<CastCount>3</CastCount>
+		<CastHeight>0.000000</CastHeight>
+		<CastRadius>0.120000</CastRadius>
+		<CastOffsetY>0.150000</CastOffsetY>
+		<SnapOffsetY>0.000000</SnapOffsetY>
+		<MaxSpeed>10.000000</MaxSpeed>
+		<RotationSpeed>60.000000</RotationSpeed>
+		<RotationFilter>0.800000</RotationFilter>
+		<MaxGroundAngle>45.000000</MaxGroundAngle>
+		<MaxFallHeight>0.500000</MaxFallHeight>
+		<EdgeOffset>0.100000</EdgeOffset>
+		<Gravity>-9.800000</Gravity>
+		<Tilt>0.000000</Tilt>
+		<MaxTiltAngle>90.000000</MaxTiltAngle>
+		<CommonCameraShake>
+			<Light>
+				<Amplitude>0.010000</Amplitude>
+				<Duration>1.000000</Duration>
+				<Damping>3.000000</Damping>
+				<RollOffDistance>0.000000</RollOffDistance>
+			</Light>
+			<Heavy>
+				<Amplitude>0.020000</Amplitude>
+				<Duration>2.000000</Duration>
+				<Damping>4.000000</Damping>
+				<RollOffDistance>0.000000</RollOffDistance>
+			</Heavy>
+			<Landing>
+				<Amplitude>0.040000</Amplitude>
+				<Duration>3.000000</Duration>
+				<Damping>2.500000</Damping>
+				<RollOffDistance>0.000000</RollOffDistance>
+			</Landing>
+		</CommonCameraShake>
+	</Common>
+	<Appear>
+		<ModelScale>1.000000</ModelScale>
+		<DelayTime>
+			<TRexAppears>8.200000</TRexAppears>
+		</DelayTime>
+		<ShakeCameraLand>
+			<Amplitude>0.060000</Amplitude>
+			<Duration>2.000000</Duration>
+			<Damping>3.000000</Damping>
+			<RollOffDistance>0.000000</RollOffDistance>
+		</ShakeCameraLand>
+		<ShakeCameraRoar>
+			<Amplitude>0.050000</Amplitude>
+			<Duration>4.000000</Duration>
+			<Damping>2.500000</Damping>
+			<RollOffDistance>0.000000</RollOffDistance>
+		</ShakeCameraRoar>
+	</Appear>
+	<ChaseCommon>
+		<ModelScale>0.800000</ModelScale>
+		<FaceLookCameraDurationOnFirstTime>0.400000</FaceLookCameraDurationOnFirstTime>
+		<ShakeCameraStep>
+			<Amplitude>0.004000</Amplitude>
+			<Duration>0.060000</Duration>
+			<Damping>3.000000</Damping>
+			<RollOffDistance>0.000000</RollOffDistance>
+		</ShakeCameraStep>
+	</ChaseCommon>
+	<ChaseBack>
+		<PosOffset>
+			<Chase>+0.000 -1.900 +14.000</Chase>
+			<Tired>+0.000 -1.900 +13.000</Tired>
+			<Attack>+0.000 -1.900 +14.000</Attack>
+		</PosOffset>
+		<AttackStartDelay>0.100000</AttackStartDelay>
+		<LRMoveDistance>4.000001</LRMoveDistance>
+		<LRMoveSpeedScale>0.900000</LRMoveSpeedScale>
+		<LRMoveSpeedScaleTired>0.200000</LRMoveSpeedScaleTired>
+		<MoveAccel>0.500000</MoveAccel>
+		<MoveSpeedMax>1.000000</MoveSpeedMax>
+		<MoveDamper>0.200000</MoveDamper>
+		<MoveDamperDist>0.800000</MoveDamperDist>
+	</ChaseBack>
+	<ChaseLeft>
+		<PosOffset>
+			<FirstLanding>-7.000 -1.900 +3.000</FirstLanding>
+			<Chase>-8.000 -1.900 +2.000</Chase>
+			<ChaseEnd>-12.000 -1.900 +2.000</ChaseEnd>
+			<ChaseEndDelay>1.500000</ChaseEndDelay>
+			<Attack>-13.000 -1.900 +5.000</Attack>
+			<Tired>-10.000 -1.900 +1.000</Tired>
+		</PosOffset>
+		<AttackStartDelay>2.000000</AttackStartDelay>
+		<MoveAccel>3.000000</MoveAccel>
+		<MoveSpeedMax>3.000000</MoveSpeedMax>
+		<MoveDamper>0.200000</MoveDamper>
+		<MoveDamperDist>0.800000</MoveDamperDist>
+	</ChaseLeft>
+	<ChaseRight>
+		<PosOffset>
+			<FirstLanding>+7.000 -1.900 +4.000</FirstLanding>
+			<Chase>+10.000 -1.900 +2.000</Chase>
+			<ChaseEnd>+12.000 -1.900 +2.000</ChaseEnd>
+			<ChaseEndDelay>1.500000</ChaseEndDelay>
+			<Attack>+12.000 -1.900 +6.000</Attack>
+			<Tired>+10.000 -1.900 +1.000</Tired>
+		</PosOffset>
+		<AttackStartDelay>2.000000</AttackStartDelay>
+		<MoveAccel>4.000000</MoveAccel>
+		<MoveSpeedMax>2.000000</MoveSpeedMax>
+		<MoveDamper>0.200000</MoveDamper>
+		<MoveDamperDist>0.800000</MoveDamperDist>
+	</ChaseRight>
+	<ChaseFinal>
+		<PosOffset>
+			<Chase>+0.000 -1.900 +14.000</Chase>
+			<Attack>+0.000 -1.900 +14.000</Attack>
+		</PosOffset>
+		<AttackStartDelay>0.100000</AttackStartDelay>
+		<LRMoveDistance>5.000000</LRMoveDistance>
+		<LRMoveSpeedScale>0.700000</LRMoveSpeedScale>
+		<LRMoveSpeedScaleTired>0.200000</LRMoveSpeedScaleTired>
+		<MoveAccel>0.500000</MoveAccel>
+		<MoveSpeedMax>1.000000</MoveSpeedMax>
+		<MoveDamper>0.200000</MoveDamper>
+		<MoveDamperDist>0.800000</MoveDamperDist>
+	</ChaseFinal>
+	<Attack>
+		<HeadRotateYFilter>0.960000</HeadRotateYFilter>
+		<SideChaseDiffAngle>45.000000</SideChaseDiffAngle>
+		<CloseAttackMouthTimeDiff>-0.600000</CloseAttackMouthTimeDiff>
+		<MissileTargetPosOffset>+0.000 +0.200 -0.200</MissileTargetPosOffset>
+		<ShakeCamera>
+			<Amplitude>0.010000</Amplitude>
+			<Duration>0.900000</Duration>
+			<Damping>3.000000</Damping>
+			<RollOffDistance>0.000000</RollOffDistance>
+		</ShakeCamera>
+	</Attack>
+	<NewMissileAttack>
+		<Model>
+			<Type>FaceGreen</Type>
+			<ModelScaleDefaultType>+10.000 +6.800 +10.000</ModelScaleDefaultType>
+			<ModelScaleFaceType>+8.000 +8.000 +8.000</ModelScaleFaceType>
+		</Model>
+		<DebugDisplayPath>false</DebugDisplayPath>
+		<Scale>4.000000</Scale>
+		<MaxLifeTime>5.000000</MaxLifeTime>
+		<InnerRotSpeed>10.000000</InnerRotSpeed>
+		<PathMidpointDist>3.000000</PathMidpointDist>
+		<TrailDefScale>+0.200 +0.200 +0.200</TrailDefScale>
+		<TrailDefYOffset>-0.020000</TrailDefYOffset>
+		<PosSmoothing>0.900000</PosSmoothing>
+		<TimeStopIgnoreTimeOnExplode>0.150000</TimeStopIgnoreTimeOnExplode>
+		<OptimizeSkipInterval>4</OptimizeSkipInterval>
+		<LastPhaseForcedExplosionYOffset>-0.300000</LastPhaseForcedExplosionYOffset>
+		<LastPhaseForcedExplosionMissileYMove>-1.400000</LastPhaseForcedExplosionMissileYMove>
+		<RemoveDelay>1.000000</RemoveDelay>
+		<Contact>
+			<DefaultCastRadius>0.018000</DefaultCastRadius>
+			<DefaultCastStartYOffset>-0.027000</DefaultCastStartYOffset>
+			<DefaultCastEndYOffset>0.066000</DefaultCastEndYOffset>
+		</Contact>
+		<Explosion>
+			<EffectScale>1.300000</EffectScale>
+			<MinDistBetweenExplosions>0.300000</MinDistBetweenExplosions>
+			<MinSoundsInterval>0.050000</MinSoundsInterval>
+			<DamageTime>0.300000</DamageTime>
+			<DefaultDamageRadius>0.250000</DefaultDamageRadius>
+		</Explosion>
+		<Arrow>
+			<EnableAssit>true</EnableAssit>
+			<AssistScale>0.050000</AssistScale>
+			<AssistLocalPos>+0.000 +0.040 +0.000</AssistLocalPos>
+		</Arrow>
+	</NewMissileAttack>
+	<MissilesList>
+		<Phase1>
+			<StartDelay>0.500000</StartDelay>
+			<NumMissileSets>2</NumMissileSets>
+			<Set1>
+				<NumMissiles>1</NumMissiles>
+				<ShootDelay>0.000000</ShootDelay>
+				<ShootDelayAddPerShot>0.000000</ShootDelayAddPerShot>
+				<FlyDuration>6.000000</FlyDuration>
+				<FlyDurationAddPerShot>0.100000</FlyDurationAddPerShot>
+				<MidPointDist>0.250000</MidPointDist>
+				<InitAngleRandMin>-90.000000</InitAngleRandMin>
+				<InitAngleRandMax>90.000000</InitAngleRandMax>
+				<StepAngleRandMin>0.000000</StepAngleRandMin>
+				<StepAngleRandMax>0.000000</StepAngleRandMax>
+				<InsertSwaybackPoints>false</InsertSwaybackPoints>
+			</Set1>
+			<Set2>
+				<NumMissiles>1</NumMissiles>
+				<ShootDelay>0.000000</ShootDelay>
+				<ShootDelayAddPerShot>0.000000</ShootDelayAddPerShot>
+				<FlyDuration>6.000000</FlyDuration>
+				<FlyDurationAddPerShot>0.100000</FlyDurationAddPerShot>
+				<MidPointDist>0.250000</MidPointDist>
+				<InitAngleRandMin>-90.000000</InitAngleRandMin>
+				<InitAngleRandMax>90.000000</InitAngleRandMax>
+				<StepAngleRandMin>0.000000</StepAngleRandMin>
+				<StepAngleRandMax>0.000000</StepAngleRandMax>
+				<InsertSwaybackPoints>false</InsertSwaybackPoints>
+			</Set2>
+			<IntervalDelayAfterSet1>2.000000</IntervalDelayAfterSet1>
+			<DelayBeforeGettingTired>2.000000</DelayBeforeGettingTired>
+			<GetTiredDuration>4.530000</GetTiredDuration>
+		</Phase1>
+		<Phase2>
+			<StartDelay>0.500000</StartDelay>
+			<NumMissileSets>2</NumMissileSets>
+			<Set1>
+				<NumMissiles>2</NumMissiles>
+				<ShootDelay>0.000000</ShootDelay>
+				<ShootDelayAddPerShot>0.000000</ShootDelayAddPerShot>
+				<FlyDuration>5.000000</FlyDuration>
+				<FlyDurationAddPerShot>0.100000</FlyDurationAddPerShot>
+				<MidPointDist>0.600000</MidPointDist>
+				<InitAngleRandMin>0.000000</InitAngleRandMin>
+				<InitAngleRandMax>90.000000</InitAngleRandMax>
+				<StepAngleRandMin>150.000000</StepAngleRandMin>
+				<StepAngleRandMax>180.000000</StepAngleRandMax>
+			</Set1>
+			<Set2>
+				<NumMissiles>2</NumMissiles>
+				<ShootDelay>0.000000</ShootDelay>
+				<ShootDelayAddPerShot>0.000000</ShootDelayAddPerShot>
+				<FlyDuration>5.000000</FlyDuration>
+				<FlyDurationAddPerShot>0.100000</FlyDurationAddPerShot>
+				<MidPointDist>0.600000</MidPointDist>
+				<InitAngleRandMin>0.000000</InitAngleRandMin>
+				<InitAngleRandMax>90.000000</InitAngleRandMax>
+				<StepAngleRandMin>150.000000</StepAngleRandMin>
+				<StepAngleRandMax>180.000000</StepAngleRandMax>
+			</Set2>
+			<IntervalDelayAfterSet1>2.000000</IntervalDelayAfterSet1>
+			<DelayBeforeGettingTired>2.000000</DelayBeforeGettingTired>
+			<GetTiredDuration>4.530000</GetTiredDuration>
+		</Phase2>
+		<Phase3>
+			<StartDelay>0.000000</StartDelay>
+			<NumMissileSets>1</NumMissileSets>
+			<IntervalDelayAfterSet1>2.000000</IntervalDelayAfterSet1>
+			<Set1>
+				<NumMissiles>5</NumMissiles>
+				<ShootDelay>0.000000</ShootDelay>
+				<ShootDelayAddPerShot>0.000000</ShootDelayAddPerShot>
+				<FlyDuration>7.000000</FlyDuration>
+				<FlyDurationAddPerShot>0.800000</FlyDurationAddPerShot>
+				<MidPointDist>1.000000</MidPointDist>
+				<InitAngleRandMin>50.000000</InitAngleRandMin>
+				<InitAngleRandMax>70.000000</InitAngleRandMax>
+				<StepAngleRandMin>-60.000000</StepAngleRandMin>
+				<StepAngleRandMax>-30.000000</StepAngleRandMax>
+			</Set1>
+			<Set2>
+				<NumMissiles>4</NumMissiles>
+				<ShootDelay>0.000000</ShootDelay>
+				<ShootDelayAddPerShot>0.000000</ShootDelayAddPerShot>
+				<FlyDuration>7.000000</FlyDuration>
+				<FlyDurationAddPerShot>0.100000</FlyDurationAddPerShot>
+				<MidPointDist>1.000000</MidPointDist>
+				<InitAngleRandMin>0.000000</InitAngleRandMin>
+				<InitAngleRandMax>70.000000</InitAngleRandMax>
+				<StepAngleRandMin>-60.000000</StepAngleRandMin>
+				<StepAngleRandMax>-30.000000</StepAngleRandMax>
+			</Set2>
+			<DelayBeforeGettingTired>3.000000</DelayBeforeGettingTired>
+			<GetTiredDuration>7.000000</GetTiredDuration>
+		</Phase3>
+		<FakeMissile>
+			<StartDelay>0.200000</StartDelay>
+			<NumMissileSets>1</NumMissileSets>
+			<Set1>
+				<NumMissiles>1</NumMissiles>
+				<ShootDelay>0.000000</ShootDelay>
+				<ShootDelayAddPerShot>0.000000</ShootDelayAddPerShot>
+				<FlyDuration>6.000000</FlyDuration>
+				<FlyDurationAddPerShot>0.100000</FlyDurationAddPerShot>
+				<MidPointDist>1.000000</MidPointDist>
+				<InitAngleRandMin>-90.000000</InitAngleRandMin>
+				<InitAngleRandMax>90.000000</InitAngleRandMax>
+				<StepAngleRandMin>0.000000</StepAngleRandMin>
+				<StepAngleRandMax>0.000000</StepAngleRandMax>
+			</Set1>
+			<MissileEndPosOffset>+0.000 -1.000 +5.500</MissileEndPosOffset>
+		</FakeMissile>
+	</MissilesList>
+	<CapturableMissile>
+		<DefModelOffsetFromPhysics>+0.000 -0.023 +0.000</DefModelOffsetFromPhysics>
+		<Scale>3.000003</Scale>
+		<TimeStopIgnoreTimeOnExplode>0.150000</TimeStopIgnoreTimeOnExplode>
+		<HomingStartDelay>0.800000</HomingStartDelay>
+		<HomingSpeed>1.800000</HomingSpeed>
+		<HomingSpeedRandom>0.100000</HomingSpeedRandom>
+		<ReorientSpeed>1.599999</ReorientSpeed>
+		<ReorientAngle>45.000000</ReorientAngle>
+		<ChaseSteerSpeed>1.000001</ChaseSteerSpeed>
+		<ReorientSteerSpeed>1.000001</ReorientSteerSpeed>
+		<ChaseUpSpeedRatio>1.000000</ChaseUpSpeedRatio>
+		<ChaseDownSpeedRatio>1.000000</ChaseDownSpeedRatio>
+		<Launch>
+			<LaunchOffsetPos>+0.000 +0.000 +0.500</LaunchOffsetPos>
+			<LaunchOffsetAngle>+90.000 +0.000 +0.000</LaunchOffsetAngle>
+			<LaunchAddSpeed>2.000000</LaunchAddSpeed>
+			<LaunchAddSpeedDamper>6.000000</LaunchAddSpeedDamper>
+		</Launch>
+		<Emissive>
+			<DefScale>4.000000</DefScale>
+			<BlinkSpeed>30.000000</BlinkSpeed>
+		</Emissive>
+		<FirstTrackingReorient>
+			<Time>0.500000</Time>
+			<UseCustomSteerSpeed>false</UseCustomSteerSpeed>
+			<SteerSpeed>10.000000</SteerSpeed>
+			<UseCustomSpeed>false</UseCustomSpeed>
+			<Speed>0.500000</Speed>
+			<StopCustomSpeedsWhenFacingHero>true</StopCustomSpeedsWhenFacingHero>
+		</FirstTrackingReorient>
+		<HeroChase>
+			<HeroChasePosYOffset>0.100000</HeroChasePosYOffset>
+			<SpeedSmoothing>0.950000</SpeedSmoothing>
+			<EnemyHitDelay>0.350000</EnemyHitDelay>
+			<ChaseTimeOut>10.000000</ChaseTimeOut>
+		</HeroChase>
+		<Explode>
+			<CanDamageCloseMissileOnArrowExplode>true</CanDamageCloseMissileOnArrowExplode>
+			<CanDamageMissilesWhenPlayerHoming>true</CanDamageMissilesWhenPlayerHoming>
+			<Scale>0.400000</Scale>
+			<DefCollRadius>0.500000</DefCollRadius>
+			<DefCollRadiusWhenSucked>2.000000</DefCollRadiusWhenSucked>
+			<CharactersDamageTime>0.010000</CharactersDamageTime>
+			<TotalDamageTime>0.330000</TotalDamageTime>
+			<DefArrowExplodeCollRadius>0.800000</DefArrowExplodeCollRadius>
+			<ShakeCamera>
+				<Amplitude>0.003000</Amplitude>
+				<Duration>1.000000</Duration>
+				<Damping>1.500000</Damping>
+				<RollOffDistance>8.000000</RollOffDistance>
+			</ShakeCamera>
+		</Explode>
+		<Firebeam>
+			<Scale>0.100000</Scale>
+			<DefYOffset>-0.020000</DefYOffset>
+		</Firebeam>
+		<Arrow>
+			<EnableAssit>true</EnableAssit>
+			<AssistScale>0.050000</AssistScale>
+		</Arrow>
+	</CapturableMissile>
+	<WeakPoint>
+		<BasePositonOffset>+0.000 +0.200 +0.000</BasePositonOffset>
+		<BaseScale>+1.000 +1.000 +1.000</BaseScale>
+		<IdleEffectInterval>1.000000</IdleEffectInterval>
+		<HeroArrowTarget>
+			<Offset>+0.000 +0.800 +0.000</Offset>
+			<Rotation>+0.000 +0.000 +0.000</Rotation>
+			<Scale>+0.500 +1.000 +0.500</Scale>
+		</HeroArrowTarget>
+		<WeakPointChestF>
+			<Enable>true</Enable>
+			<Offset>+0.000 -0.160 +0.000</Offset>
+			<Rotation>-4.000 +0.000 +0.000</Rotation>
+			<Scale>+1.000 +1.000 +1.000</Scale>
+		</WeakPointChestF>
+		<WeakPointChestFTired>
+			<Enable>true</Enable>
+			<Offset>+0.000 +0.000 +0.000</Offset>
+			<Rotation>+0.000 +0.000 +0.000</Rotation>
+			<Scale>+1.000 +1.000 +1.000</Scale>
+		</WeakPointChestFTired>
+		<WeakPointLegR>
+			<Enable>true</Enable>
+			<Offset>+0.000 +0.000 +0.000</Offset>
+			<Rotation>+0.000 +0.000 +0.000</Rotation>
+			<Scale>+1.000 +1.000 +1.000</Scale>
+		</WeakPointLegR>
+		<WeakPointArmR>
+			<Enable>true</Enable>
+			<Offset>+0.070 +0.190 +0.400</Offset>
+			<Rotation>+90.000 +0.000 +0.000</Rotation>
+			<Scale>+1.000 +1.000 +1.000</Scale>
+			<PosBlendWeight>0.000000</PosBlendWeight>
+			<RotBlendWeight>0.600000</RotBlendWeight>
+		</WeakPointArmR>
+		<WeakPointLegL>
+			<Enable>true</Enable>
+			<Offset>+0.000 +0.000 +0.000</Offset>
+			<Rotation>+0.000 +0.000 +0.000</Rotation>
+			<Scale>+1.000 +1.000 +1.000</Scale>
+		</WeakPointLegL>
+		<WeakPointArmL>
+			<Enable>true</Enable>
+			<Offset>+0.070 +0.190 -0.400</Offset>
+			<Rotation>-95.000 +0.000 +0.000</Rotation>
+			<Scale>+1.000 +1.000 +1.000</Scale>
+			<PosBlendWeight>0.000000</PosBlendWeight>
+			<RotBlendWeight>0.600000</RotBlendWeight>
+		</WeakPointArmL>
+		<WeakPointHead>
+			<Enable>true</Enable>
+			<Offset>+0.000 -0.260 +0.000</Offset>
+			<Rotation>+0.000 +0.000 +0.000</Rotation>
+			<Scale>+1.000 +1.000 +1.000</Scale>
+		</WeakPointHead>
+		<FinalWeakpoint>Under</FinalWeakpoint>
+		<WeakPointUnder>
+			<Offset>+0.000 -1.900 -3.930</Offset>
+			<Rotation>-55.000 +0.000 +0.000</Rotation>
+			<Scale>+1.600 +0.800 +1.600</Scale>
+		</WeakPointUnder>
+		<WeakPointInMouth>
+			<Offset>-0.160 -0.590 +0.000</Offset>
+			<Rotation>+0.000 +0.000 -116.000</Rotation>
+			<Scale>+1.000 +2.300 +1.000</Scale>
+		</WeakPointInMouth>
+		<WeakPointChin>
+			<Offset>+1.130 -2.210 +0.000</Offset>
+			<Rotation>+0.000 +0.000 +155.000</Rotation>
+			<Scale>+1.000 +0.800 +1.000</Scale>
+		</WeakPointChin>
+		<BrokenPart>
+			<InitVeloToNomralVec>3.000000</InitVeloToNomralVec>
+			<InitVeloSpherical>2.000000</InitVeloSpherical>
+			<InitVeloY>8.000000</InitVeloY>
+			<Gravity>16.000000</Gravity>
+			<RotAngVeloRandomMin>1200.000000</RotAngVeloRandomMin>
+			<RotAngVeloRandomMax>2700.000000</RotAngVeloRandomMax>
+			<RotAngVeloDamping>1.000000</RotAngVeloDamping>
+		</BrokenPart>
+	</WeakPoint>
+	<Damage>
+		<ShakeCamera>
+			<Amplitude>0.040000</Amplitude>
+			<Duration>2.000000</Duration>
+			<Damping>4.000000</Damping>
+			<RollOffDistance>0.000000</RollOffDistance>
+		</ShakeCamera>
+		<RunForPhase2>
+			<YawRotStartDelay>2.000000</YawRotStartDelay>
+			<YawRotIntpOmega>1.000000</YawRotIntpOmega>
+		</RunForPhase2>
+		<RunForPhase3>
+			<YawRotStartDelay>5.200027</YawRotStartDelay>
+			<YawRotIntpOmega>3.000000</YawRotIntpOmega>
+		</RunForPhase3>
+		<RunForPhase4>
+			<YawRotStartDelay>7.000069</YawRotStartDelay>
+			<YawRotIntpOmega>3.000000</YawRotIntpOmega>
+		</RunForPhase4>
+	</Damage>
+	<Transition>
+		<JumpDuration>1.970000</JumpDuration>
+		<GenerateWaveDelay>2.100000</GenerateWaveDelay>
+	</Transition>
+	<WaveAttack>
+		<WaveDelayTime>1.950000</WaveDelayTime>
+		<Tutrle>
+			<RiseUpStartDelayTime>0.200000</RiseUpStartDelayTime>
+			<RiseUpDuration>0.500000</RiseUpDuration>
+			<JumpInitialVy>12.000000</JumpInitialVy>
+			<JumpGravityAccel>8.000000</JumpGravityAccel>
+			<BackToHomeHeightMargin>5.500000</BackToHomeHeightMargin>
+			<BackToHomeIntpOmega>3.700000</BackToHomeIntpOmega>
+		</Tutrle>
+		<WaterDeform>
+			<LifeDuration>7.000000</LifeDuration>
+			<WaveFrequency>4.500000</WaveFrequency>
+			<WaveFrequencyRandom>0.000000</WaveFrequencyRandom>
+			<WaveHeight>-6.000000</WaveHeight>
+			<WaveHeightRandom>0.000000</WaveHeightRandom>
+			<WaveHeightOffs>-0.250000</WaveHeightOffs>
+			<AttenuationStartRadius>0.000000</AttenuationStartRadius>
+			<EffectRadius>15.000000</EffectRadius>
+			<FalloffCurve>0.400000</FalloffCurve>
+			<AnimDeltaTimeScale>0.400000</AnimDeltaTimeScale>
+			<AnimDeltaTimeScaleRandom>0.000000</AnimDeltaTimeScaleRandom>
+			<AnimWaveFrequencyDamping>1.000000</AnimWaveFrequencyDamping>
+			<AnimWaveHeightDamping>2.000000</AnimWaveHeightDamping>
+		</WaterDeform>
+		<WaterDeformSub>
+			<LifeDuration>7.000000</LifeDuration>
+			<WaveFrequency>25.000000</WaveFrequency>
+			<WaveFrequencyRandom>0.000000</WaveFrequencyRandom>
+			<WaveHeight>-0.500000</WaveHeight>
+			<WaveHeightRandom>0.000000</WaveHeightRandom>
+			<WaveHeightOffs>0.000000</WaveHeightOffs>
+			<AttenuationStartRadius>0.000000</AttenuationStartRadius>
+			<EffectRadius>18.000000</EffectRadius>
+			<FalloffCurve>1.000000</FalloffCurve>
+			<AnimDeltaTimeScale>0.250000</AnimDeltaTimeScale>
+			<AnimDeltaTimeScaleRandom>0.000000</AnimDeltaTimeScaleRandom>
+			<AnimWaveFrequencyDamping>0.500000</AnimWaveFrequencyDamping>
+			<AnimWaveHeightDamping>1.000000</AnimWaveHeightDamping>
+		</WaterDeformSub>
+	</WaveAttack>
+	<FakeDie>
+		<HitStopDuration>0.100000</HitStopDuration>
+		<ExplodeDelay>6.100000</ExplodeDelay>
+		<InvisibleDelay>6.700000</InvisibleDelay>
+	</FakeDie>
+	<Revenge>
+		<ModelScale>1.000000</ModelScale>
+		<AppearFromUnderBridgeDelay>0.100000</AppearFromUnderBridgeDelay>
+		<WeakPointAppearDelay>0.010000</WeakPointAppearDelay>
+		<MissileAttack>
+			<EnableHeadAddAnim>false</EnableHeadAddAnim>
+			<MissileShootDelayTime>2.000000</MissileShootDelayTime>
+		</MissileAttack>
+		<WeakpointAppearShakeCamera>
+			<Amplitude>0.010000</Amplitude>
+			<Duration>0.900000</Duration>
+			<Damping>3.000000</Damping>
+			<RollOffDistance>0.000000</RollOffDistance>
+		</WeakpointAppearShakeCamera>
+	</Revenge>
+	<FinalDie>
+		<Duration>4.000000</Duration>
+		<ExplodeDelay>0.400000</ExplodeDelay>
+	</FinalDie>
+	<Bridge>
+		<ModelScale>1.000000</ModelScale>
+		<KnockHead>
+			<CollisionRadius>0.500000</CollisionRadius>
+			<CollisionLocalPos>+0.000 +0.000 +0.000</CollisionLocalPos>
+			<ShakeCamera>
+				<Amplitude>0.005000</Amplitude>
+				<Duration>0.200000</Duration>
+				<Damping>4.000000</Damping>
+				<RollOffDistance>0.000000</RollOffDistance>
+			</ShakeCamera>
+		</KnockHead>
+	</Bridge>
+	<Effect>
+		<WaterDeform>
+			<FootStep>
+				<LifeDuration>2.000000</LifeDuration>
+				<WaveFrequency>18.000000</WaveFrequency>
+				<WaveFrequencyRandom>0.500000</WaveFrequencyRandom>
+				<WaveHeight>-0.290000</WaveHeight>
+				<WaveHeightRandom>0.500000</WaveHeightRandom>
+				<WaveHeightOffs>-0.250000</WaveHeightOffs>
+				<AttenuationStartRadius>1.000000</AttenuationStartRadius>
+				<EffectRadius>5.000000</EffectRadius>
+				<FalloffCurve>1.500000</FalloffCurve>
+				<AnimDeltaTimeScale>0.500000</AnimDeltaTimeScale>
+				<AnimDeltaTimeScaleRandom>0.200000</AnimDeltaTimeScaleRandom>
+				<AnimWaveFrequencyDamping>2.000000</AnimWaveFrequencyDamping>
+				<AnimWaveHeightDamping>1.000000</AnimWaveHeightDamping>
+			</FootStep>
+			<Jump>
+				<LifeDuration>5.000000</LifeDuration>
+				<WaveFrequency>12.000000</WaveFrequency>
+				<WaveFrequencyRandom>0.300000</WaveFrequencyRandom>
+				<WaveHeight>-1.600000</WaveHeight>
+				<WaveHeightRandom>0.250000</WaveHeightRandom>
+				<WaveHeightOffs>0.250000</WaveHeightOffs>
+				<AttenuationStartRadius>1.000000</AttenuationStartRadius>
+				<EffectRadius>15.000000</EffectRadius>
+				<FalloffCurve>2.000000</FalloffCurve>
+				<AnimDeltaTimeScale>0.600000</AnimDeltaTimeScale>
+				<AnimDeltaTimeScaleRandom>0.300000</AnimDeltaTimeScaleRandom>
+				<AnimWaveFrequencyDamping>1.300000</AnimWaveFrequencyDamping>
+				<AnimWaveHeightDamping>1.300000</AnimWaveHeightDamping>
+			</Jump>
+			<Landing>
+				<LifeDuration>5.000000</LifeDuration>
+				<WaveFrequency>15.000000</WaveFrequency>
+				<WaveFrequencyRandom>0.300000</WaveFrequencyRandom>
+				<WaveHeight>-2.000000</WaveHeight>
+				<WaveHeightRandom>0.250000</WaveHeightRandom>
+				<WaveHeightOffs>0.000000</WaveHeightOffs>
+				<AttenuationStartRadius>1.000000</AttenuationStartRadius>
+				<EffectRadius>14.000000</EffectRadius>
+				<FalloffCurve>1.600000</FalloffCurve>
+				<AnimDeltaTimeScale>0.500000</AnimDeltaTimeScale>
+				<AnimDeltaTimeScaleRandom>0.300000</AnimDeltaTimeScaleRandom>
+				<AnimWaveFrequencyDamping>1.000000</AnimWaveFrequencyDamping>
+				<AnimWaveHeightDamping>1.500000</AnimWaveHeightDamping>
+			</Landing>
+			<CanisterLand>
+				<LifeDuration>3.000000</LifeDuration>
+				<WaveFrequency>9.000000</WaveFrequency>
+				<WaveFrequencyRandom>0.200000</WaveFrequencyRandom>
+				<WaveHeight>-0.320000</WaveHeight>
+				<WaveHeightRandom>0.200000</WaveHeightRandom>
+				<WaveHeightOffs>-0.250000</WaveHeightOffs>
+				<AttenuationStartRadius>1.000000</AttenuationStartRadius>
+				<EffectRadius>3.000000</EffectRadius>
+				<FalloffCurve>1.500000</FalloffCurve>
+				<AnimDeltaTimeScale>1.000000</AnimDeltaTimeScale>
+				<AnimDeltaTimeScaleRandom>0.200000</AnimDeltaTimeScaleRandom>
+				<AnimWaveFrequencyDamping>2.000000</AnimWaveFrequencyDamping>
+				<AnimWaveHeightDamping>2.000000</AnimWaveHeightDamping>
+			</CanisterLand>
+		</WaterDeform>
+	</Effect>
+</AloyMiniBoss>
