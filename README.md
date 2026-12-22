@@ -2,45 +2,50 @@
 
 # AstroRecomp
 
-**Experimental Astro Bot PC port project**
+**Experimental Astro Bot PC port exploration**
 
-![Status](https://img.shields.io/badge/status-experimental-orange) ![Platform](https://img.shields.io/badge/target-PC-blue)
+![Status](https://img.shields.io/badge/status-experimental-orange) ![Build](https://img.shields.io/badge/PC%20build-unverified-lightgrey)
 
 </div>
 
 ## Overview
 
-AstroRecomp explores a PC port of Astro Bot. The project is experimental. A working PC build and verified setup procedure have not yet been published here. The private repository contains the inventoried game files.
+AstroRecomp is an experimental project exploring an Astro Bot PC port. The repository currently contains an inventoried game-file dump and documentation. No working PC port or tested launch procedure has been established.
 
-## Getting started
+## Repository contents
 
-1. Obtain a legally owned copy of the game and any files required by the project.
-2. Check the repository's releases and documentation for a compatible PC build and its requirements.
-3. If a build is available, follow its instructions for placing your game data and launching the executable.
+| Path | Contents |
+| --- | --- |
+| `files/` | Uploaded game files and associated data |
+| `files/app0/` | Game data and platform-related files |
+| `.gitattributes` | Git LFS rules for oversized files |
 
-The uploaded game files have passed a byte-level integrity check against the local dump. A verified PC executable is not available yet. Setup steps will be expanded when a tested build is ready.
+Some files are stored using Git LFS. The full dataset is approximately **160.55 GB** before checkout overhead. Downloading it requires substantial disk space and may consume the repository owner's LFS bandwidth allowance.
 
-## Project status
+## PC build status
 
 | Area | Status |
 | --- | --- |
 | PC build | Unverified |
-| Setup instructions | In progress |
-| Game assets | Uploaded and integrity checked |
+| Setup instructions | Awaiting a tested build |
+| Game-file upload | Complete |
+| Integrity check | Passed |
+
+The presence of an `app.exe` file does not establish that it is a working PC port. No release or verified launch instructions are currently published.
 
 ## Integrity verification
 
-- Files checked: **167,318**
-- Source size: **160,554,146,373 bytes**
-- Result: **0 mismatches** on the final pass
-- Verified commit: `c7692caed0467182bd873bee929a83d05b13a06e`
+- Source files checked **167,318**
+- Source size **160,554,146,373 bytes**
+- Final result **0 mismatches**
+- Verified game-file commit `c7692caed0467182bd873bee929a83d05b13a06e`
 
-Regular Git files were compared using Git blob hashes. Git LFS files were checked against their SHA-256 pointers and sizes. The remote branch matched the verified commit.
+Regular files were compared against Git blob hashes. LFS files were compared against their SHA-256 pointers and sizes. GitHub's `main` branch matched the verified commit at the time of the check.
 
 ## Contributing
 
-Use GitHub Issues to report documentation problems or share reproducible findings. Include your Windows version, hardware details, and the build identifier when reporting a problem. Avoid attaching copyrighted game files.
+Use GitHub Issues for documentation corrections and reproducible findings. Include relevant build and system details when reporting a problem. Avoid attaching game files to issues.
 
-## Credits and rights
+## Rights and attribution
 
-Astro Bot and its game assets belong to their respective rights holders. AstroRecomp is an independent experimental project and is not affiliated with or endorsed by Sony or Team Asobi.
+Astro Bot and its assets belong to their respective rights holders. This independent project is not affiliated with or endorsed by Sony or Team Asobi. Public visibility does not grant rights to redistribute the game assets.
