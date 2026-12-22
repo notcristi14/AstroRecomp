@@ -10,7 +10,7 @@
 
 ## Overview
 
-AstroRecomp explores a PC port of Astro Bot. The project is experimental. A working PC build and verified setup procedure have not yet been published here.
+AstroRecomp explores a PC port of Astro Bot. The project is experimental. A working PC build and verified setup procedure have not yet been published here. The private repository contains the inventoried game files.
 
 ## Getting started
 
@@ -18,7 +18,7 @@ AstroRecomp explores a PC port of Astro Bot. The project is experimental. A work
 2. Check the repository's releases and documentation for a compatible PC build and its requirements.
 3. If a build is available, follow its instructions for placing your game data and launching the executable.
 
-The original game files and a verified executable are currently unavailable in this repository. Setup steps will be expanded when a tested build is ready.
+The uploaded game files have passed a byte-level integrity check against the local dump. A verified PC executable is not available yet. Setup steps will be expanded when a tested build is ready.
 
 ## Project status
 
@@ -26,7 +26,16 @@ The original game files and a verified executable are currently unavailable in t
 | --- | --- |
 | PC build | Unverified |
 | Setup instructions | In progress |
-| Game assets | Not distributed here |
+| Game assets | Uploaded and integrity checked |
+
+## Integrity verification
+
+- Files checked: **167,318**
+- Source size: **160,554,146,373 bytes**
+- Result: **0 mismatches** on the final pass
+- Verified commit: `c7692caed0467182bd873bee929a83d05b13a06e`
+
+Regular Git files were compared using Git blob hashes. Git LFS files were checked against their SHA-256 pointers and sizes. The remote branch matched the verified commit.
 
 ## Contributing
 
