@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<effect xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mstns="http://scei.sony.co.jp/EffectEditor.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="http://scei.sony.co.jp/EffectEditor.xsd">
+	<mstns:Property name="" label="EffectProperty" x="0" y="0" visible="true" enable="true" showUnconnectedPins="true" EditorVersion="20210323 1322" DeadTime="3" IsLooping="false" ManualBounding="false" BoundingVolumeCenter="0 0 0" BoundingVolumeSize="1 1 1" LoopOffset="0" Fps="60" secondTimescaleRatio="1" secondColorscaleRatio="0" secondLightscaleRatio="0" manualNearCullingDistance="false" manualNearCullingDistanceStart="6" manualNearCullingDistanceEnd="4" exportSize="1 1 1" exportDirection="0 1 0" exportThumbnail="" exportThumbnailSize="1" exportThumbnailAxis="XY" exportBillboard="true" exportBillboardAxis="ALL" exportTwoPoint="false" />
+	<mstns:Element xsi:type="mstns:EmitterType" name="Emitter_6" label="exp" x="2012" y="684" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="0.2" FollowFlags="All" SpawnCondition="Time" SpawnSpace="Local" SpawnCount="20" MaxParticlesOverride="0" InheritSpeed="0" PositionMin="0 0.05 0.1" PositionMax="0 0.05 0.1" VelocityMin="0 0 -1" VelocityMax="0 0 -1" ExtraField="Color" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ExtraFlag="None" SizeMin="0.25" SizeMax="0.25" LifeMin="0.1" LifeMax="0.1" PositionScl="1 1 1" VelocityScl="1 1 1" OffsetSeed="0" OrderedSpawn="false" />
+	<mstns:Element xsi:type="mstns:TextureType" name="Texture_4" label="Texture_4" x="1297" y="656" visible="true" enable="true" showUnconnectedPins="true" TextureFile="asset\graphic\prein\effects\textures\enemy_sumo_hand.tif" swizzle="false" TextureAddressing="Clamp" TextureInterpolation="Linear" AnimMode="FrameAnimation" uvScale1="1" uvScale2="1" uvScale3="1" minLod="0" maxLod="12" lodBias="0" anisotropy="1" FrameAnim_StartFrame="0" FrameAnim_StartFrameRandomize="false" FrameAnim_AnimSpeed="0" FrameAnim_AnimSpeedUseSystemTime="false" FrameAnim_VerticalDivCount="1" FrameAnim_HorizontalDivCount="1" ScrollAnim_StartFrame="0 0 1 1" ScrollAnim_EndFrame="0 0 1 1" ScrollAnim_RandomStartFrame="0 0 1 1" ScrollAnim_RandomEndFrame="0 0 1 1" ScrollAnim_UvSpeed="0 0 0 0" ScrollAnim_SpecifyUvSpeed="false" ScrollAnim_UvSpeedUseSystemTime="false" ScrollAnim_RotateUvBack="false" ScrollAnim_RandomizeUvPos="false" ScrollAnim_CurveValueOfChange="0" ScrollAnim_MainGridDivCount="10" ScrollAnim_SubGridDivCount="2" />
+	<mstns:Element xsi:type="mstns:Curve4SetType" name="Curve4_5" label="Curve4_5" x="1352" y="945" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="1 0" tangentInType="Linear" tangentOut="0.707106769 0.707106769" tangentOutType="Linear" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="2" tangentIn="0.707106769 0.707106769" tangentInType="Linear" tangentOut="1 0" tangentOutType="Linear" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="1 0" tangentInType="Linear" tangentOut="0.707106769 0.707106769" tangentOutType="Linear" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="2" tangentIn="0.707106769 0.707106769" tangentInType="Linear" tangentOut="1 0" tangentOutType="Linear" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="1 0" tangentInType="Linear" tangentOut="0.707106769 0.707106769" tangentOutType="Linear" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="2" tangentIn="0.707106769 0.707106769" tangentInType="Linear" tangentOut="1 0" tangentOutType="Linear" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value" />
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:MaterialType" name="Material_7" label="Material_7" x="1640" y="684" visible="true" enable="true" showUnconnectedPins="true" RendererStage="TransparentHalfResolution" MeshShape="Quad" MeshFilePath="" MeshExtraCount="0" RendererType="Mesh" SpriteType="Billboard(ViewpointOriented)" LineType="FlatLineCameraZ" MeshType="System" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ScaleMin="1 1 1" ScaleMax="1 1 1" RotX="-90 -90" AngVelX="0 0" RotY="0 0" AngVelY="0 0" RotZ="0 0" AngVelZ="0 0" AdditiveBlend="1" Light="false" FaceCulling="None" ColorRampType="Alpha" ZOffset="0" ZTest="true" ZWrite="false" ZSort="false" SoftParticle="0.1" SpriteCenterOffset="0" DrawPriority="0" LineTermination="None" HighResolution="false" Fresnel="true" FresnelBorderL="0" FresnelBorderH="1" />
+	<mstns:Element xsi:type="mstns:Curve8SetType" name="Curve8_8" label="Curve8_8" x="1253" y="873" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="2.5" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="0.5" y="0.5" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.5" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="0.5" y="0.1" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="5" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="0.5" y="1" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.166666672" y="0.5" tangentIn="0.8574929 -0.5144958" tangentInType="Spline" tangentOut="0.8574929 -0.5144958" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="X' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-20561" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="2.5" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="0.5" y="0.5" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Y' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-5242961" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.5" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="0.5" y="0.1" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Z' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-5263361" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="5" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="0.5" y="1" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="W' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16777216" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.166666672" y="0.5" tangentIn="0.8574929 -0.5144958" tangentInType="Spline" tangentOut="0.8574929 -0.5144958" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:MaterialType" name="Material_8" label="Material_8" x="1647" y="962" visible="true" enable="true" showUnconnectedPins="true" RendererStage="Distortion" MeshShape="Quad" MeshFilePath="target\data\prein\effects\gfx\ms_enemy_sumo_hand.jxm" MeshExtraCount="0" RendererType="Mesh" SpriteType="Billboard(ViewpointOriented)" LineType="FlatLineCameraZ" MeshType="Mesh" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ScaleMin="1 1 1" ScaleMax="1 1 1" RotX="0 0" AngVelX="0 0" RotY="0 0" AngVelY="0 0" RotZ="0 0" AngVelZ="0 0" AdditiveBlend="1" Light="false" FaceCulling="None" ColorRampType="Alpha" ZOffset="0" ZTest="true" ZWrite="false" ZSort="false" SoftParticle="0.1" SpriteCenterOffset="0" DrawPriority="0" LineTermination="None" HighResolution="false" Fresnel="true" FresnelBorderL="0" FresnelBorderH="1" />
+	<mstns:Element xsi:type="mstns:EmitterType" name="Emitter_8" label="exp" x="2015" y="946" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="0.2" FollowFlags="All" SpawnCondition="Time" SpawnSpace="Local" SpawnCount="20" MaxParticlesOverride="0" InheritSpeed="0" PositionMin="0 0 0.1" PositionMax="0 0 0.1" VelocityMin="0 0 -1" VelocityMax="0 0 -1" ExtraField="Color" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ExtraFlag="None" SizeMin="1" SizeMax="1" LifeMin="0.1" LifeMax="0.1" PositionScl="1 1 1" VelocityScl="1 1 1" OffsetSeed="0" OrderedSpawn="false" />
+	<mstns:Element xsi:type="mstns:Curve8SetType" name="Curve8_10" label="Curve8_10" x="1479" y="1064" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.333333343" y="0.25" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0" tangentIn="0.9363291 -0.351123452" tangentInType="Spline" tangentOut="0.9363291 -0.351123452" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="X' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-20561" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Y' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-5242961" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Z' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-5263361" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="W' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16777216" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.333333343" y="0.25" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0" tangentIn="0.9363291 -0.351123452" tangentInType="Spline" tangentOut="0.9363291 -0.351123452" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+	</mstns:Element>
+	<mstns:Connection label="" outputNode="Curve4_5" outputPin="0" inputNode="Material_7" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Texture_4" outputPin="0" inputNode="Material_7" inputPin="3" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve8_8" outputPin="0" inputNode="Material_7" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Material_8" outputPin="0" inputNode="Emitter_8" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve4_5" outputPin="0" inputNode="Material_8" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve8_10" outputPin="0" inputNode="Material_8" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Material_7" outputPin="0" inputNode="Emitter_6" inputPin="4" visible="true" enable="true" />
+</effect>

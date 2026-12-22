@@ -1,0 +1,747 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<effect xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mstns="http://scei.sony.co.jp/EffectEditor.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns="http://scei.sony.co.jp/EffectEditor.xsd">
+	<mstns:Property name="" label="EffectProperty" x="0" y="0" visible="true" enable="true" showUnconnectedPins="true" EditorVersion="20231221 1634" DeadTime="10" IsLooping="false" ManualBounding="true" BoundingVolumeCenter="0 0 0" BoundingVolumeSize="10 10 10" LoopOffset="0" Fps="60" secondTimescaleRatio="1" secondColorscaleRatio="0" secondLightscaleRatio="0" manualNearCullingDistance="false" manualNearCullingDistanceStart="6" manualNearCullingDistanceEnd="4" exportSize="1 1 1" exportDirection="0 1 0" exportThumbnail="" exportThumbnailSize="1" exportThumbnailAxis="XY" exportBillboard="true" exportBillboardAxis="ALL" exportTwoPoint="false" />
+	<mstns:Element xsi:type="mstns:EmitterType" name="Emitter_2" label="Glow" x="8554" y="-299" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="1" FollowFlags="All" SpawnCondition="Once" SpawnSpace="World" SpawnCount="1" MaxParticlesOverride="0" InheritSpeed="0" PositionMin="0 0 0" PositionMax="0 0 0" VelocityMin="0 0 0" VelocityMax="0 0 0" ExtraField="Color" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ExtraFlag="None" SizeMin="2" SizeMax="2" LifeMin="0.25" LifeMax="0.25" PositionScl="1 1 1" VelocityScl="1 1 1" OffsetSeed="0" OrderedSpawn="false" UseShiftGlobal="false" OnlyUnderWater="false" UnderWaterOffset="0" UnderWaterFadeDistance="0" />
+	<mstns:Element xsi:type="mstns:MaterialType" name="Material_2" label="Material_2" x="8293" y="-328" visible="true" enable="true" showUnconnectedPins="true" RendererStage="Transparent" MeshShape="Quad" MeshFilePath="" MeshExtraCount="0" RendererType="Sprite" SpriteType="Billboard" LineType="FlatLineCameraZ" MeshType="System" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ScaleMin="1 1 1" ScaleMax="1 1 1" RotX="-90 90" AngVelX="0 0" RotY="0 0" AngVelY="0 0" RotZ="0 0" AngVelZ="0 0" AdditiveBlend="1" Light="false" FaceCulling="None" ColorRampType="Radial" ZOffset="0.5" ZTest="true" ZWrite="false" ZSort="false" SoftParticle="0.5" SpriteCenterOffset="0" DrawPriority="0" LineTermination="None" HighResolution="false" Fresnel="false" FresnelBorderL="0" FresnelBorderH="1" DisplacementVertexColorMask="false" DisplacementUnitScale="0.01" DisplacementScaleMin="1 1 1" DisplacementScaleMax="1 1 1" ViewAngleFadeStart="1" ViewAngleFadeEnd="1" ViewAngleFadeAxisScale="1 0 1" FluidMask="0" />
+	<mstns:Element xsi:type="mstns:Curve4SetType" name="Curve4_5" label="Color" x="8173" y="-250" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="1 0" tangentInType="Spline" tangentOut="1 0" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.5" tangentIn="1 0" tangentInType="Spline" tangentOut="1 0" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.25" tangentIn="1 0" tangentInType="Spline" tangentOut="1 0" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="0.25" y="0.5" tangentIn="1 0" tangentInType="Spline" tangentOut="1 0" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:Curve4SetType" name="Curve4_6" label="Ramp" x="8176" y="-172" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value" />
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value" />
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value" />
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="0.705343 -0.708866239" tangentInType="Spline" tangentOut="0.705343 -0.708866239" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="0.9950298" y="0" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:Curve4SetType" name="Curve4_2" label="Curve4_2" x="8102" y="612" visible="true" enable="true" showUnconnectedPins="false">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.1" tangentIn="0.14984706 0.9887092" tangentInType="Fixed" tangentOut="0.14984706 0.9887092" tangentOutType="Fixed" brokenTangents="false" />
+			<mstns:ControlPoint x="0.117473848" y="0.5864095" tangentIn="0.342697561 0.9394458" tangentInType="Fixed" tangentOut="0.34269768 0.939445734" tangentOutType="Fixed" brokenTangents="false" />
+			<mstns:ControlPoint x="1.00162983" y="2" tangentIn="0.890819669 0.454357" tangentInType="Fixed" tangentOut="0.890819669 0.454357" tangentOutType="Fixed" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.1" tangentIn="0.14984706 0.9887092" tangentInType="Fixed" tangentOut="0.14984706 0.9887092" tangentOutType="Fixed" brokenTangents="false" />
+			<mstns:ControlPoint x="0.117473848" y="0.5864095" tangentIn="0.342697561 0.9394458" tangentInType="Fixed" tangentOut="0.34269768 0.939445734" tangentOutType="Fixed" brokenTangents="false" />
+			<mstns:ControlPoint x="1.00162983" y="2" tangentIn="0.890819669 0.454357" tangentInType="Fixed" tangentOut="0.890819669 0.454357" tangentOutType="Fixed" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.1" tangentIn="0.14984706 0.9887092" tangentInType="Fixed" tangentOut="0.14984706 0.9887092" tangentOutType="Fixed" brokenTangents="false" />
+			<mstns:ControlPoint x="0.117473848" y="0.5864095" tangentIn="0.342697561 0.9394458" tangentInType="Fixed" tangentOut="0.34269768 0.939445734" tangentOutType="Fixed" brokenTangents="false" />
+			<mstns:ControlPoint x="1.00162983" y="2" tangentIn="0.890819669 0.454357" tangentInType="Fixed" tangentOut="0.890819669 0.454357" tangentOutType="Fixed" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value" />
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:MaterialType" name="Material_3" label="BGmain" x="8303" y="501" visible="true" enable="true" showUnconnectedPins="true" RendererStage="TransparentHalfResolution" MeshShape="Quad" MeshFilePath="" MeshExtraCount="0" RendererType="Sprite" SpriteType="Billboard(ViewpointOriented)" LineType="FlatLineCameraZAlpha" MeshType="System" ColorMinF4="3 3 3 1" ColorMaxF4="3 3 3 1" ScaleMin="1 1 1" ScaleMax="1 1 1" RotX="0 0" AngVelX="0 0" RotY="0 0" AngVelY="0 0" RotZ="0 0" AngVelZ="0 0" AdditiveBlend="1" Light="false" FaceCulling="None" ColorRampType="Radial" ZOffset="0" ZTest="true" ZWrite="false" ZSort="false" SoftParticle="0.1" SpriteCenterOffset="0" DrawPriority="0" LineTermination="None" HighResolution="false" Fresnel="false" FresnelBorderL="0" FresnelBorderH="1" DisplacementVertexColorMask="false" DisplacementUnitScale="0.01" DisplacementScaleMin="1 1 1" DisplacementScaleMax="1 1 1" ViewAngleFadeStart="1" ViewAngleFadeEnd="1" ViewAngleFadeAxisScale="1 0 1" FluidMask="0" />
+	<mstns:Element xsi:type="mstns:EmitterType" name="Emitter_3" label="SmallRock" x="8599" y="496" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="1" FollowFlags="Pos|Rot|Scl" SpawnCondition="Once" SpawnSpace="Local" SpawnCount="1" MaxParticlesOverride="0" InheritSpeed="0" PositionMin="0 0 0" PositionMax="0 0 0" VelocityMin="0 0 0" VelocityMax="0 0 0" ExtraField="Color" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ExtraFlag="None" SizeMin="0.5" SizeMax="0.5" LifeMin="0.2" LifeMax="0.2" PositionScl="1 1 1" VelocityScl="1 1 1" OffsetSeed="0" OrderedSpawn="false" UseShiftGlobal="false" OnlyUnderWater="false" UnderWaterOffset="0" UnderWaterFadeDistance="0" />
+	<mstns:Element xsi:type="mstns:TextureType" name="Texture_4" label="Texture_4" x="8049" y="466" visible="true" enable="true" showUnconnectedPins="true" TextureFile="asset\graphic\prein\effects\textures\flare_02.tif" swizzle="false" TextureAddressing="Wrap" TextureInterpolation="Linear" AnimMode="FrameAnimation" uvScale1="1" uvScale2="1" uvScale3="1" minLod="0" maxLod="12" lodBias="0" anisotropy="1" FrameAnim_StartFrame="0" FrameAnim_StartFrameRandomize="false" FrameAnim_AnimSpeed="0" FrameAnim_AnimSpeedUseSystemTime="false" FrameAnim_VerticalDivCount="1" FrameAnim_HorizontalDivCount="1" ScrollAnim_StartFrame="0 0 1 1" ScrollAnim_EndFrame="0 0 1 1" ScrollAnim_RandomStartFrame="0 0 1 1" ScrollAnim_RandomEndFrame="0 0 1 1" ScrollAnim_UvSpeed="0 0 0 0" ScrollAnim_SpecifyUvSpeed="false" ScrollAnim_UvSpeedUseSystemTime="false" ScrollAnim_RotateUvBack="false" ScrollAnim_RandomizeUvPos="false" ScrollAnim_CurveValueOfChange="0" ScrollAnim_MainGridDivCount="10" ScrollAnim_SubGridDivCount="2" />
+	<mstns:Element xsi:type="mstns:Curve4SetType" name="Curve4_1" label="Curve4_1" x="8139" y="710" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value" />
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value" />
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value" />
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.5" y="5" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:MeshType" name="Mesh_5" label="Mesh_5" x="7264" y="-611" visible="true" enable="true" showUnconnectedPins="true" MeshSystem="Sphere" MeshScale="1" MeshFile="" VertexCount="0" />
+	<mstns:Element xsi:type="mstns:CustomMaterialType_Asobi" name="CustomMaterial_Asobi_4" label="CustomMaterial_Asobi_4" x="6695" y="-589" visible="true" enable="true" showUnconnectedPins="true" Attr1Name="Lighting" Attr2Name="FullLighting" Attr3Name="" Attr4Name="" Attr5Name="" Attr6Name="" Attr7Name="" Attr8Name="" Attr1Param="1 0 0 0" Attr2Param="1 0.2 0.1 1" Attr3Param="1 1 1 1" Attr4Param="1 1 1 1" Attr5Param="1 1 1 1" Attr6Param="1 1 1 1" Attr7Param="1 1 1 1" Attr8Param="1 1 1 1" />
+	<mstns:Element xsi:type="mstns:EmitterType" name="Emitter_14" label="Chips Inner" x="7594" y="-723" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="1" FollowFlags="All" SpawnCondition="Once" SpawnSpace="World" SpawnCount="25" MaxParticlesOverride="0" InheritSpeed="0" PositionMin="0 0 0" PositionMax="0 0 0" VelocityMin="-0.5 1 -0.1" VelocityMax="0.5 2.2 -0.5" ExtraField="Color" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ExtraFlag="None" SizeMin="0.3" SizeMax="0.4" LifeMin="5" LifeMax="6" PositionScl="0.15 0.15 0.15" VelocityScl="0.5 1 0.2" OffsetSeed="0" OrderedSpawn="true" UseShiftGlobal="false" OnlyUnderWater="false" UnderWaterOffset="0" UnderWaterFadeDistance="0" />
+	<mstns:Element xsi:type="mstns:MaterialType" name="Material_11" label="Material_11" x="7019" y="-816" visible="true" enable="true" showUnconnectedPins="true" RendererStage="Transparent" MeshShape="Quad" MeshFilePath="target\data\prein\effects\gfx\ms_locoroco_flower_01.jxm" MeshExtraCount="0" RendererType="Mesh" SpriteType="Billboard(ViewpointOriented)" LineType="FlatLineCameraZ" MeshType="Mesh" ColorMinF4="0 0.629 1 1" ColorMaxF4="0 0.629 1 1" ScaleMin="1 1 1" ScaleMax="1 1 1" RotX="0 0" AngVelX="0 0" RotY="0 0" AngVelY="0 0" RotZ="-360 360" AngVelZ="-360 360" AdditiveBlend="0" Light="true" FaceCulling="Back" ColorRampType="Alpha" ZOffset="0" ZTest="true" ZWrite="true" ZSort="false" SoftParticle="0.1" SpriteCenterOffset="0" DrawPriority="0" LineTermination="None" HighResolution="false" Fresnel="false" FresnelBorderL="0" FresnelBorderH="1" DisplacementVertexColorMask="false" DisplacementUnitScale="0.01" DisplacementScaleMin="1 1 1" DisplacementScaleMax="1 1 1" ViewAngleFadeStart="1" ViewAngleFadeEnd="1" ViewAngleFadeAxisScale="1 0 1" FluidMask="0" />
+	<mstns:Element xsi:type="mstns:MeshType" name="Mesh_6" label="Mesh_6" x="7251" y="52" visible="true" enable="true" showUnconnectedPins="true" MeshSystem="Circle" MeshScale="1" MeshFile="" VertexCount="0" />
+	<mstns:Element xsi:type="mstns:ForceType" name="Force_8" label="Force" x="7253" y="-303" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="5" FollowFlags="Pos|Scl" ForceType="Custom" SpawnSpace="World" BoundingShape="Sphere" BoundingScale="10 10 10 1" MagnitudeMax="1" MagnitudeMin="0" Threshold="1" EnergyFactor="1" Direction="0 -0.04 0" ForceDir="9.8" ForceDump="2" ForceCenter="0" ForceVortex="0" />
+	<mstns:Element xsi:type="mstns:Curve4SetType" name="Curve4_7" label="Curve4_7" x="8110" y="205" visible="true" enable="true" showUnconnectedPins="false">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.3" tangentIn="0.283873826 0.958861649" tangentInType="Spline" tangentOut="0.283873826 0.958861649" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="0.20723708" y="1" tangentIn="0.45530054 0.8903378" tangentInType="Fixed" tangentOut="0.455300629 0.890337765" tangentOutType="Fixed" brokenTangents="false" />
+			<mstns:ControlPoint x="1.00162983" y="2" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.3" tangentIn="0.283873826 0.958861649" tangentInType="Spline" tangentOut="0.283873826 0.958861649" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="0.20723708" y="1" tangentIn="0.45530054 0.8903378" tangentInType="Fixed" tangentOut="0.455300629 0.890337765" tangentOutType="Fixed" brokenTangents="false" />
+			<mstns:ControlPoint x="1.00162983" y="2" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.3" tangentIn="0.283873826 0.958861649" tangentInType="Spline" tangentOut="0.283873826 0.958861649" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="0.20723708" y="1" tangentIn="0.45530054 0.8903378" tangentInType="Fixed" tangentOut="0.455300629 0.890337765" tangentOutType="Fixed" brokenTangents="false" />
+			<mstns:ControlPoint x="1.00162983" y="2" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value" />
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:MaterialType" name="Material_6" label="BGmain" x="8322" y="78" visible="true" enable="true" showUnconnectedPins="true" RendererStage="TransparentHalfResolution" MeshShape="Quad" MeshFilePath="" MeshExtraCount="0" RendererType="Sprite" SpriteType="Billboard(ViewpointOriented)" LineType="FlatLineCameraZAlpha" MeshType="System" ColorMinF4="5 5 5 1" ColorMaxF4="5 5 5 1" ScaleMin="1 1 1" ScaleMax="1 1 1" RotX="0 0" AngVelX="0 0" RotY="0 0" AngVelY="0 0" RotZ="0 0" AngVelZ="0 0" AdditiveBlend="1" Light="false" FaceCulling="None" ColorRampType="Alpha" ZOffset="0" ZTest="true" ZWrite="false" ZSort="false" SoftParticle="0.2" SpriteCenterOffset="0" DrawPriority="0" LineTermination="None" HighResolution="false" Fresnel="false" FresnelBorderL="0" FresnelBorderH="1" DisplacementVertexColorMask="false" DisplacementUnitScale="0.01" DisplacementScaleMin="1 1 1" DisplacementScaleMax="1 1 1" ViewAngleFadeStart="1" ViewAngleFadeEnd="1" ViewAngleFadeAxisScale="1 0 1" FluidMask="0" />
+	<mstns:Element xsi:type="mstns:EmitterType" name="Emitter_6" label="SmallRock" x="8619" y="95" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="1" FollowFlags="Pos|Rot|Scl" SpawnCondition="Once" SpawnSpace="World" SpawnCount="1" MaxParticlesOverride="0" InheritSpeed="0" PositionMin="0 0 0" PositionMax="0 0 0" VelocityMin="0 0 0" VelocityMax="0 0 0" ExtraField="Color" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ExtraFlag="None" SizeMin="1" SizeMax="1" LifeMin="0.1" LifeMax="0.1" PositionScl="1 1 1" VelocityScl="1 1 1" OffsetSeed="0" OrderedSpawn="false" UseShiftGlobal="false" OnlyUnderWater="false" UnderWaterOffset="0" UnderWaterFadeDistance="0" />
+	<mstns:Element xsi:type="mstns:TextureType" name="Texture_9" label="Texture_9" x="8069" y="61" visible="true" enable="true" showUnconnectedPins="true" TextureFile="asset\graphic\prein\effects\textures\flare_03.tif" swizzle="false" TextureAddressing="Wrap" TextureInterpolation="Linear" AnimMode="FrameAnimation" uvScale1="1" uvScale2="1" uvScale3="1" minLod="0" maxLod="12" lodBias="0" anisotropy="1" FrameAnim_StartFrame="0" FrameAnim_StartFrameRandomize="false" FrameAnim_AnimSpeed="0" FrameAnim_AnimSpeedUseSystemTime="false" FrameAnim_VerticalDivCount="1" FrameAnim_HorizontalDivCount="1" ScrollAnim_StartFrame="0 0 1 1" ScrollAnim_EndFrame="0 0 1 1" ScrollAnim_RandomStartFrame="0 0 1 1" ScrollAnim_RandomEndFrame="0 0 1 1" ScrollAnim_UvSpeed="0 0 0 0" ScrollAnim_SpecifyUvSpeed="false" ScrollAnim_UvSpeedUseSystemTime="false" ScrollAnim_RotateUvBack="false" ScrollAnim_RandomizeUvPos="false" ScrollAnim_CurveValueOfChange="0" ScrollAnim_MainGridDivCount="10" ScrollAnim_SubGridDivCount="2" />
+	<mstns:Element xsi:type="mstns:Curve4SetType" name="Curve4_12" label="Curve4_12" x="8126" y="294" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value" />
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value" />
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value" />
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.5833333" y="1" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0" tangentIn="0.3846154 -0.923076868" tangentInType="Spline" tangentOut="0.3846154 -0.923076868" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:EmitterType" name="Emitter_1" label="Glow" x="8553" y="-672" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="1" FollowFlags="All" SpawnCondition="Once" SpawnSpace="Local" SpawnCount="1" MaxParticlesOverride="0" InheritSpeed="0" PositionMin="0 0 0" PositionMax="0 0 0" VelocityMin="0 0 0" VelocityMax="0 0 0" ExtraField="Color" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ExtraFlag="None" SizeMin="1.4" SizeMax="1.4" LifeMin="2" LifeMax="2" PositionScl="1 1 1" VelocityScl="1 1 1" OffsetSeed="0" OrderedSpawn="false" UseShiftGlobal="false" OnlyUnderWater="false" UnderWaterOffset="0" UnderWaterFadeDistance="0" />
+	<mstns:Element xsi:type="mstns:MaterialType" name="Material_13" label="Material_13" x="8305" y="-691" visible="true" enable="true" showUnconnectedPins="true" RendererStage="TransparentHalfResolution" MeshShape="Quad" MeshFilePath="" MeshExtraCount="0" RendererType="Sprite" SpriteType="Billboard" LineType="FlatLineCameraZ" MeshType="System" ColorMinF4="1 0.847 0.408 1" ColorMaxF4="1 0.847 0.408 1" ScaleMin="1 1 1" ScaleMax="1 1 1" RotX="-90 90" AngVelX="0 0" RotY="0 0" AngVelY="0 0" RotZ="0 0" AngVelZ="0 0" AdditiveBlend="1" Light="false" FaceCulling="None" ColorRampType="Radial" ZOffset="0.1" ZTest="true" ZWrite="false" ZSort="false" SoftParticle="0.5" SpriteCenterOffset="0" DrawPriority="0" LineTermination="None" HighResolution="false" Fresnel="false" FresnelBorderL="0" FresnelBorderH="1" DisplacementVertexColorMask="false" DisplacementUnitScale="0.01" DisplacementScaleMin="1 1 1" DisplacementScaleMax="1 1 1" ViewAngleFadeStart="1" ViewAngleFadeEnd="1" ViewAngleFadeAxisScale="1 0 1" FluidMask="0" />
+	<mstns:Element xsi:type="mstns:Curve4SetType" name="Curve4_18" label="Color" x="8191" y="-610" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value" />
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value" />
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value" />
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="0.211111113" y="0.1" tangentIn="1 0" tangentInType="Spline" tangentOut="1 0" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:Curve4SetType" name="Curve4_19" label="Ramp" x="8191" y="-533" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value" />
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value" />
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value" />
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="0.705343 -0.708866239" tangentInType="Spline" tangentOut="0.705343 -0.708866239" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="0.9950298" y="0" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:MeshType" name="Mesh" label="Mesh" x="8397" y="-801" visible="true" enable="true" showUnconnectedPins="false" MeshSystem="Sphere" MeshScale="1" MeshFile="asset\graphic\prein\effects\intermediates\ms_hemisphere_03.atgi" VertexCount="513">
+		<mstns:VertexPoint x="0.09807842" y="0" z="-0.0195089616" nx="0.9796034" ny="0.04906748" nz="-0.194858044" />
+		<mstns:VertexPoint x="0.0923878551" y="0" z="-0.0382682569" nx="0.922767" ny="0.0490671061" nz="-0.382221848" />
+		<mstns:VertexPoint x="0.08314689" y="0" z="-0.05555692" nx="0.919479847" ny="0.09748067" nz="-0.380860269" />
+		<mstns:VertexPoint x="0.07071064" y="0" z="-0.07071057" nx="0.9761137" ny="0.09748069" nz="-0.194163829" />
+		<mstns:VertexPoint x="0.0555570051" y="0" z="-0.08314685" nx="0.830468535" ny="0.049067717" nz="-0.5549004" />
+		<mstns:VertexPoint x="0.03826835" y="0" z="-0.09238785" nx="0.827510059" ny="0.09748103" nz="-0.5529236" />
+		<mstns:VertexPoint x="0.0195090584" y="0" z="-0.09807842" nx="0.7062555" ny="0.04906801" nz="-0.706254542" />
+		<mstns:VertexPoint x="4.47034836E-08" y="0" z="-0.0999999046" nx="0.7037395" ny="0.09748102" nz="-0.70373863" />
+		<mstns:VertexPoint x="-0.019508969" y="0" z="-0.09807844" nx="0.554901659" ny="0.049068246" nz="-0.830467641" />
+		<mstns:VertexPoint x="-0.0382682681" y="0" z="-0.0923878849" nx="0.5529249" ny="0.0974809453" nz="-0.8275092" />
+		<mstns:VertexPoint x="-0.0555569381" y="0" z="-0.0831469148" nx="0.382222831" ny="0.0490684062" nz="-0.9227665" />
+		<mstns:VertexPoint x="-0.07071059" y="0" z="-0.07071065" nx="0.380861342" ny="0.09748097" nz="-0.91947937" />
+		<mstns:VertexPoint x="-0.08314688" y="0" z="-0.0555570126" nx="0.194855854" ny="0.0490681641" nz="-0.9796037" />
+		<mstns:VertexPoint x="-0.09238788" y="0" z="-0.03826835" nx="0.194161773" ny="0.09748092" nz="-0.9761141" />
+		<mstns:VertexPoint x="-0.09807845" y="0" z="-0.019509051" nx="5.031993E-07" ny="0.0490680262" nz="-0.99879545" />
+		<mstns:VertexPoint x="-0.0999999344" y="0" z="-3.27825553E-08" nx="5.06220942E-07" ny="0.09748093" nz="-0.9952374" />
+		<mstns:VertexPoint x="-0.0980784744" y="0" z="0.0195089914" nx="-0.1948549" ny="0.0490678921" nz="-0.979604" />
+		<mstns:VertexPoint x="-0.0923879147" y="0" z="0.0382682942" nx="-0.194160715" ny="0.09748087" nz="-0.9761143" />
+		<mstns:VertexPoint x="-0.08314693" y="0" z="0.0555569679" nx="-0.382221848" ny="0.04906778" nz="-0.922767" />
+		<mstns:VertexPoint x="-0.07071066" y="0" z="0.07071062" nx="-0.3808602" ny="0.09748091" nz="-0.919479847" />
+		<mstns:VertexPoint x="-0.0555570163" y="0" z="0.0831469148" nx="-0.5549005" ny="0.049067758" nz="-0.830468357" />
+		<mstns:VertexPoint x="-0.0382683463" y="0" z="0.0923879" nx="-0.5529238" ny="0.0974809453" nz="-0.82750994" />
+		<mstns:VertexPoint x="-0.0195090417" y="0" z="0.09807849" nx="-0.7062546" ny="0.0490679555" nz="-0.706255436" />
+		<mstns:VertexPoint x="-1.63912777E-08" y="0" z="0.09999997" nx="-0.7037387" ny="0.09748086" nz="-0.7037396" />
+		<mstns:VertexPoint x="0.0195090119" y="0" z="0.0980785042" nx="-0.8304677" ny="0.0490683466" nz="-0.55490154" />
+		<mstns:VertexPoint x="0.03826832" y="0" z="0.0923879445" nx="-0.8275093" ny="0.09748072" nz="-0.5529248" />
+		<mstns:VertexPoint x="0.055557" y="0" z="0.08314695" nx="-0.9227665" ny="0.04906812" nz="-0.382222921" />
+		<mstns:VertexPoint x="0.07071066" y="0" z="0.0707106739" nx="-0.919479251" ny="0.09748082" nz="-0.380861372" />
+		<mstns:VertexPoint x="0.0831469446" y="0" z="0.05555702" nx="-0.979603767" ny="0.0490679853" nz="-0.19485575" />
+		<mstns:VertexPoint x="0.0923879445" y="0" z="0.0382683426" nx="-0.976114154" ny="0.09748082" nz="-0.194161624" />
+		<mstns:VertexPoint x="0.09807853" y="0" z="0.01950903" nx="-0.9987954" ny="0.0490691" nz="-7.224145E-07" />
+		<mstns:VertexPoint x="0.099999994" y="0" z="0" nx="-0.9952374" ny="0.09748112" nz="-6.691136E-07" />
+		<mstns:VertexPoint x="0.0976061448" y="0.009801701" z="-0.0194150209" nx="-0.979603946" ny="0.049068898" nz="0.194854647" />
+		<mstns:VertexPoint x="0.09194299" y="0.009801701" z="-0.03808398" nx="-0.976114333" ny="0.09748131" nz="0.194160491" />
+		<mstns:VertexPoint x="0.08274651" y="0.009801701" z="-0.0552894026" nx="-0.922766864" ny="0.0490681157" nz="0.382222" />
+		<mstns:VertexPoint x="0.0703701451" y="0.009801701" z="-0.07037008" nx="-0.919479668" ny="0.09748112" nz="0.3808603" />
+		<mstns:VertexPoint x="0.05528948" y="0.009801701" z="-0.08274647" nx="-0.830468237" ny="0.0490677357" nz="0.554900646" />
+		<mstns:VertexPoint x="0.0380840749" y="0.009801701" z="-0.091942966" nx="-0.8275099" ny="0.09748081" nz="0.5529239" />
+		<mstns:VertexPoint x="0.0194151159" y="0.009801701" z="-0.0976061448" nx="-0.7062552" ny="0.0490674153" nz="0.7062549" />
+		<mstns:VertexPoint x="4.44882247E-08" y="0.009801701" z="-0.09951837" nx="-0.703739345" ny="0.09748056" nz="0.703738868" />
+		<mstns:VertexPoint x="-0.0194150284" y="0.009801701" z="-0.09760616" nx="-0.5549013" ny="0.0490677543" nz="0.8304679" />
+		<mstns:VertexPoint x="-0.0380839929" y="0.009801701" z="-0.09194301" nx="-0.552924633" ny="0.0974806547" nz="0.8275094" />
+		<mstns:VertexPoint x="-0.0552894138" y="0.009801701" z="-0.0827465355" nx="-0.382222831" ny="0.04906777" nz="0.922766447" />
+		<mstns:VertexPoint x="-0.0703701" y="0.009801701" z="-0.07037015" nx="-0.3808612" ny="0.0974806547" nz="0.9194793" />
+		<mstns:VertexPoint x="-0.08274649" y="0.009801701" z="-0.05528949" nx="-0.194855735" ny="0.0490679033" nz="0.979603767" />
+		<mstns:VertexPoint x="-0.0919429958" y="0.009801701" z="-0.0380840749" nx="-0.19416149" ny="0.09748081" nz="0.976114154" />
+		<mstns:VertexPoint x="-0.09760617" y="0.009801701" z="-0.01941511" nx="-4.932346E-07" ny="0.0490680262" nz="0.9987954" />
+		<mstns:VertexPoint x="-0.0995184" y="0.009801701" z="-3.26246976E-08" nx="-4.98702434E-07" ny="0.09748092" nz="0.99523735" />
+		<mstns:VertexPoint x="-0.0976062" y="0.009801701" z="0.0194150489" nx="0.194854766" ny="0.04906814" nz="0.979604" />
+		<mstns:VertexPoint x="-0.09194304" y="0.009801701" z="0.03808402" nx="0.1941605" ny="0.09748093" nz="0.9761143" />
+		<mstns:VertexPoint x="-0.08274656" y="0.009801701" z="0.0552894473" nx="0.382222056" ny="0.0490681119" nz="0.922766864" />
+		<mstns:VertexPoint x="-0.0703701749" y="0.009801701" z="0.07037013" nx="0.380860567" ny="0.0974809" nz="0.9194795" />
+		<mstns:VertexPoint x="-0.0552894957" y="0.009801701" z="0.0827465355" nx="0.5549008" ny="0.0490677841" nz="0.8304682" />
+		<mstns:VertexPoint x="-0.03808407" y="0.009801701" z="0.09194303" nx="0.552924037" ny="0.09748093" nz="0.827509761" />
+		<mstns:VertexPoint x="-0.019415101" y="0.009801701" z="0.09760621" nx="0.7062549" ny="0.0490674376" nz="0.7062551" />
+		<mstns:VertexPoint x="-1.63123488E-08" y="0.009801701" z="0.09951844" nx="0.7037389" ny="0.09748092" nz="0.703739345" />
+		<mstns:VertexPoint x="0.0194150712" y="0.009801701" z="0.09760623" nx="0.830467939" ny="0.0490676239" nz="0.5549012" />
+		<mstns:VertexPoint x="0.03808405" y="0.009801701" z="0.09194306" nx="0.8275095" ny="0.097481" nz="0.552924335" />
+		<mstns:VertexPoint x="0.0552894771" y="0.009801701" z="0.08274658" nx="0.9227666" ny="0.0490672961" nz="0.382222831" />
+		<mstns:VertexPoint x="0.07037017" y="0.009801701" z="0.07037019" nx="0.9194794" ny="0.0974807143" nz="0.380861133" />
+		<mstns:VertexPoint x="0.08274657" y="0.009801701" z="0.0552895" nx="0.9796038" ny="0.0490677059" nz="0.194855511" />
+		<mstns:VertexPoint x="0.09194307" y="0.009801701" z="0.0380840674" nx="0.9761142" ny="0.09748085" nz="0.19416137" />
+		<mstns:VertexPoint x="0.09760625" y="0.009801701" z="0.0194150917" nx="0.9987954" ny="0.04906849" nz="-2.68041072E-06" />
+		<mstns:VertexPoint x="0.09951847" y="0.009801701" z="0" nx="0.99523735" ny="0.09748122" nz="-2.62132471E-06" />
+		<mstns:VertexPoint x="0.09619387" y="0.0195090231" z="-0.0191341043" nx="0.906321645" ny="0.194031656" nz="-0.37541005" />
+		<mstns:VertexPoint x="0.09061266" y="0.0195090231" z="-0.0375329442" nx="0.962145269" ny="0.194031313" nz="-0.191385239" />
+		<mstns:VertexPoint x="0.08154925" y="0.0195090231" z="-0.0544894151" nx="0.815668166" ny="0.19403179" nz="-0.5450111" />
+		<mstns:VertexPoint x="0.0693519562" y="0.0195090231" z="-0.06935189" nx="0.693668842" ny="0.1940315" nz="-0.693668" />
+		<mstns:VertexPoint x="0.0544894934" y="0.0195090231" z="-0.0815492049" nx="0.545012355" ny="0.194031268" nz="-0.81566745" />
+		<mstns:VertexPoint x="0.0375330336" y="0.0195090231" z="-0.090612635" nx="0.375411242" ny="0.194031373" nz="-0.906321347" />
+		<mstns:VertexPoint x="0.0191341974" y="0.0195090231" z="-0.09619387" nx="0.191383332" ny="0.194031253" nz="-0.9621456" />
+		<mstns:VertexPoint x="4.384452E-08" y="0.0195090231" z="-0.09807843" nx="5.11041435E-07" ny="0.194031149" nz="-0.9809953" />
+		<mstns:VertexPoint x="-0.0191341117" y="0.0195090231" z="-0.0961938947" nx="-0.191382319" ny="0.194031253" nz="-0.962145865" />
+		<mstns:VertexPoint x="-0.03753295" y="0.0195090231" z="-0.09061268" nx="-0.37541005" ny="0.194031462" nz="-0.9063217" />
+		<mstns:VertexPoint x="-0.05448943" y="0.0195090231" z="-0.08154927" nx="-0.5450112" ny="0.194031626" nz="-0.8156681" />
+		<mstns:VertexPoint x="-0.06935191" y="0.0195090231" z="-0.06935196" nx="-0.693668" ny="0.194031522" nz="-0.693668842" />
+		<mstns:VertexPoint x="-0.0815492347" y="0.0195090231" z="-0.0544894971" nx="-0.8156675" ny="0.194030955" nz="-0.5450123" />
+		<mstns:VertexPoint x="-0.0906126648" y="0.0195090231" z="-0.0375330336" nx="-0.9063214" ny="0.194031119" nz="-0.375411123" />
+		<mstns:VertexPoint x="-0.0961939" y="0.0195090231" z="-0.01913419" nx="-0.9621458" ny="0.1940312" nz="-0.191383034" />
+		<mstns:VertexPoint x="-0.09807846" y="0.0195090231" z="-3.215265E-08" nx="-0.9809954" ny="0.194030836" nz="-5.517212E-07" />
+		<mstns:VertexPoint x="-0.0961939245" y="0.0195090231" z="0.01913413" nx="-0.962145865" ny="0.194031268" nz="0.191382036" />
+		<mstns:VertexPoint x="-0.0906127" y="0.0195090231" z="0.03753298" nx="-0.906321645" ny="0.194031477" nz="0.37541005" />
+		<mstns:VertexPoint x="-0.08154929" y="0.0195090231" z="0.0544894636" nx="-0.815668046" ny="0.194031358" nz="0.5450114" />
+		<mstns:VertexPoint x="-0.06935198" y="0.0195090231" z="0.06935194" nx="-0.6936687" ny="0.194031551" nz="0.6936682" />
+		<mstns:VertexPoint x="-0.05448951" y="0.0195090231" z="0.08154927" nx="-0.5450121" ny="0.194031671" nz="0.8156675" />
+		<mstns:VertexPoint x="-0.03753303" y="0.0195090231" z="0.0906127" nx="-0.3754109" ny="0.1940315" nz="0.906321347" />
+		<mstns:VertexPoint x="-0.0191341825" y="0.0195090231" z="0.09619394" nx="-0.191382974" ny="0.194031417" nz="0.9621457" />
+		<mstns:VertexPoint x="-1.60763243E-08" y="0.0195090231" z="0.0980785" nx="-5.059561E-07" ny="0.194031551" nz="0.980995357" />
+		<mstns:VertexPoint x="0.0191341527" y="0.0195090231" z="0.09619396" nx="0.19138217" ny="0.194031626" nz="0.9621458" />
+		<mstns:VertexPoint x="0.0375330076" y="0.0195090231" z="0.09061273" nx="0.3754105" ny="0.194031581" nz="0.9063215" />
+		<mstns:VertexPoint x="0.0544894859" y="0.0195090231" z="0.08154931" nx="0.545011461" ny="0.194031671" nz="0.815668046" />
+		<mstns:VertexPoint x="0.06935198" y="0.0195090231" z="0.06935199" nx="0.693668246" ny="0.194031775" nz="0.693668664" />
+		<mstns:VertexPoint x="0.0815493" y="0.0195090231" z="0.054489512" nx="0.815667748" ny="0.194031611" nz="0.5450118" />
+		<mstns:VertexPoint x="0.09061273" y="0.0195090231" z="0.0375330262" nx="0.9063214" ny="0.194031432" nz="0.375410855" />
+		<mstns:VertexPoint x="0.09619397" y="0.0195090231" z="0.0191341732" nx="0.962145746" ny="0.194031313" nz="0.19138293" />
+		<mstns:VertexPoint x="0.09807853" y="0.0195090231" z="0" nx="0.9809953" ny="0.194031268" nz="-2.50690164E-06" />
+		<mstns:VertexPoint x="0.0938551947" y="0.0290284622" z="-0.0186689142" nx="0.8845321" ny="0.288730681" nz="-0.366384536" />
+		<mstns:VertexPoint x="0.08840967" y="0.0290284622" z="-0.0366204381" nx="0.9390135" ny="0.288730532" nz="-0.186784044" />
+		<mstns:VertexPoint x="0.07956661" y="0.0290284622" z="-0.05316466" nx="0.79605794" ny="0.28873083" nz="-0.5319081" />
+		<mstns:VertexPoint x="0.06766586" y="0.0290284622" z="-0.06766579" nx="0.6769918" ny="0.28873086" nz="-0.6769909" />
+		<mstns:VertexPoint x="0.0531647429" y="0.0290284622" z="-0.0795665756" nx="0.5319091" ny="0.28873086" nz="-0.796057343" />
+		<mstns:VertexPoint x="0.0366205238" y="0.0290284622" z="-0.08840965" nx="0.366385669" ny="0.288730979" nz="-0.8845315" />
+		<mstns:VertexPoint x="0.0186690036" y="0.0290284622" z="-0.0938551947" nx="0.186782315" ny="0.288731" nz="-0.9390138" />
+		<mstns:VertexPoint x="4.27785629E-08" y="0.0290284622" z="-0.0956939459" nx="5.2626325E-07" ny="0.288730949" nz="-0.9574103" />
+		<mstns:VertexPoint x="-0.01866892" y="0.0290284622" z="-0.09385522" nx="-0.186781213" ny="0.28873086" nz="-0.939013958" />
+		<mstns:VertexPoint x="-0.03662045" y="0.0290284622" z="-0.0884097" nx="-0.3663846" ny="0.2887309" nz="-0.884532034" />
+		<mstns:VertexPoint x="-0.0531646758" y="0.0290284622" z="-0.07956663" nx="-0.5319082" ny="0.288730979" nz="-0.7960579" />
+		<mstns:VertexPoint x="-0.0676658154" y="0.0290284622" z="-0.06766587" nx="-0.676990867" ny="0.288730919" nz="-0.676991761" />
+		<mstns:VertexPoint x="-0.0795666" y="0.0290284622" z="-0.0531647429" nx="-0.7960573" ny="0.28873083" nz="-0.5319092" />
+		<mstns:VertexPoint x="-0.08840969" y="0.0290284622" z="-0.0366205238" nx="-0.8845316" ny="0.2887309" nz="-0.36638552" />
+		<mstns:VertexPoint x="-0.0938552245" y="0.0290284622" z="-0.018668998" nx="-0.939013839" ny="0.288731" nz="-0.186781779" />
+		<mstns:VertexPoint x="-0.09569397" y="0.0290284622" z="-3.137095E-08" nx="-0.957410336" ny="0.28873077" nz="-4.79368339E-07" />
+		<mstns:VertexPoint x="-0.09385525" y="0.0290284622" z="0.01866894" nx="-0.939014137" ny="0.2887308" nz="0.1867809" />
+		<mstns:VertexPoint x="-0.0884097144" y="0.0290284622" z="0.0366204754" nx="-0.884532" ny="0.2887311" nz="0.3663845" />
+		<mstns:VertexPoint x="-0.07956666" y="0.0290284622" z="0.05316471" nx="-0.796057761" ny="0.2887312" nz="0.5319083" />
+		<mstns:VertexPoint x="-0.06766588" y="0.0290284622" z="0.06766585" nx="-0.6769914" ny="0.288731217" nz="0.676991" />
+		<mstns:VertexPoint x="-0.0531647466" y="0.0290284622" z="0.07956663" nx="-0.531909" ny="0.288731217" nz="0.7960572" />
+		<mstns:VertexPoint x="-0.0366205238" y="0.0290284622" z="0.0884097144" nx="-0.36638537" ny="0.288731247" nz="0.884531558" />
+		<mstns:VertexPoint x="-0.01866899" y="0.0290284622" z="0.09385526" nx="-0.186781913" ny="0.2887311" nz="0.9390138" />
+		<mstns:VertexPoint x="-1.56854743E-08" y="0.0290284622" z="0.0956940055" nx="-5.23657548E-07" ny="0.2887311" nz="0.9574103" />
+		<mstns:VertexPoint x="0.01866896" y="0.0290284622" z="0.09385528" nx="0.186781242" ny="0.288731277" nz="0.9390139" />
+		<mstns:VertexPoint x="0.0366204977" y="0.0290284622" z="0.0884097442" nx="0.366384774" ny="0.2887312" nz="0.8845318" />
+		<mstns:VertexPoint x="0.05316474" y="0.0290284622" z="0.07956667" nx="0.531908333" ny="0.288731158" nz="0.7960577" />
+		<mstns:VertexPoint x="0.06766588" y="0.0290284622" z="0.0676659" nx="0.6769911" ny="0.288731158" nz="0.6769914" />
+		<mstns:VertexPoint x="0.079566665" y="0.0290284622" z="0.0531647578" nx="0.7960575" ny="0.288730949" nz="0.531908751" />
+		<mstns:VertexPoint x="0.0884097442" y="0.0290284622" z="0.03662052" nx="0.8845317" ny="0.288730949" nz="0.366385221" />
+		<mstns:VertexPoint x="0.09385529" y="0.0290284622" z="0.01866898" nx="0.939013839" ny="0.288731068" nz="0.186781749" />
+		<mstns:VertexPoint x="0.0956940353" y="0.0290284622" z="0" nx="0.9574103" ny="0.2887309" nz="-2.44113357E-06" />
+		<mstns:VertexPoint x="0.090612635" y="0.0382683426" z="-0.01802393" nx="0.8543204" ny="0.380673558" nz="-0.353870451" />
+		<mstns:VertexPoint x="0.08535525" y="0.0382683426" z="-0.03535526" nx="0.9069408" ny="0.380673826" nz="-0.180404335" />
+		<mstns:VertexPoint x="0.0768177062" y="0.0382683426" z="-0.0513279" nx="0.7688682" ny="0.3806736" nz="-0.51374054" />
+		<mstns:VertexPoint x="0.0653281137" y="0.0382683426" z="-0.06532805" nx="0.6538688" ny="0.3806737" nz="-0.6538679" />
+		<mstns:VertexPoint x="0.05132798" y="0.0382683426" z="-0.07681766" nx="0.5137415" ny="0.380673826" nz="-0.7688675" />
+		<mstns:VertexPoint x="0.03535534" y="0.0382683426" z="-0.08535523" nx="0.353871435" ny="0.380673826" nz="-0.85431993" />
+		<mstns:VertexPoint x="0.018024018" y="0.0382683426" z="-0.090612635" nx="0.180402577" ny="0.380673975" nz="-0.906941235" />
+		<mstns:VertexPoint x="4.130063E-08" y="0.0382683426" z="-0.0923878551" nx="4.85573935E-07" ny="0.380673915" nz="-0.9247093" />
+		<mstns:VertexPoint x="-0.0180239379" y="0.0382683426" z="-0.09061266" nx="-0.180401579" ny="0.380673856" nz="-0.9069414" />
+		<mstns:VertexPoint x="-0.03535527" y="0.0382683426" z="-0.08535527" nx="-0.353870541" ny="0.380673826" nz="-0.8543203" />
+		<mstns:VertexPoint x="-0.0513279177" y="0.0382683426" z="-0.07681773" nx="-0.5137405" ny="0.380673826" nz="-0.7688681" />
+		<mstns:VertexPoint x="-0.06532807" y="0.0382683426" z="-0.0653281137" nx="-0.6538678" ny="0.380673826" nz="-0.6538688" />
+		<mstns:VertexPoint x="-0.0768177" y="0.0382683426" z="-0.0513279848" nx="-0.7688674" ny="0.380674" nz="-0.513741434" />
+		<mstns:VertexPoint x="-0.08535526" y="0.0382683426" z="-0.03535534" nx="-0.8543197" ny="0.380674154" nz="-0.353871346" />
+		<mstns:VertexPoint x="-0.09061268" y="0.0382683426" z="-0.0180240124" nx="-0.9069411" ny="0.380674332" nz="-0.18040216" />
+		<mstns:VertexPoint x="-0.0923878849" y="0.0382683426" z="-3.028713E-08" nx="-0.9247092" ny="0.380674183" nz="-4.59946421E-07" />
+		<mstns:VertexPoint x="-0.0906126946" y="0.0382683426" z="0.0180239566" nx="-0.9069413" ny="0.380674" nz="0.180401266" />
+		<mstns:VertexPoint x="-0.0853553" y="0.0382683426" z="0.0353552923" nx="-0.8543201" ny="0.380674243" nz="0.3538704" />
+		<mstns:VertexPoint x="-0.07681775" y="0.0382683426" z="0.0513279438" nx="-0.7688678" ny="0.380674124" nz="0.51374054" />
+		<mstns:VertexPoint x="-0.06532813" y="0.0382683426" z="0.0653281" nx="-0.6538684" ny="0.3806741" nz="0.65386796" />
+		<mstns:VertexPoint x="-0.05132799" y="0.0382683426" z="0.07681773" nx="-0.5137414" ny="0.380673915" nz="0.768867433" />
+		<mstns:VertexPoint x="-0.03535534" y="0.0382683426" z="0.08535529" nx="-0.353871435" ny="0.380673915" nz="0.854319751" />
+		<mstns:VertexPoint x="-0.018024005" y="0.0382683426" z="0.0906127" nx="-0.1804024" ny="0.380673945" nz="0.9069412" />
+		<mstns:VertexPoint x="-1.51435646E-08" y="0.0382683426" z="0.09238792" nx="-4.1004E-07" ny="0.380673945" nz="0.9247093" />
+		<mstns:VertexPoint x="0.0180239771" y="0.0382683426" z="0.09061272" nx="0.180401638" ny="0.380674" nz="0.9069413" />
+		<mstns:VertexPoint x="0.03535532" y="0.0382683426" z="0.08535532" nx="0.35387066" ny="0.3806741" nz="0.854320049" />
+		<mstns:VertexPoint x="0.05132797" y="0.0382683426" z="0.0768177658" nx="0.5137406" ny="0.3806741" nz="0.76886785" />
+		<mstns:VertexPoint x="0.06532812" y="0.0382683426" z="0.06532814" nx="0.65386796" ny="0.380674034" nz="0.6538685" />
+		<mstns:VertexPoint x="0.07681776" y="0.0382683426" z="0.051327996" nx="0.768867552" ny="0.380673945" nz="0.5137412" />
+		<mstns:VertexPoint x="0.08535533" y="0.0382683426" z="0.035355337" nx="0.85432" ny="0.380674034" nz="0.353871047" />
+		<mstns:VertexPoint x="0.09061273" y="0.0382683426" z="0.0180239938" nx="0.906941056" ny="0.380674273" nz="0.180402026" />
+		<mstns:VertexPoint x="0.09238795" y="0.0382683426" z="0" nx="0.9247092" ny="0.3806743" nz="-2.41843031E-06" />
+		<mstns:VertexPoint x="0.08649744" y="0.04713968" z="-0.0172053687" nx="0.815977931" ny="0.468981832" nz="-0.337988436" />
+		<mstns:VertexPoint x="0.08147881" y="0.04713968" z="-0.0337495841" nx="0.8662368" ny="0.4689816" nz="-0.172307685" />
+		<mstns:VertexPoint x="0.07332902" y="0.04713968" z="-0.04899683" nx="0.7343609" ny="0.4689818" nz="-0.490683466" />
+		<mstns:VertexPoint x="0.06236121" y="0.04713968" z="-0.0623611473" nx="0.6245227" ny="0.468981773" nz="-0.624521732" />
+		<mstns:VertexPoint x="0.0489969067" y="0.04713968" z="-0.07332897" nx="0.490684479" ny="0.4689818" nz="-0.734360158" />
+		<mstns:VertexPoint x="0.03374967" y="0.04713968" z="-0.0814788" nx="0.3379895" ny="0.468981653" nz="-0.815977454" />
+		<mstns:VertexPoint x="0.0172054525" y="0.04713968" z="-0.08649744" nx="0.172305867" ny="0.4689816" nz="-0.8662372" />
+		<mstns:VertexPoint x="3.9424954E-08" y="0.04713968" z="-0.08819204" nx="4.32194639E-07" ny="0.4689816" nz="-0.883208" />
+		<mstns:VertexPoint x="-0.0172053743" y="0.04713968" z="-0.0864974558" nx="-0.172304913" ny="0.4689817" nz="-0.866237342" />
+		<mstns:VertexPoint x="-0.0337496" y="0.04713968" z="-0.08147884" nx="-0.337988436" ny="0.468981743" nz="-0.8159778" />
+		<mstns:VertexPoint x="-0.0489968434" y="0.04713968" z="-0.073329024" nx="-0.490683436" ny="0.468981832" nz="-0.7343607" />
+		<mstns:VertexPoint x="-0.0623611733" y="0.04713968" z="-0.06236122" nx="-0.6245218" ny="0.468981922" nz="-0.6245227" />
+		<mstns:VertexPoint x="-0.0733289942" y="0.04713968" z="-0.0489969067" nx="-0.7343601" ny="0.468982071" nz="-0.49068433" />
+		<mstns:VertexPoint x="-0.08147882" y="0.04713968" z="-0.03374967" nx="-0.815977335" ny="0.468981981" nz="-0.33798942" />
+		<mstns:VertexPoint x="-0.08649747" y="0.04713968" z="-0.017205447" nx="-0.866237044" ny="0.468981773" nz="-0.172305658" />
+		<mstns:VertexPoint x="-0.08819206" y="0.04713968" z="-2.891163E-08" nx="-0.8832078" ny="0.468981743" nz="-4.74566434E-07" />
+		<mstns:VertexPoint x="-0.0864974856" y="0.04713968" z="0.0172053929" nx="-0.866237342" ny="0.4689818" nz="0.1723047" />
+		<mstns:VertexPoint x="-0.081478864" y="0.04713968" z="0.03374962" nx="-0.8159779" ny="0.468981564" nz="0.3379886" />
+		<mstns:VertexPoint x="-0.07332905" y="0.04713968" z="0.0489968732" nx="-0.734360754" ny="0.4689816" nz="0.4906837" />
+		<mstns:VertexPoint x="-0.0623612329" y="0.04713968" z="0.0623611957" nx="-0.624522448" ny="0.468981951" nz="0.6245219" />
+		<mstns:VertexPoint x="-0.0489969142" y="0.04713968" z="0.073329024" nx="-0.49068433" ny="0.468981922" nz="0.7343602" />
+		<mstns:VertexPoint x="-0.0337496661" y="0.04713968" z="0.081478864" nx="-0.337989479" ny="0.4689818" nz="0.8159774" />
+		<mstns:VertexPoint x="-0.01720544" y="0.04713968" z="0.08649751" nx="-0.1723058" ny="0.468981862" nz="0.866237164" />
+		<mstns:VertexPoint x="-1.44558152E-08" y="0.04713968" z="0.0881921" nx="-2.85304736E-07" ny="0.4689819" nz="0.8832078" />
+		<mstns:VertexPoint x="0.0172054116" y="0.04713968" z="0.0864975154" nx="0.172305152" ny="0.4689819" nz="0.8662372" />
+		<mstns:VertexPoint x="0.0337496474" y="0.04713968" z="0.08147888" nx="0.3379888" ny="0.468981951" nz="0.815977633" />
+		<mstns:VertexPoint x="0.0489968956" y="0.04713968" z="0.07332906" nx="0.490683615" ny="0.468981981" nz="0.7343605" />
+		<mstns:VertexPoint x="0.0623612329" y="0.04713968" z="0.0623612441" nx="0.6245219" ny="0.468981951" nz="0.624522448" />
+		<mstns:VertexPoint x="0.07332906" y="0.04713968" z="0.0489969179" nx="0.7343603" ny="0.4689819" nz="0.490684062" />
+		<mstns:VertexPoint x="0.08147889" y="0.04713968" z="0.0337496623" nx="0.815977454" ny="0.468981981" nz="0.337989122" />
+		<mstns:VertexPoint x="0.08649753" y="0.04713968" z="0.01720543" nx="0.8662371" ny="0.4689818" nz="0.172305465" />
+		<mstns:VertexPoint x="0.08819212" y="0.04713968" z="0" nx="0.8832078" ny="0.4689818" nz="-2.40532E-06" />
+		<mstns:VertexPoint x="0.08154922" y="0.05555703" z="-0.0162211079" nx="0.7698755" ny="0.5528105" nz="-0.318892151" />
+		<mstns:VertexPoint x="0.0768177" y="0.05555703" z="-0.03181889" nx="0.817294836" ny="0.5528104" nz="-0.1625723" />
+		<mstns:VertexPoint x="0.0691341162" y="0.05555703" z="-0.04619389" nx="0.692869663" ny="0.5528106" nz="-0.462960124" />
+		<mstns:VertexPoint x="0.05879374" y="0.05555703" z="-0.0587936863" nx="0.5892374" ny="0.5528105" nz="-0.5892366" />
+		<mstns:VertexPoint x="0.04619396" y="0.05555703" z="-0.06913407" nx="0.462961048" ny="0.5528105" nz="-0.6928692" />
+		<mstns:VertexPoint x="0.0318189673" y="0.05555703" z="-0.0768176839" nx="0.318893254" ny="0.5528105" nz="-0.769875169" />
+		<mstns:VertexPoint x="0.016221188" y="0.05555703" z="-0.08154922" nx="0.1625707" ny="0.552810431" nz="-0.817295253" />
+		<mstns:VertexPoint x="3.716959E-08" y="0.05555703" z="-0.08314688" nx="4.47699136E-07" ny="0.5528105" nz="-0.8333071" />
+		<mstns:VertexPoint x="-0.0162211154" y="0.05555703" z="-0.08154924" nx="-0.162569627" ny="0.5528105" nz="-0.8172954" />
+		<mstns:VertexPoint x="-0.0318189" y="0.05555703" z="-0.07681771" nx="-0.31889233" ny="0.552810431" nz="-0.7698755" />
+		<mstns:VertexPoint x="-0.0461939052" y="0.05555703" z="-0.06913413" nx="-0.462960154" ny="0.5528105" nz="-0.692869842" />
+		<mstns:VertexPoint x="-0.058793705" y="0.05555703" z="-0.0587937534" nx="-0.5892366" ny="0.5528104" nz="-0.589237452" />
+		<mstns:VertexPoint x="-0.0691340938" y="0.05555703" z="-0.0461939648" nx="-0.692869246" ny="0.5528104" nz="-0.4629611" />
+		<mstns:VertexPoint x="-0.0768177062" y="0.05555703" z="-0.0318189673" nx="-0.769875" ny="0.5528106" nz="-0.3188932" />
+		<mstns:VertexPoint x="-0.08154925" y="0.05555703" z="-0.0162211824" nx="-0.817295134" ny="0.5528105" nz="-0.162570477" />
+		<mstns:VertexPoint x="-0.08314691" y="0.05555703" z="-2.72576965E-08" nx="-0.8333069" ny="0.5528106" nz="-4.86629233E-07" />
+		<mstns:VertexPoint x="-0.08154927" y="0.05555703" z="0.0162211321" nx="-0.817295253" ny="0.5528107" nz="0.1625695" />
+		<mstns:VertexPoint x="-0.07681774" y="0.05555703" z="0.0318189226" nx="-0.769875467" ny="0.5528106" nz="0.3188923" />
+		<mstns:VertexPoint x="-0.069134146" y="0.05555703" z="0.04619393" nx="-0.692869544" ny="0.552810669" nz="0.462960124" />
+		<mstns:VertexPoint x="-0.0587937646" y="0.05555703" z="0.0587937348" nx="-0.589237154" ny="0.5528106" nz="0.5892368" />
+		<mstns:VertexPoint x="-0.0461939722" y="0.05555703" z="0.06913413" nx="-0.462960839" ny="0.552810669" nz="0.6928692" />
+		<mstns:VertexPoint x="-0.0318189636" y="0.05555703" z="0.076817736" nx="-0.318893135" ny="0.5528108" nz="0.76987493" />
+		<mstns:VertexPoint x="-0.0162211768" y="0.05555703" z="0.08154928" nx="-0.1625705" ny="0.5528109" nz="0.817294955" />
+		<mstns:VertexPoint x="-1.36288483E-08" y="0.05555703" z="0.08314693" nx="-3.69838E-07" ny="0.5528108" nz="0.8333067" />
+		<mstns:VertexPoint x="0.01622115" y="0.05555703" z="0.0815493" nx="0.162569866" ny="0.5528106" nz="0.817295253" />
+		<mstns:VertexPoint x="0.03181895" y="0.05555703" z="0.07681776" nx="0.3188926" ny="0.55281055" nz="0.769875348" />
+		<mstns:VertexPoint x="0.0461939573" y="0.05555703" z="0.06913416" nx="0.462960273" ny="0.5528106" nz="0.6928696" />
+		<mstns:VertexPoint x="0.0587937646" y="0.05555703" z="0.0587937757" nx="0.589236736" ny="0.5528108" nz="0.589237154" />
+		<mstns:VertexPoint x="0.06913416" y="0.05555703" z="0.046193976" nx="0.6928692" ny="0.552810848" nz="0.4629606" />
+		<mstns:VertexPoint x="0.0768177658" y="0.05555703" z="0.03181896" nx="0.76987505" ny="0.5528107" nz="0.318892866" />
+		<mstns:VertexPoint x="0.08154931" y="0.05555703" z="0.0162211657" nx="0.8172951" ny="0.552810669" nz="0.1625703" />
+		<mstns:VertexPoint x="0.08314696" y="0.05555703" z="0" nx="0.8333069" ny="0.552810669" nz="-2.292401E-06" />
+		<mstns:VertexPoint x="0.07581564" y="0.06343933" z="-0.0150806308" nx="0.716462433" ny="0.631356061" nz="-0.296767831" />
+		<mstns:VertexPoint x="0.07141678" y="0.06343933" z="-0.029581761" nx="0.7605916" ny="0.6313561" nz="-0.151293129" />
+		<mstns:VertexPoint x="0.06427341" y="0.06343933" z="-0.04294608" nx="0.644799352" ny="0.6313558" nz="-0.430840582" />
+		<mstns:VertexPoint x="0.0546600558" y="0.06343933" z="-0.0546600074" nx="0.54835695" ny="0.631355762" nz="-0.548356235" />
+		<mstns:VertexPoint x="0.04294614" y="0.06343933" z="-0.06427338" nx="0.430841416" ny="0.6313558" nz="-0.6447988" />
+		<mstns:VertexPoint x="0.0295818318" y="0.06343933" z="-0.0714167655" nx="0.296768785" ny="0.6313558" nz="-0.7164622" />
+		<mstns:VertexPoint x="0.0150807044" y="0.06343933" z="-0.07581564" nx="0.151291758" ny="0.631355941" nz="-0.7605923" />
+		<mstns:VertexPoint x="3.455626E-08" y="0.06343933" z="-0.07730097" nx="4.039916E-07" ny="0.631355762" nz="-0.775493264" />
+		<mstns:VertexPoint x="-0.0150806364" y="0.06343933" z="-0.0758156553" nx="-0.151290774" ny="0.6313558" nz="-0.760592461" />
+		<mstns:VertexPoint x="-0.02958177" y="0.06343933" z="-0.0714168" nx="-0.29676795" ny="0.6313559" nz="-0.716462433" />
+		<mstns:VertexPoint x="-0.0429460928" y="0.06343933" z="-0.0642734244" nx="-0.430840522" ny="0.631356" nz="-0.644799232" />
+		<mstns:VertexPoint x="-0.05466003" y="0.06343933" z="-0.05466007" nx="-0.548356056" ny="0.6313559" nz="-0.5483568" />
+		<mstns:VertexPoint x="-0.0642734" y="0.06343933" z="-0.0429461524" nx="-0.6447988" ny="0.6313558" nz="-0.4308413" />
+		<mstns:VertexPoint x="-0.07141679" y="0.06343933" z="-0.0295818318" nx="-0.716462" ny="0.6313561" nz="-0.2967688" />
+		<mstns:VertexPoint x="-0.07581566" y="0.06343933" z="-0.0150807006" nx="-0.760592043" ny="0.631356239" nz="-0.15129143" />
+		<mstns:VertexPoint x="-0.07730099" y="0.06343933" z="-2.53412544E-08" nx="-0.775492966" ny="0.6313562" nz="-4.07210365E-07" />
+		<mstns:VertexPoint x="-0.07581568" y="0.06343933" z="0.0150806531" nx="-0.760592163" ny="0.631356239" nz="0.15129061" />
+		<mstns:VertexPoint x="-0.07141682" y="0.06343933" z="0.0295817889" nx="-0.716462135" ny="0.6313563" nz="0.2967679" />
+		<mstns:VertexPoint x="-0.06427345" y="0.06343933" z="0.04294612" nx="-0.644799054" ny="0.631356239" nz="0.4308404" />
+		<mstns:VertexPoint x="-0.0546600819" y="0.06343933" z="0.0546600521" nx="-0.548356652" ny="0.6313561" nz="0.548356235" />
+		<mstns:VertexPoint x="-0.0429461524" y="0.06343933" z="0.0642734244" nx="-0.430841118" ny="0.6313561" nz="0.6447987" />
+		<mstns:VertexPoint x="-0.02958183" y="0.06343933" z="0.07141682" nx="-0.2967686" ny="0.6313562" nz="0.7164619" />
+		<mstns:VertexPoint x="-0.0150806922" y="0.06343933" z="0.07581569" nx="-0.151291475" ny="0.6313563" nz="0.760591865" />
+		<mstns:VertexPoint x="-1.26706272E-08" y="0.06343933" z="0.07730102" nx="-4.007721E-07" ny="0.631356239" nz="0.775492966" />
+		<mstns:VertexPoint x="0.0150806708" y="0.06343933" z="0.07581571" nx="0.151290834" ny="0.631356" nz="0.7605922" />
+		<mstns:VertexPoint x="0.0295818113" y="0.06343933" z="0.07141685" nx="0.296768129" ny="0.6313562" nz="0.7164622" />
+		<mstns:VertexPoint x="0.04294614" y="0.06343933" z="0.06427346" nx="0.430840671" ny="0.631356239" nz="0.6447989" />
+		<mstns:VertexPoint x="0.0546600744" y="0.06343933" z="0.05466009" nx="0.5483561" ny="0.631356239" nz="0.5483564" />
+		<mstns:VertexPoint x="0.0642734542" y="0.06343933" z="0.0429461561" nx="0.6447986" ny="0.631356239" nz="0.4308409" />
+		<mstns:VertexPoint x="0.07141685" y="0.06343933" z="0.029581828" nx="0.716462" ny="0.631356239" nz="0.296768546" />
+		<mstns:VertexPoint x="0.07581572" y="0.06343933" z="0.0150806857" nx="0.760592043" ny="0.631356239" nz="0.15129137" />
+		<mstns:VertexPoint x="0.07730104" y="0.06343933" z="0" nx="0.775492966" ny="0.631356359" nz="-2.10687335E-06" />
+		<mstns:VertexPoint x="0.06935191" y="0.07071068" z="-0.01379492" nx="0.6562641" ny="0.7038639" nz="-0.271832854" />
+		<mstns:VertexPoint x="0.06532808" y="0.07071068" z="-0.0270597432" nx="0.6966856" ny="0.703864" nz="-0.138581336" />
+		<mstns:VertexPoint x="0.05879373" y="0.07071068" z="-0.0392846763" nx="0.590622246" ny="0.703863859" nz="-0.3946405" />
+		<mstns:VertexPoint x="0.04999997" y="0.07071068" z="-0.0499999225" nx="0.5022828" ny="0.703864" nz="-0.5022823" />
+		<mstns:VertexPoint x="0.0392847322" y="0.07071068" z="-0.0587936975" nx="0.3946412" ny="0.703864038" nz="-0.590621531" />
+		<mstns:VertexPoint x="0.0270598065" y="0.07071068" z="-0.06532807" nx="0.271833777" ny="0.703863859" nz="-0.6562637" />
+		<mstns:VertexPoint x="0.0137949865" y="0.07071068" z="-0.06935191" nx="0.13857992" ny="0.7038641" nz="-0.6966857" />
+		<mstns:VertexPoint x="3.1610135E-08" y="0.07071068" z="-0.07071061" nx="3.48118618E-07" ny="0.7038641" nz="-0.710334659" />
+		<mstns:VertexPoint x="-0.0137949241" y="0.07071068" z="-0.06935193" nx="-0.13857913" ny="0.703864" nz="-0.69668597" />
+		<mstns:VertexPoint x="-0.02705975" y="0.07071068" z="-0.0653281" nx="-0.271833" ny="0.703864" nz="-0.6562639" />
+		<mstns:VertexPoint x="-0.0392846875" y="0.07071068" z="-0.05879374" nx="-0.3946404" ny="0.703864038" nz="-0.590621948" />
+		<mstns:VertexPoint x="-0.04999994" y="0.07071068" z="-0.0499999747" nx="-0.502282" ny="0.703864157" nz="-0.502282739" />
+		<mstns:VertexPoint x="-0.0587937161" y="0.07071068" z="-0.03928474" nx="-0.590621531" ny="0.7038641" nz="-0.394641042" />
+		<mstns:VertexPoint x="-0.06532809" y="0.07071068" z="-0.0270598065" nx="-0.656263649" ny="0.703864" nz="-0.2718337" />
+		<mstns:VertexPoint x="-0.06935194" y="0.07071068" z="-0.0137949819" nx="-0.696685851" ny="0.7038641" nz="-0.138579652" />
+		<mstns:VertexPoint x="-0.07071063" y="0.07071068" z="-2.31807658E-08" nx="-0.710334659" ny="0.703864038" nz="-3.58667421E-07" />
+		<mstns:VertexPoint x="-0.0693519562" y="0.07071068" z="0.013794939" nx="-0.696686" ny="0.703864" nz="0.138578877" />
+		<mstns:VertexPoint x="-0.06532812" y="0.07071068" z="0.02705977" nx="-0.6562639" ny="0.703864038" nz="0.2718329" />
+		<mstns:VertexPoint x="-0.0587937571" y="0.07071068" z="0.0392847061" nx="-0.590621948" ny="0.703864157" nz="0.394640356" />
+		<mstns:VertexPoint x="-0.04999999" y="0.07071068" z="0.04999996" nx="-0.50228256" ny="0.703864157" nz="0.5022822" />
+		<mstns:VertexPoint x="-0.0392847434" y="0.07071068" z="0.05879374" nx="-0.394640982" ny="0.703864038" nz="0.5906217" />
+		<mstns:VertexPoint x="-0.0270598046" y="0.07071068" z="0.0653281137" nx="-0.271833628" ny="0.703864038" nz="0.6562635" />
+		<mstns:VertexPoint x="-0.0137949763" y="0.07071068" z="0.06935196" nx="-0.138579682" ny="0.7038643" nz="0.696685433" />
+		<mstns:VertexPoint x="-1.15903829E-08" y="0.07071068" z="0.07071065" nx="-2.637259E-07" ny="0.703864157" nz="0.710334539" />
+		<mstns:VertexPoint x="0.0137949558" y="0.07071068" z="0.06935198" nx="0.13857913" ny="0.7038643" nz="0.696685731" />
+		<mstns:VertexPoint x="0.02705979" y="0.07071068" z="0.0653281361" nx="0.2718331" ny="0.703864336" nz="0.6562635" />
+		<mstns:VertexPoint x="0.03928473" y="0.07071068" z="0.058793772" nx="0.394640476" ny="0.7038643" nz="0.5906216" />
+		<mstns:VertexPoint x="0.0499999858" y="0.07071068" z="0.0499999933" nx="0.5022821" ny="0.7038643" nz="0.5022825" />
+		<mstns:VertexPoint x="0.058793772" y="0.07071068" z="0.0392847471" nx="0.5906214" ny="0.703864336" nz="0.394640774" />
+		<mstns:VertexPoint x="0.0653281361" y="0.07071068" z="0.0270598046" nx="0.656263351" ny="0.7038644" nz="0.2718334" />
+		<mstns:VertexPoint x="0.0693519861" y="0.07071068" z="0.0137949688" nx="0.696685553" ny="0.703864336" nz="0.138579592" />
+		<mstns:VertexPoint x="0.0707106739" y="0.07071068" z="0" nx="0.7103345" ny="0.703864336" nz="-2.037725E-06" />
+		<mstns:VertexPoint x="0.0622202866" y="0.07730105" z="-0.012376355" nx="0.5898798" ny="0.769637465" nz="-0.244335651" />
+		<mstns:VertexPoint x="0.0586102381" y="0.07730105" z="-0.0242771246" nx="0.626212358" ny="0.769637644" nz="-0.124563128" />
+		<mstns:VertexPoint x="0.052747827" y="0.07730105" z="-0.035244938" nx="0.5308777" ny="0.7696375" nz="-0.3547207" />
+		<mstns:VertexPoint x="0.04485835" y="0.07730105" z="-0.0448583066" nx="0.4514745" ny="0.7696376" nz="-0.451474" />
+		<mstns:VertexPoint x="0.03524499" y="0.07730105" z="-0.0527477972" nx="0.354721516" ny="0.769637465" nz="-0.5308774" />
+		<mstns:VertexPoint x="0.0242771842" y="0.07730105" z="-0.0586102232" nx="0.244336471" ny="0.769637465" nz="-0.5898795" />
+		<mstns:VertexPoint x="0.0123764146" y="0.07730105" z="-0.06222029" nx="0.124561757" ny="0.769637644" nz="-0.6262126" />
+		<mstns:VertexPoint x="2.83595885E-08" y="0.07730105" z="-0.0634392649" nx="2.89760834E-07" ny="0.769637764" nz="-0.638480663" />
+		<mstns:VertexPoint x="-0.0123763578" y="0.07730105" z="-0.0622203052" nx="-0.124561042" ny="0.769637644" nz="-0.626212835" />
+		<mstns:VertexPoint x="-0.02427713" y="0.07730105" z="-0.058610253" nx="-0.244335786" ny="0.7696375" nz="-0.5898798" />
+		<mstns:VertexPoint x="-0.03524495" y="0.07730105" z="-0.05274784" nx="-0.3547207" ny="0.7696376" nz="-0.5308779" />
+		<mstns:VertexPoint x="-0.04485832" y="0.07730105" z="-0.04485836" nx="-0.4514739" ny="0.7696375" nz="-0.451474577" />
+		<mstns:VertexPoint x="-0.05274782" y="0.07730105" z="-0.0352449939" nx="-0.5308773" ny="0.7696375" nz="-0.354721248" />
+		<mstns:VertexPoint x="-0.05861024" y="0.07730105" z="-0.0242771842" nx="-0.589879334" ny="0.7696376" nz="-0.244336486" />
+		<mstns:VertexPoint x="-0.06222031" y="0.07730105" z="-0.0123764109" nx="-0.626212656" ny="0.7696376" nz="-0.124561772" />
+		<mstns:VertexPoint x="-0.06343928" y="0.07730105" z="-2.079703E-08" nx="-0.638480842" ny="0.7696378" nz="-4.052733E-07" />
+		<mstns:VertexPoint x="-0.0622203276" y="0.07730105" z="0.0123763727" nx="-0.6262125" ny="0.7696379" nz="0.12456084" />
+		<mstns:VertexPoint x="-0.05861027" y="0.07730105" z="0.0242771469" nx="-0.589879453" ny="0.7696379" nz="0.244335517" />
+		<mstns:VertexPoint x="-0.05274786" y="0.07730105" z="0.0352449678" nx="-0.53087765" ny="0.769637764" nz="0.3547206" />
+		<mstns:VertexPoint x="-0.04485837" y="0.07730105" z="0.04485834" nx="-0.451474279" ny="0.7696379" nz="0.451473922" />
+		<mstns:VertexPoint x="-0.0352449976" y="0.07730105" z="0.05274784" nx="-0.354721069" ny="0.7696376" nz="0.5308774" />
+		<mstns:VertexPoint x="-0.02427718" y="0.07730105" z="0.0586102679" nx="-0.244336367" ny="0.7696377" nz="0.5898793" />
+		<mstns:VertexPoint x="-0.0123764044" y="0.07730105" z="0.062220335" nx="-0.124561794" ny="0.7696379" nz="0.626212239" />
+		<mstns:VertexPoint x="-1.03985149E-08" y="0.07730105" z="0.06343931" nx="-1.98720855E-07" ny="0.7696378" nz="0.6384807" />
+		<mstns:VertexPoint x="0.0123763867" y="0.07730105" z="0.0622203425" nx="0.124561213" ny="0.769637764" nz="0.626212537" />
+		<mstns:VertexPoint x="0.0242771637" y="0.07730105" z="0.0586102866" nx="0.244335771" ny="0.769637942" nz="0.589879334" />
+		<mstns:VertexPoint x="0.0352449864" y="0.07730105" z="0.052747868" nx="0.354720742" ny="0.7696378" nz="0.5308775" />
+		<mstns:VertexPoint x="0.0448583625" y="0.07730105" z="0.0448583774" nx="0.4514738" ny="0.769637764" nz="0.451474279" />
+		<mstns:VertexPoint x="0.0527478643" y="0.07730105" z="0.035245" nx="0.530877233" ny="0.7696378" nz="0.35472098" />
+		<mstns:VertexPoint x="0.05861029" y="0.07730105" z="0.0242771786" nx="0.5898791" ny="0.769637942" nz="0.244336158" />
+		<mstns:VertexPoint x="0.0622203574" y="0.07730105" z="0.0123763988" nx="0.6262123" ny="0.7696379" nz="0.124561533" />
+		<mstns:VertexPoint x="0.0634393245" y="0.07730105" z="0" nx="0.638480544" ny="0.7696379" nz="-1.88736112E-06" />
+		<mstns:VertexPoint x="0.05448945" y="0.08314696" z="-0.0108385989" nx="0.517988265" ny="0.8280418" nz="-0.214557171" />
+		<mstns:VertexPoint x="0.0513279438" y="0.08314696" z="-0.0212607048" nx="0.549892962" ny="0.8280419" nz="-0.109381922" />
+		<mstns:VertexPoint x="0.04619394" y="0.08314696" z="-0.0308657736" nx="0.466177166" ny="0.8280419" nz="-0.311489016" />
+		<mstns:VertexPoint x="0.0392847247" y="0.08314696" z="-0.0392846875" nx="0.3964512" ny="0.8280419" nz="-0.396450549" />
+		<mstns:VertexPoint x="0.030865822" y="0.08314696" z="-0.0461939126" nx="0.3114899" ny="0.828041732" nz="-0.4661769" />
+		<mstns:VertexPoint x="0.021260757" y="0.08314696" z="-0.0513279364" nx="0.21455808" ny="0.828041852" nz="-0.517988" />
+		<mstns:VertexPoint x="0.0108386511" y="0.08314696" z="-0.05448945" nx="0.109380841" ny="0.828041852" nz="-0.549893141" />
+		<mstns:VertexPoint x="2.48359235E-08" y="0.08314696" z="-0.0555569679" nx="2.24416482E-07" ny="0.8280419" nz="-0.5606662" />
+		<mstns:VertexPoint x="-0.0108386027" y="0.08314696" z="-0.0544894636" nx="-0.109380215" ny="0.82804215" nz="-0.549893" />
+		<mstns:VertexPoint x="-0.0212607123" y="0.08314696" z="-0.0513279624" nx="-0.21455726" ny="0.8280421" nz="-0.5179879" />
+		<mstns:VertexPoint x="-0.0308657829" y="0.08314696" z="-0.04619395" nx="-0.311489046" ny="0.828042" nz="-0.4661769" />
+		<mstns:VertexPoint x="-0.0392847024" y="0.08314696" z="-0.0392847322" nx="-0.3964506" ny="0.828042" nz="-0.396451056" />
+		<mstns:VertexPoint x="-0.0461939275" y="0.08314696" z="-0.0308658239" nx="-0.466176718" ny="0.8280419" nz="-0.311489761" />
+		<mstns:VertexPoint x="-0.05132795" y="0.08314696" z="-0.021260757" nx="-0.517987847" ny="0.828041852" nz="-0.2145581" />
+		<mstns:VertexPoint x="-0.0544894673" y="0.08314696" z="-0.0108386492" nx="-0.549893" ny="0.828042" nz="-0.109380759" />
+		<mstns:VertexPoint x="-0.0555569865" y="0.08314696" z="-1.82130115E-08" nx="-0.560666" ny="0.82804203" nz="-2.37814334E-07" />
+		<mstns:VertexPoint x="-0.05448948" y="0.08314696" z="0.0108386148" nx="-0.5498929" ny="0.82804203" nz="0.109380111" />
+		<mstns:VertexPoint x="-0.05132797" y="0.08314696" z="0.0212607253" nx="-0.517987967" ny="0.82804203" nz="0.21455723" />
+		<mstns:VertexPoint x="-0.04619396" y="0.08314696" z="0.0308658" nx="-0.466177" ny="0.8280421" nz="0.311489165" />
+		<mstns:VertexPoint x="-0.03928474" y="0.08314696" z="0.0392847173" nx="-0.396450937" ny="0.8280421" nz="0.39645043" />
+		<mstns:VertexPoint x="-0.0308658257" y="0.08314696" z="0.04619395" nx="-0.311489582" ny="0.8280421" nz="0.466176569" />
+		<mstns:VertexPoint x="-0.0212607551" y="0.08314696" z="0.05132797" nx="-0.2145577" ny="0.828042" nz="0.5179879" />
+		<mstns:VertexPoint x="-0.0108386427" y="0.08314696" z="0.0544894859" nx="-0.109380767" ny="0.82804203" nz="0.5498931" />
+		<mstns:VertexPoint x="-9.106506E-09" y="0.08314696" z="0.0555570051" nx="-1.74173778E-07" ny="0.8280421" nz="0.560665965" />
+		<mstns:VertexPoint x="0.010838626" y="0.08314696" z="0.0544894971" nx="0.10938032" ny="0.82804215" nz="0.549892962" />
+		<mstns:VertexPoint x="0.02126074" y="0.08314696" z="0.05132799" nx="0.21455735" ny="0.8280423" nz="0.5179876" />
+		<mstns:VertexPoint x="0.0308658145" y="0.08314696" z="0.0461939722" nx="0.311489165" ny="0.8280422" nz="0.4661765" />
+		<mstns:VertexPoint x="0.03928474" y="0.08314696" z="0.0392847471" nx="0.39645046" ny="0.8280421" nz="0.396450728" />
+		<mstns:VertexPoint x="0.0461939722" y="0.08314696" z="0.0308658313" nx="0.46617654" ny="0.82804215" nz="0.311489344" />
+		<mstns:VertexPoint x="0.05132799" y="0.08314696" z="0.0212607514" nx="0.5179876" ny="0.82804215" nz="0.214557827" />
+		<mstns:VertexPoint x="0.054489512" y="0.08314696" z="0.0108386381" nx="0.549892664" ny="0.8280422" nz="0.109380595" />
+		<mstns:VertexPoint x="0.05555702" y="0.08314696" z="0" nx="0.560665846" ny="0.8280421" nz="-1.6993132E-06" />
+		<mstns:VertexPoint x="0.0462338477" y="0.08819212" z="-0.00919646" nx="0.441358358" ny="0.8785108" nz="-0.1828159" />
+		<mstns:VertexPoint x="0.04355134" y="0.08819212" z="-0.018039532" nx="0.468543" ny="0.8785108" nz="-0.09320008" />
+		<mstns:VertexPoint x="0.0391951725" y="0.08819212" z="-0.0261893533" nx="0.397211939" ny="0.8785108" nz="-0.265408218" />
+		<mstns:VertexPoint x="0.03333276" y="0.08819212" z="-0.03333273" nx="0.337801" ny="0.8785107" nz="-0.3378008" />
+		<mstns:VertexPoint x="0.0261893943" y="0.08819212" z="-0.0391951539" nx="0.265408725" ny="0.8785108" nz="-0.39721173" />
+		<mstns:VertexPoint x="0.0180395748" y="0.08819212" z="-0.04355133" nx="0.182816759" ny="0.878510952" nz="-0.441357821" />
+		<mstns:VertexPoint x="0.009196507" y="0.08819212" z="-0.0462338477" nx="0.09319931" ny="0.878510833" nz="-0.468543053" />
+		<mstns:VertexPoint x="2.10730757E-08" y="0.08819212" z="-0.04713963" nx="1.98396776E-07" ny="0.8785107" nz="-0.477722615" />
+		<mstns:VertexPoint x="-0.009196465" y="0.08819212" z="-0.04623385" nx="-0.09319886" ny="0.8785109" nz="-0.468543142" />
+		<mstns:VertexPoint x="-0.0180395357" y="0.08819212" z="-0.0435513444" nx="-0.1828161" ny="0.878510952" nz="-0.441357881" />
+		<mstns:VertexPoint x="-0.02618936" y="0.08819212" z="-0.03919518" nx="-0.265407979" ny="0.878510952" nz="-0.3972117" />
+		<mstns:VertexPoint x="-0.0333327428" y="0.08819212" z="-0.0333327651" nx="-0.3378005" ny="0.8785109" nz="-0.337801" />
+		<mstns:VertexPoint x="-0.03919517" y="0.08819212" z="-0.0261893962" nx="-0.397211522" ny="0.878510833" nz="-0.2654087" />
+		<mstns:VertexPoint x="-0.0435513444" y="0.08819212" z="-0.0180395748" nx="-0.441357821" ny="0.8785108" nz="-0.182816744" />
+		<mstns:VertexPoint x="-0.0462338626" y="0.08819212" z="-0.009196503" nx="-0.468543023" ny="0.878510952" nz="-0.09319913" />
+		<mstns:VertexPoint x="-0.0471396446" y="0.08819212" z="-1.54535886E-08" nx="-0.4777224" ny="0.8785109" nz="-1.25476049E-07" />
+		<mstns:VertexPoint x="-0.0462338738" y="0.08819212" z="0.009196474" nx="-0.4685431" ny="0.8785109" nz="0.09319884" />
+		<mstns:VertexPoint x="-0.04355136" y="0.08819212" z="0.0180395488" nx="-0.44135806" ny="0.8785109" nz="0.182816237" />
+		<mstns:VertexPoint x="-0.0391951948" y="0.08819212" z="0.0261893738" nx="-0.39721176" ny="0.878510952" nz="0.26540795" />
+		<mstns:VertexPoint x="-0.0333327763" y="0.08819212" z="0.0333327539" nx="-0.33780086" ny="0.8785111" nz="0.337800175" />
+		<mstns:VertexPoint x="-0.026189398" y="0.08819212" z="0.03919518" nx="-0.265408516" ny="0.878511" nz="0.397211283" />
+		<mstns:VertexPoint x="-0.018039573" y="0.08819212" z="0.04355136" nx="-0.18281655" ny="0.8785109" nz="0.4413578" />
+		<mstns:VertexPoint x="-0.009196498" y="0.08819212" z="0.04623388" nx="-0.09319916" ny="0.878510833" nz="0.468543172" />
+		<mstns:VertexPoint x="-7.726794E-09" y="0.08819212" z="0.04713966" nx="-1.04453804E-07" ny="0.8785109" nz="0.477722317" />
+		<mstns:VertexPoint x="0.009196485" y="0.08819212" z="0.046233885" nx="0.09319883" ny="0.8785111" nz="0.468542755" />
+		<mstns:VertexPoint x="0.0180395618" y="0.08819212" z="0.0435513742" nx="0.182816133" ny="0.878511" nz="0.441357732" />
+		<mstns:VertexPoint x="0.0261893887" y="0.08819212" z="0.0391952023" nx="0.265408069" ny="0.878511131" nz="0.3972115" />
+		<mstns:VertexPoint x="0.0333327726" y="0.08819212" z="0.03333278" nx="0.337800354" ny="0.878511131" nz="0.337800652" />
+		<mstns:VertexPoint x="0.0391952023" y="0.08819212" z="0.0261894" nx="0.3972113" ny="0.8785111" nz="0.265408248" />
+		<mstns:VertexPoint x="0.043551378" y="0.08819212" z="0.0180395711" nx="0.4413576" ny="0.878511" nz="0.182816491" />
+		<mstns:VertexPoint x="0.0462338962" y="0.08819212" z="0.009196495" nx="0.468542784" ny="0.878511" nz="0.09319901" />
+		<mstns:VertexPoint x="0.04713967" y="0.08819212" z="0" nx="0.477722228" ny="0.878510952" nz="-1.48206345E-06" />
+		<mstns:VertexPoint x="0.0375329852" y="0.09238795" z="-0.007465757" nx="0.3608845" ny="0.9205527" nz="-0.149482429" />
+		<mstns:VertexPoint x="0.0353553034" y="0.09238795" z="-0.0146446284" nx="0.38311246" ny="0.920552731" nz="-0.07620653" />
+		<mstns:VertexPoint x="0.03181894" y="0.09238795" z="-0.021260716" nx="0.3247875" ny="0.9205526" nz="-0.217015713" />
+		<mstns:VertexPoint x="0.02705979" y="0.09238795" z="-0.0270597637" nx="0.2762092" ny="0.9205526" nz="-0.276209116" />
+		<mstns:VertexPoint x="0.0212607477" y="0.09238795" z="-0.0318189226" nx="0.217016265" ny="0.9205527" nz="-0.324787259" />
+		<mstns:VertexPoint x="0.0146446638" y="0.09238795" z="-0.0353553" nx="0.149483383" ny="0.920552731" nz="-0.3608841" />
+		<mstns:VertexPoint x="0.00746579375" y="0.09238795" z="-0.0375329927" nx="0.07620611" ny="0.920552731" nz="-0.3831127" />
+		<mstns:VertexPoint x="1.71072827E-08" y="0.09238795" z="-0.03826831" nx="1.59092053E-07" ny="0.9205526" nz="-0.390618533" />
+		<mstns:VertexPoint x="-0.00746575929" y="0.09238795" z="-0.0375329964" nx="-0.07620578" ny="0.9205525" nz="-0.383113176" />
+		<mstns:VertexPoint x="-0.014644633" y="0.09238795" z="-0.0353553146" nx="-0.149483025" ny="0.9205526" nz="-0.360884458" />
+		<mstns:VertexPoint x="-0.0212607216" y="0.09238795" z="-0.03181895" nx="-0.217015728" ny="0.9205527" nz="-0.3247874" />
+		<mstns:VertexPoint x="-0.027059773" y="0.09238795" z="-0.0270597935" nx="-0.276208639" ny="0.920552731" nz="-0.276209116" />
+		<mstns:VertexPoint x="-0.0318189338" y="0.09238795" z="-0.02126075" nx="-0.32478708" ny="0.9205527" nz="-0.217016175" />
+		<mstns:VertexPoint x="-0.03535531" y="0.09238795" z="-0.0146446638" nx="-0.360884249" ny="0.9205528" nz="-0.149483278" />
+		<mstns:VertexPoint x="-0.037533" y="0.09238795" z="-0.00746579142" nx="-0.3831127" ny="0.920552731" nz="-0.07620597" />
+		<mstns:VertexPoint x="-0.03826832" y="0.09238795" z="-1.25453408E-08" nx="-0.390618354" ny="0.920552731" nz="-4.75660784E-07" />
+		<mstns:VertexPoint x="-0.03753301" y="0.09238795" z="0.00746576767" nx="-0.383112729" ny="0.9205528" nz="0.0762053" />
+		<mstns:VertexPoint x="-0.0353553258" y="0.09238795" z="0.0146446442" nx="-0.360884428" ny="0.9205528" nz="0.1494828" />
+		<mstns:VertexPoint x="-0.0318189561" y="0.09238795" z="0.0212607328" nx="-0.324787349" ny="0.9205528" nz="0.2170155" />
+		<mstns:VertexPoint x="-0.0270598028" y="0.09238795" z="0.0270597842" nx="-0.276208967" ny="0.9205529" nz="0.276208162" />
+		<mstns:VertexPoint x="-0.0212607514" y="0.09238795" z="0.03181895" nx="-0.2170161" ny="0.9205529" nz="0.324786633" />
+		<mstns:VertexPoint x="-0.0146446628" y="0.09238795" z="0.0353553258" nx="-0.149483368" ny="0.920552731" nz="0.36088416" />
+		<mstns:VertexPoint x="-0.007465788" y="0.09238795" z="0.037533015" nx="-0.07620596" ny="0.9205526" nz="0.383112818" />
+		<mstns:VertexPoint x="-6.27267038E-09" y="0.09238795" z="0.03826833" nx="-8.23724449E-08" ny="0.9205528" nz="0.3906182" />
+		<mstns:VertexPoint x="0.00746577652" y="0.09238795" z="0.03753302" nx="0.0762056857" ny="0.92055285" nz="0.38311255" />
+		<mstns:VertexPoint x="0.0146446535" y="0.09238795" z="0.0353553332" nx="0.149483025" ny="0.92055285" nz="0.36088416" />
+		<mstns:VertexPoint x="0.0212607421" y="0.09238795" z="0.03181896" nx="0.2170158" ny="0.92055285" nz="0.3247872" />
+		<mstns:VertexPoint x="0.0270597972" y="0.09238795" z="0.0270598046" nx="0.2762086" ny="0.92055285" nz="0.2762089" />
+		<mstns:VertexPoint x="0.03181896" y="0.09238795" z="0.0212607551" nx="0.324787021" ny="0.920552731" nz="0.2170162" />
+		<mstns:VertexPoint x="0.035355337" y="0.09238795" z="0.014644661" nx="0.36088407" ny="0.92055285" nz="0.149483249" />
+		<mstns:VertexPoint x="0.03753303" y="0.09238795" z="0.00746578444" nx="0.38311255" ny="0.920552731" nz="0.0762053952" />
+		<mstns:VertexPoint x="0.0382683463" y="0.09238795" z="0" nx="0.390618175" ny="0.920552731" nz="-1.31149966E-06" />
+		<mstns:VertexPoint x="0.0284706578" y="0.0956940353" z="-0.00566315232" nx="0.2777105" ny="0.953753054" nz="-0.115030721" />
+		<mstns:VertexPoint x="0.0268187784" y="0.0956940353" z="-0.0111086862" nx="0.294815481" ny="0.953753" nz="-0.05864271" />
+		<mstns:VertexPoint x="0.0241362657" y="0.0956940353" z="-0.0161273219" nx="0.249932826" ny="0.953753" nz="-0.166999146" />
+		<mstns:VertexPoint x="0.0205262136" y="0.0956940353" z="-0.0205261949" nx="0.212550387" ny="0.953752935" nz="-0.212550208" />
+		<mstns:VertexPoint x="0.0161273461" y="0.0956940353" z="-0.0241362546" nx="0.1669998" ny="0.953753" nz="-0.2499324" />
+		<mstns:VertexPoint x="0.0111087142" y="0.0956940353" z="-0.0268187728" nx="0.1150315" ny="0.9537531" nz="-0.27771" />
+		<mstns:VertexPoint x="0.00566318026" y="0.0956940353" z="-0.0284706615" nx="0.0586426333" ny="0.953753" nz="-0.2948156" />
+		<mstns:VertexPoint x="1.29767361E-08" y="0.0956940353" z="-0.029028438" nx="1.62381127E-07" ny="0.953753" nz="-0.300591171" />
+		<mstns:VertexPoint x="-0.00566315465" y="0.0956940353" z="-0.0284706689" nx="-0.05864236" ny="0.953753054" nz="-0.2948155" />
+		<mstns:VertexPoint x="-0.0111086918" y="0.0956940353" z="-0.0268187858" nx="-0.11503122" ny="0.953753054" nz="-0.277710319" />
+		<mstns:VertexPoint x="-0.01612733" y="0.0956940353" z="-0.0241362732" nx="-0.166999474" ny="0.953752935" nz="-0.249932811" />
+		<mstns:VertexPoint x="-0.0205261987" y="0.0956940353" z="-0.0205262154" nx="-0.212550014" ny="0.953752935" nz="-0.212550357" />
+		<mstns:VertexPoint x="-0.024136262" y="0.0956940353" z="-0.0161273479" nx="-0.249932483" ny="0.953753" nz="-0.166999936" />
+		<mstns:VertexPoint x="-0.02681878" y="0.0956940353" z="-0.0111087142" nx="-0.277710229" ny="0.953753054" nz="-0.115031287" />
+		<mstns:VertexPoint x="-0.02847067" y="0.0956940353" z="-0.0056631784" nx="-0.29481557" ny="0.953753054" nz="-0.0586425737" />
+		<mstns:VertexPoint x="-0.02902845" y="0.0956940353" z="-9.516272E-09" nx="-0.30059135" ny="0.953753054" nz="-8.532962E-07" />
+		<mstns:VertexPoint x="-0.0284706783" y="0.0956940353" z="0.0056631607" nx="-0.2948156" ny="0.9537531" nz="0.0586417019" />
+		<mstns:VertexPoint x="-0.0268187951" y="0.0956940353" z="0.0111086983" nx="-0.277710229" ny="0.9537532" nz="0.115030624" />
+		<mstns:VertexPoint x="-0.0241362788" y="0.0956940353" z="0.0161273349" nx="-0.2499326" ny="0.9537531" nz="0.166999012" />
+		<mstns:VertexPoint x="-0.020526221" y="0.0956940353" z="0.020526208" nx="-0.212550238" ny="0.9537531" nz="0.212549537" />
+		<mstns:VertexPoint x="-0.01612735" y="0.0956940353" z="0.0241362732" nx="-0.166999713" ny="0.9537532" nz="0.249931678" />
+		<mstns:VertexPoint x="-0.0111087132" y="0.0956940353" z="0.0268187951" nx="-0.115031451" ny="0.953753054" nz="0.277709961" />
+		<mstns:VertexPoint x="-0.0056631756" y="0.0956940353" z="0.02847068" nx="-0.05864256" ny="0.953753" nz="0.2948157" />
+		<mstns:VertexPoint x="-4.758136E-09" y="0.0956940353" z="0.0290284585" nx="-1.08784612E-07" ny="0.953753054" nz="0.3005912" />
+		<mstns:VertexPoint x="0.005663167" y="0.0956940353" z="0.0284706857" nx="0.0586423166" ny="0.9537531" nz="0.2948153" />
+		<mstns:VertexPoint x="0.0111087067" y="0.0956940353" z="0.0268188026" nx="0.11503122" ny="0.9537531" nz="0.277709842" />
+		<mstns:VertexPoint x="0.0161273461" y="0.0956940353" z="0.0241362844" nx="0.1669995" ny="0.9537532" nz="0.249932468" />
+		<mstns:VertexPoint x="0.020526221" y="0.0956940353" z="0.0205262229" nx="0.212550014" ny="0.9537531" nz="0.212550268" />
+		<mstns:VertexPoint x="0.0241362825" y="0.0956940353" z="0.0161273517" nx="0.249932438" ny="0.9537531" nz="0.166999742" />
+		<mstns:VertexPoint x="0.0268188026" y="0.0956940353" z="0.0111087132" nx="0.27771" ny="0.9537531" nz="0.115031518" />
+		<mstns:VertexPoint x="0.0284706913" y="0.0956940353" z="0.00566317327" nx="0.2948154" ny="0.9537531" nz="0.0586420372" />
+		<mstns:VertexPoint x="0.029028466" y="0.0956940353" z="0" nx="0.3005913" ny="0.9537531" nz="-9.20159664E-07" />
+		<mstns:VertexPoint x="0.01913415" y="0.09807853" z="-0.00380601" nx="0.1937351" ny="0.977766335" nz="-0.08024788" />
+		<mstns:VertexPoint x="0.0180239789" y="0.09807853" z="-0.00746576628" nx="0.205667868" ny="0.9777664" nz="-0.04090962" />
+		<mstns:VertexPoint x="0.0162211526" y="0.09807853" z="-0.0108386176" nx="0.174357" ny="0.977766335" nz="-0.116501465" />
+		<mstns:VertexPoint x="0.0137949595" y="0.09807853" z="-0.0137949474" nx="0.14827846" ny="0.977766335" nz="-0.14827843" />
+		<mstns:VertexPoint x="0.0108386343" y="0.09807853" z="-0.0162211433" nx="0.116501689" ny="0.9777664" nz="-0.174356923" />
+		<mstns:VertexPoint x="0.00746578444" y="0.09807853" z="-0.0180239733" nx="0.08024778" ny="0.977766335" nz="-0.193735063" />
+		<mstns:VertexPoint x="0.00380602828" y="0.09807853" z="-0.01913415" nx="0.0409100167" ny="0.9777664" nz="-0.205667913" />
+		<mstns:VertexPoint x="8.72121753E-09" y="0.09807853" z="-0.0195090137" nx="1.01668228E-07" ny="0.977766335" nz="-0.209697142" />
+		<mstns:VertexPoint x="-0.00380601129" y="0.09807853" z="-0.0191341545" nx="-0.04090979" ny="0.9777664" nz="-0.2056678" />
+		<mstns:VertexPoint x="-0.007465768" y="0.09807853" z="-0.01802398" nx="-0.0802475139" ny="0.9777664" nz="-0.193735108" />
+		<mstns:VertexPoint x="-0.0108386213" y="0.09807853" z="-0.0162211582" nx="-0.116501465" ny="0.9777664" nz="-0.174356967" />
+		<mstns:VertexPoint x="-0.0137949521" y="0.09807853" z="-0.0137949632" nx="-0.148278251" ny="0.977766335" nz="-0.1482783" />
+		<mstns:VertexPoint x="-0.01622115" y="0.09807853" z="-0.0108386343" nx="-0.1743568" ny="0.9777664" nz="-0.116501391" />
+		<mstns:VertexPoint x="-0.0180239789" y="0.09807853" z="-0.00746578444" nx="-0.193734929" ny="0.977766335" nz="-0.0802472159" />
+		<mstns:VertexPoint x="-0.0191341583" y="0.09807853" z="-0.00380602735" nx="-0.205667913" ny="0.9777664" nz="-0.0409102067" />
+		<mstns:VertexPoint x="-0.0195090175" y="0.09807853" z="-6.39555875E-09" nx="-0.209697157" ny="0.977766335" nz="-6.69478936E-07" />
+		<mstns:VertexPoint x="-0.019134162" y="0.09807853" z="0.00380601548" nx="-0.205667973" ny="0.977766454" nz="0.0409095325" />
+		<mstns:VertexPoint x="-0.0180239882" y="0.09807853" z="0.00746577373" nx="-0.193734944" ny="0.977766454" nz="0.08024713" />
+		<mstns:VertexPoint x="-0.0162211638" y="0.09807853" z="0.010838626" nx="-0.174356878" ny="0.9777664" nz="0.116501547" />
+		<mstns:VertexPoint x="-0.0137949651" y="0.09807853" z="0.0137949586" nx="-0.148278385" ny="0.9777664" nz="0.148278162" />
+		<mstns:VertexPoint x="-0.0108386371" y="0.09807853" z="0.0162211582" nx="-0.116501607" ny="0.9777666" nz="0.17435573" />
+		<mstns:VertexPoint x="-0.00746578444" y="0.09807853" z="0.0180239864" nx="-0.08024773" ny="0.9777666" nz="0.19373408" />
+		<mstns:VertexPoint x="-0.00380602526" y="0.09807853" z="0.0191341639" nx="-0.04090995" ny="0.9777665" nz="0.205667689" />
+		<mstns:VertexPoint x="-3.19777937E-09" y="0.09807853" z="0.0195090268" nx="-1.15603306E-07" ny="0.977766335" nz="0.209697336" />
+		<mstns:VertexPoint x="0.00380601943" y="0.09807853" z="0.0191341676" nx="0.04090977" ny="0.977766335" nz="0.205667883" />
+		<mstns:VertexPoint x="0.007465779" y="0.09807853" z="0.018023992" nx="0.08024757" ny="0.9777664" nz="0.193734929" />
+		<mstns:VertexPoint x="0.0108386325" y="0.09807853" z="0.0162211657" nx="0.116501421" ny="0.9777664" nz="0.174357072" />
+		<mstns:VertexPoint x="0.0137949651" y="0.09807853" z="0.0137949688" nx="0.1482782" ny="0.9777664" nz="0.14827843" />
+		<mstns:VertexPoint x="0.0162211657" y="0.09807853" z="0.0108386381" nx="0.174356759" ny="0.9777664" nz="0.1165012" />
+		<mstns:VertexPoint x="0.0180239938" y="0.09807853" z="0.007465783" nx="0.19373484" ny="0.9777664" nz="0.0802477449" />
+		<mstns:VertexPoint x="0.0191341713" y="0.09807853" z="0.00380602316" nx="0.205667764" ny="0.9777664" nz="0.0409095623" />
+		<mstns:VertexPoint x="0.01950903" y="0.09807853" z="0" nx="0.209697172" ny="0.977766335" nz="-1.62904641E-08" />
+		<mstns:VertexPoint x="0.009613366" y="0.09951847" z="-0.00191221258" nx="0.115090027" ny="0.9922104" nz="-0.0476725958" />
+		<mstns:VertexPoint x="0.009055594" y="0.09951847" z="-0.00375094521" nx="0.122178786" ny="0.9922105" nz="-0.02430345" />
+		<mstns:VertexPoint x="0.00814982" y="0.09951847" z="-0.00544553" nx="0.103578292" ny="0.9922106" nz="-0.06920808" />
+		<mstns:VertexPoint x="0.006930854" y="0.09951847" z="-0.006930848" nx="0.08808615" ny="0.9922105" nz="-0.0880852342" />
+		<mstns:VertexPoint x="0.00544553855" y="0.09951847" z="-0.008149816" nx="0.06920885" ny="0.9922105" nz="-0.103577875" />
+		<mstns:VertexPoint x="0.00375095429" y="0.09951847" z="-0.009055591" nx="0.04767191" ny="0.992210448" nz="-0.115090154" />
+		<mstns:VertexPoint x="0.001912222" y="0.09951847" z="-0.009613366" nx="0.0243029743" ny="0.992210448" nz="-0.122179054" />
+		<mstns:VertexPoint x="4.381708E-09" y="0.09951847" z="-0.009801704" nx="4.959145E-08" ny="0.992210567" nz="-0.12457259" />
+		<mstns:VertexPoint x="-0.00191221351" y="0.09951847" z="-0.009613369" nx="-0.0243028365" ny="0.992210567" nz="-0.122178979" />
+		<mstns:VertexPoint x="-0.00375094637" y="0.09951847" z="-0.009055597" nx="-0.0476717353" ny="0.992210448" nz="-0.1150903" />
+		<mstns:VertexPoint x="-0.0054455325" y="0.09951847" z="-0.008149823" nx="-0.0692087" ny="0.992210448" nz="-0.103578776" />
+		<mstns:VertexPoint x="-0.00693085045" y="0.09951847" z="-0.00693085557" nx="-0.0880859941" ny="0.992210567" nz="-0.08808638" />
+		<mstns:VertexPoint x="-0.008149819" y="0.09951847" z="-0.005445539" nx="-0.103578195" ny="0.9922106" nz="-0.06920746" />
+		<mstns:VertexPoint x="-0.009055595" y="0.09951847" z="-0.00375095429" nx="-0.115089916" ny="0.9922105" nz="-0.04767124" />
+		<mstns:VertexPoint x="-0.00961337" y="0.09951847" z="-0.00191222143" nx="-0.122178815" ny="0.9922104" nz="-0.0243045613" />
+		<mstns:VertexPoint x="-0.009801707" y="0.09951847" z="-3.213252E-09" nx="-0.124572463" ny="0.9922105" nz="-1.153289E-09" />
+		<mstns:VertexPoint x="-0.009613371" y="0.09951847" z="0.00191221549" nx="-0.12217886" ny="0.9922105" nz="0.0243034" />
+		<mstns:VertexPoint x="-0.0090556" y="0.09951847" z="0.003750949" nx="-0.115089983" ny="0.9922105" nz="0.0476725474" />
+		<mstns:VertexPoint x="-0.008149825" y="0.09951847" z="0.005445535" nx="-0.1035782" ny="0.992210448" nz="0.06920995" />
+		<mstns:VertexPoint x="-0.006930857" y="0.09951847" z="0.006930853" nx="-0.08808605" ny="0.992210567" nz="0.08808571" />
+		<mstns:VertexPoint x="-0.00544554" y="0.09951847" z="0.008149823" nx="-0.06920879" ny="0.9922107" nz="0.103577062" />
+		<mstns:VertexPoint x="-0.00375095359" y="0.09951847" z="0.009055599" nx="-0.0476718545" ny="0.9922107" nz="0.115089059" />
+		<mstns:VertexPoint x="-0.0019122205" y="0.09951847" z="0.009613373" nx="-0.0243029017" ny="0.9922105" nz="0.122178875" />
+		<mstns:VertexPoint x="-1.606626E-09" y="0.09951847" z="0.009801711" nx="-6.79478944E-08" ny="0.9922105" nz="0.124572575" />
+		<mstns:VertexPoint x="0.0019122177" y="0.09951847" z="0.009613374" nx="0.024302803" ny="0.9922105" nz="0.122179076" />
+		<mstns:VertexPoint x="0.0037509515" y="0.09951847" z="0.009055601" nx="0.0476717576" ny="0.992210448" nz="0.115090549" />
+		<mstns:VertexPoint x="0.00544553855" y="0.09951847" z="0.008149826" nx="0.0692087" ny="0.992210448" nz="0.10357862" />
+		<mstns:VertexPoint x="0.0069308565" y="0.09951847" z="0.00693085836" nx="0.08808595" ny="0.992210448" nz="0.08808626" />
+		<mstns:VertexPoint x="0.008149826" y="0.09951847" z="0.00544554042" nx="0.103578106" ny="0.992210448" nz="0.0692091361" />
+		<mstns:VertexPoint x="0.009055602" y="0.09951847" z="0.00375095336" nx="0.115089878" ny="0.992210567" nz="0.0476718247" />
+		<mstns:VertexPoint x="0.009613377" y="0.09951847" z="0.00191221968" nx="0.122178763" ny="0.9922105" nz="0.0243020635" />
+		<mstns:VertexPoint x="0.009801714" y="0.09951847" z="0" nx="0.124572471" ny="0.992210567" nz="-1.73954362E-08" />
+		<mstns:VertexPoint x="0" y="0.099999994" z="0" nx="-1.53407882E-08" ny="0.99999994" nz="2.33081E-07" />
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:MaterialType" name="Material_20" label="Material" x="8054" y="-1051" visible="true" enable="true" showUnconnectedPins="true" RendererStage="TransparentHalfResolution" MeshShape="Quad" MeshFilePath="" MeshExtraCount="0" RendererType="Sprite" SpriteType="Billboard" LineType="FlatLineCameraZ" MeshType="System" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ScaleMin="1 1 1" ScaleMax="2 2 2" RotX="0 0" AngVelX="0 0" RotY="0 0" AngVelY="0 0" RotZ="0 0" AngVelZ="0 0" AdditiveBlend="1" Light="false" FaceCulling="None" ColorRampType="Radial" ZOffset="0" ZTest="true" ZWrite="false" ZSort="false" SoftParticle="0.05" SpriteCenterOffset="0" DrawPriority="0" LineTermination="None" HighResolution="false" Fresnel="true" FresnelBorderL="1" FresnelBorderH="0" DisplacementVertexColorMask="false" DisplacementUnitScale="0.01" DisplacementScaleMin="1 1 1" DisplacementScaleMax="1 1 1" ViewAngleFadeStart="1" ViewAngleFadeEnd="1" ViewAngleFadeAxisScale="1 0 1" FluidMask="0" />
+	<mstns:Element xsi:type="mstns:EmitterType" name="Emitter_20" label="sphare" x="8566" y="-1092" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="0.3" FollowFlags="All" SpawnCondition="Time" SpawnSpace="World" SpawnCount="200" MaxParticlesOverride="0" InheritSpeed="0" PositionMin="0 0.05 0" PositionMax="0 0.1 0" VelocityMin="-0.2 0.5 -0.2" VelocityMax="0.2 1.5 0.2" ExtraField="Color" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ExtraFlag="None" SizeMin="0.01" SizeMax="0.05" LifeMin="4" LifeMax="5" PositionScl="0.2 0.2 0.2" VelocityScl="0.5 1 0.5" OffsetSeed="0" OrderedSpawn="false" UseShiftGlobal="false" OnlyUnderWater="false" UnderWaterOffset="0" UnderWaterFadeDistance="0" />
+	<mstns:Element xsi:type="mstns:Curve8SetType" name="Curve8_12" label="Curve8_12" x="7916" y="-890" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.25" y="25" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="14.5423" tangentIn="0.07153377 -0.9974382" tangentInType="Spline" tangentOut="0.07153377 -0.9974382" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.25" y="23.1690388" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="3.36261535" tangentIn="0.0378393866 -0.99928385" tangentInType="Spline" tangentOut="0.0378393866 -0.99928385" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.25" y="10" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="7.8178463" tangentIn="0.325035065 -0.945701957" tangentInType="Spline" tangentOut="0.325035065 -0.945701957" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.002" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="0.1875" y="0.008" tangentIn="0.9999915 0.00411425" tangentInType="Spline" tangentOut="0.999991536 0.00411425" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="0.7291667" y="0.005" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0" tangentIn="0.9998297 -0.0184583943" tangentInType="Spline" tangentOut="0.9998297 -0.0184583943" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="X' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-20561" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.25" y="25" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="14.5423" tangentIn="0.07153377 -0.9974382" tangentInType="Spline" tangentOut="0.07153377 -0.9974382" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Y' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-5242961" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.25" y="21.1690388" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="2.36261535" tangentIn="0.0398483165 -0.9992057" tangentInType="Spline" tangentOut="0.0398483165 -0.9992057" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Z' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-5263361" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0.25" y="8" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="5.8178463" tangentIn="0.325035065 -0.945701957" tangentInType="Spline" tangentOut="0.325035065 -0.945701957" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="W' Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16777216" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0.001" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="0.1875" y="0.005" tangentIn="0.999999046 0.00137142732" tangentInType="Spline" tangentOut="0.999999 0.00137142721" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="0.7291667" y="0.002" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0" tangentIn="0.9999727 -0.007384415" tangentInType="Spline" tangentOut="0.9999727 -0.007384415" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:ForceType" name="Force_11" label="Force_11" x="8228" y="-956" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="5" FollowFlags="All" ForceType="Custom" SpawnSpace="World" BoundingShape="Sphere" BoundingScale="10 10 10 0.5" MagnitudeMax="1" MagnitudeMin="0" Threshold="1" EnergyFactor="1" Direction="0 -0.02 0" ForceDir="9.8" ForceDump="3" ForceCenter="0" ForceVortex="0" />
+	<mstns:Element xsi:type="mstns:TurbulenceType" name="Turbulence_2" label="Turbulence_2" x="8228" y="-838" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="5" FollowFlags="All" ForceType="Turbulence" SpawnSpace="World" BoundingShape="None" BoundingScale="10 10 10 0.5" MagnitudeMax="1" MagnitudeMin="0" Threshold="1" EnergyFactor="0.7" ForceDir="2" ForceDump="0.2" ForceCenter="0.1" ForceVortex="0.6" />
+	<mstns:Element xsi:type="mstns:Curve4SetType" name="Curve4_28" label="Ramp" x="7916" y="-820" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value" />
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value" />
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value" />
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="1" tangentIn="0.9071393 -0.4208305" tangentInType="Spline" tangentOut="0.9071393 -0.4208305" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="0.5549505" y="0.742553234" tangentIn="0.705343 -0.7088662" tangentInType="Spline" tangentOut="0.705343 -0.7088662" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="0.9950298" y="0" tangentIn="1 0" tangentInType="Flat" tangentOut="1 0" tangentOutType="Flat" brokenTangents="false" />
+		</mstns:curve>
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:Curve4SetType" name="Curve4_29" label="Curve4_29" x="7916" y="-970" visible="true" enable="true" showUnconnectedPins="true">
+		<mstns:curve name="X Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-65536" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0" tangentIn="0.164399 0.986394" tangentInType="Spline" tangentOut="0.164399 0.986394" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="0.166666672" y="1" tangentIn="0.8192319 0.5734623" tangentInType="Spline" tangentOut="0.819231868 0.5734623" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0.7" tangentIn="0.9408874 -0.3387195" tangentInType="Spline" tangentOut="0.9408874 -0.3387195" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Y Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16744448" xLabel="time" yLabel="value">
+			<mstns:ControlPoint x="0" y="0" tangentIn="0.164399 0.986394" tangentInType="Spline" tangentOut="0.164399 0.986394" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="0.166666672" y="1" tangentIn="0.8192319 0.5734623" tangentInType="Spline" tangentOut="0.819231868 0.5734623" tangentOutType="Spline" brokenTangents="false" />
+			<mstns:ControlPoint x="1" y="0.7" tangentIn="0.9408874 -0.3387195" tangentInType="Spline" tangentOut="0.9408874 -0.3387195" tangentOutType="Spline" brokenTangents="false" />
+		</mstns:curve>
+		<mstns:curve name="Z Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-16776961" xLabel="time" yLabel="value" />
+		<mstns:curve name="W Channel" minX="0" maxX="1" minY="-3.40282347E+38" maxY="3.40282347E+38" preInfinity="Constant" postInfinity="Constant" color="-8355712" xLabel="time" yLabel="value" />
+	</mstns:Element>
+	<mstns:Element xsi:type="mstns:MaterialType" name="Material_5" label="Material_5" x="7016" y="-350" visible="true" enable="true" showUnconnectedPins="true" RendererStage="Transparent" MeshShape="Quad" MeshFilePath="target\data\prein\effects\gfx\ms_locoroco_flower_01.jxm" MeshExtraCount="0" RendererType="Mesh" SpriteType="Billboard(ViewpointOriented)" LineType="FlatLineCameraZ" MeshType="Mesh" ColorMinF4="1 0.847 0 1" ColorMaxF4="1 0.847 0 1" ScaleMin="1 1 1" ScaleMax="1 1 1" RotX="0 0" AngVelX="0 0" RotY="0 0" AngVelY="0 0" RotZ="-360 360" AngVelZ="-360 360" AdditiveBlend="0" Light="true" FaceCulling="Back" ColorRampType="Alpha" ZOffset="0" ZTest="true" ZWrite="true" ZSort="false" SoftParticle="0.1" SpriteCenterOffset="0" DrawPriority="0" LineTermination="None" HighResolution="false" Fresnel="false" FresnelBorderL="0" FresnelBorderH="1" DisplacementVertexColorMask="false" DisplacementUnitScale="0.01" DisplacementScaleMin="1 1 1" DisplacementScaleMax="1 1 1" ViewAngleFadeStart="1" ViewAngleFadeEnd="1" ViewAngleFadeAxisScale="1 0 1" FluidMask="0" />
+	<mstns:Element xsi:type="mstns:EmitterType" name="Emitter_9" label="Chips Inner" x="7597" y="-440" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="1" FollowFlags="All" SpawnCondition="Once" SpawnSpace="World" SpawnCount="25" MaxParticlesOverride="0" InheritSpeed="0" PositionMin="0 0 0" PositionMax="0 0 0" VelocityMin="-0.5 1 -0.1" VelocityMax="0.5 2.2 -0.5" ExtraField="Color" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ExtraFlag="None" SizeMin="0.3" SizeMax="0.4" LifeMin="5" LifeMax="6" PositionScl="0.15 0.15 0.15" VelocityScl="0.5 1 0.2" OffsetSeed="0" OrderedSpawn="true" UseShiftGlobal="false" OnlyUnderWater="false" UnderWaterOffset="0" UnderWaterFadeDistance="0" />
+	<mstns:Element xsi:type="mstns:MaterialType" name="Material_1" label="Material_1" x="7018" y="-85" visible="true" enable="true" showUnconnectedPins="true" RendererStage="Transparent" MeshShape="Quad" MeshFilePath="target\data\prein\effects\gfx\ms_locoroco_flower_02.jxm" MeshExtraCount="0" RendererType="Mesh" SpriteType="Billboard(ViewpointOriented)" LineType="FlatLineCameraZ" MeshType="Mesh" ColorMinF4="1 0.408 0.871 1" ColorMaxF4="1 0.408 0.871 1" ScaleMin="1 1 1" ScaleMax="1 1 1" RotX="0 0" AngVelX="0 0" RotY="0 0" AngVelY="0 0" RotZ="-360 360" AngVelZ="-360 360" AdditiveBlend="0" Light="true" FaceCulling="Back" ColorRampType="Alpha" ZOffset="0" ZTest="true" ZWrite="true" ZSort="false" SoftParticle="0.1" SpriteCenterOffset="0" DrawPriority="0" LineTermination="None" HighResolution="false" Fresnel="false" FresnelBorderL="0" FresnelBorderH="1" DisplacementVertexColorMask="false" DisplacementUnitScale="0.01" DisplacementScaleMin="1 1 1" DisplacementScaleMax="1 1 1" ViewAngleFadeStart="1" ViewAngleFadeEnd="1" ViewAngleFadeAxisScale="1 0 1" FluidMask="0" />
+	<mstns:Element xsi:type="mstns:MaterialType" name="Material_4" label="Material_4" x="7005" y="174" visible="true" enable="true" showUnconnectedPins="true" RendererStage="Transparent" MeshShape="Quad" MeshFilePath="target\data\prein\effects\gfx\ms_locoroco_flower_02.jxm" MeshExtraCount="0" RendererType="Mesh" SpriteType="Billboard(ViewpointOriented)" LineType="FlatLineCameraZ" MeshType="Mesh" ColorMinF4="1 0.11 0.216 1" ColorMaxF4="1 0.11 0.216 1" ScaleMin="1 1 1" ScaleMax="1 1 1" RotX="0 0" AngVelX="0 0" RotY="0 0" AngVelY="0 0" RotZ="-360 360" AngVelZ="-360 360" AdditiveBlend="0" Light="true" FaceCulling="Back" ColorRampType="Alpha" ZOffset="0" ZTest="true" ZWrite="true" ZSort="false" SoftParticle="0.1" SpriteCenterOffset="0" DrawPriority="0" LineTermination="None" HighResolution="false" Fresnel="false" FresnelBorderL="0" FresnelBorderH="1" DisplacementVertexColorMask="false" DisplacementUnitScale="0.01" DisplacementScaleMin="1 1 1" DisplacementScaleMax="1 1 1" ViewAngleFadeStart="1" ViewAngleFadeEnd="1" ViewAngleFadeAxisScale="1 0 1" FluidMask="0" />
+	<mstns:Element xsi:type="mstns:EmitterType" name="Emitter_4" label="Chips Inner" x="7598" y="-168" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="1" FollowFlags="All" SpawnCondition="Once" SpawnSpace="World" SpawnCount="10" MaxParticlesOverride="0" InheritSpeed="0" PositionMin="0 0 0" PositionMax="0 0 0" VelocityMin="-0.5 1 -0.1" VelocityMax="0.5 2.2 -0.5" ExtraField="Color" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ExtraFlag="None" SizeMin="0.3" SizeMax="0.4" LifeMin="5" LifeMax="6" PositionScl="0.15 0.15 0.15" VelocityScl="0.5 1 0.2" OffsetSeed="0" OrderedSpawn="true" UseShiftGlobal="false" OnlyUnderWater="false" UnderWaterOffset="0" UnderWaterFadeDistance="0" />
+	<mstns:Element xsi:type="mstns:EmitterType" name="Emitter_5" label="Chips Inner" x="7600" y="114" visible="true" enable="true" showUnconnectedPins="true" StartTime="0" EndTime="1" FollowFlags="All" SpawnCondition="Once" SpawnSpace="World" SpawnCount="10" MaxParticlesOverride="0" InheritSpeed="0" PositionMin="0 0 0" PositionMax="0 0 0" VelocityMin="-0.5 1 -0.1" VelocityMax="0.5 2.2 -0.5" ExtraField="Color" ColorMinF4="1 1 1 1" ColorMaxF4="1 1 1 1" ExtraFlag="None" SizeMin="0.3" SizeMax="0.4" LifeMin="5" LifeMax="6" PositionScl="0.15 0.15 0.15" VelocityScl="0.5 1 0.2" OffsetSeed="0" OrderedSpawn="true" UseShiftGlobal="false" OnlyUnderWater="false" UnderWaterOffset="0" UnderWaterFadeDistance="0" />
+	<mstns:Connection label="" outputNode="Curve4_5" outputPin="0" inputNode="Material_2" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve4_6" outputPin="0" inputNode="Material_2" inputPin="7" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve4_2" outputPin="0" inputNode="Material_3" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Texture_4" outputPin="1" inputNode="Material_3" inputPin="0" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve4_1" outputPin="0" inputNode="Material_3" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Material_3" outputPin="0" inputNode="Emitter_3" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Material_2" outputPin="0" inputNode="Emitter_2" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="CustomMaterial_Asobi_4" outputPin="0" inputNode="Material_11" inputPin="9" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Material_11" outputPin="0" inputNode="Emitter_14" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Mesh_6" outputPin="1" inputNode="Emitter_14" inputPin="8" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Force_8" outputPin="0" inputNode="Emitter_14" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Texture_9" outputPin="1" inputNode="Material_6" inputPin="0" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Material_6" outputPin="0" inputNode="Emitter_6" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve4_7" outputPin="0" inputNode="Material_6" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve4_12" outputPin="0" inputNode="Material_6" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Material_13" outputPin="0" inputNode="Emitter_1" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve4_18" outputPin="0" inputNode="Material_13" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve4_19" outputPin="0" inputNode="Material_13" inputPin="7" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Material_20" outputPin="0" inputNode="Emitter_20" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve8_12" outputPin="0" inputNode="Material_20" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Force_11" outputPin="0" inputNode="Emitter_20" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve4_28" outputPin="0" inputNode="Material_20" inputPin="7" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Curve4_29" outputPin="0" inputNode="Material_20" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Turbulence_2" outputPin="0" inputNode="Emitter_20" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Mesh" outputPin="0" inputNode="Emitter_20" inputPin="3" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Mesh" outputPin="1" inputNode="Emitter_20" inputPin="8" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Mesh_5" outputPin="0" inputNode="Emitter_14" inputPin="3" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="CustomMaterial_Asobi_4" outputPin="0" inputNode="Material_5" inputPin="9" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Material_5" outputPin="0" inputNode="Emitter_9" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Mesh_5" outputPin="0" inputNode="Emitter_9" inputPin="3" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Mesh_6" outputPin="1" inputNode="Emitter_9" inputPin="8" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Force_8" outputPin="0" inputNode="Emitter_9" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="CustomMaterial_Asobi_4" outputPin="0" inputNode="Material_1" inputPin="9" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="CustomMaterial_Asobi_4" outputPin="0" inputNode="Material_4" inputPin="9" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Material_1" outputPin="0" inputNode="Emitter_4" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Material_4" outputPin="0" inputNode="Emitter_5" inputPin="4" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Mesh_6" outputPin="1" inputNode="Emitter_5" inputPin="8" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Mesh_5" outputPin="0" inputNode="Emitter_4" inputPin="3" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Mesh_6" outputPin="1" inputNode="Emitter_4" inputPin="8" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Mesh_5" outputPin="0" inputNode="Emitter_5" inputPin="3" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Force_8" outputPin="0" inputNode="Emitter_4" inputPin="5" visible="true" enable="true" />
+	<mstns:Connection label="" outputNode="Force_8" outputPin="0" inputNode="Emitter_5" inputPin="5" visible="true" enable="true" />
+</effect>
