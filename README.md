@@ -10,13 +10,23 @@
 
 ## Overview
 
-AstroRecomp is an experimental project exploring an Astro Bot PC port. The repository currently contains an inventoried game-file dump and documentation. No working PC port or tested launch procedure has been established.
+AstroRecomp is an experimental project exploring an Astro Bot PC port. The repository contains an inventoried game-file dataset, a Windows executable, and documentation. Startup screenshots are available below; gameplay and stability are not yet verified.
+
+## Preview
+
+Startup captures from the Windows run on December 24, 2026:
+
+| PlayStation Studios startup | Sony Interactive Entertainment title card | Team Asobi startup |
+| --- | --- | --- |
+| ![PlayStation Studios startup](https://github.com/user-attachments/assets/e65d027a-5616-4774-8b02-400c9c9956a4) | ![Sony Interactive Entertainment title card](https://github.com/user-attachments/assets/950ccb05-12f9-4e13-a84e-783d9024ca39) | ![Team Asobi startup](https://github.com/user-attachments/assets/a46b8d35-dca6-4df3-9cfc-d569ac8675ac) |
+
+These captures show startup screens. They do not demonstrate playable gameplay or a stable, complete launch.
 
 ## Repository contents
 
 | Path | Contents |
 | --- | --- |
-| `files/` | Uploaded game files and associated data |
+| `files/` | Game files and associated data |
 | `files/app0/` | Game data and platform-related files |
 | `.gitattributes` | Git LFS rules for oversized files |
 
@@ -26,12 +36,12 @@ Some files are stored using Git LFS. The full dataset is approximately **160.55 
 
 | Area | Status |
 | --- | --- |
-| PC build | Unverified |
-| Setup instructions | Awaiting a tested build |
-| Game-file upload | Complete |
-| Integrity check | Passed |
+| Startup | Reaches branded startup screens in the December 24 captures |
+| Gameplay and stability | Unverified |
+| Setup instructions | Awaiting a tested procedure |
+| Game-file integrity | Passed for the verified dataset commit |
 
-The presence of an `app.exe` file does not establish that it is a working PC port. No release or verified launch instructions are currently published.
+The included `files/anyps5-report.json` was generated on December 21, 2026. It records an abort at the first-draw stage, zero frames presented, and a stop reason reporting that the paging file was too small. The later screenshots show further startup progress, but do not establish that the game is playable.
 
 ## Integrity verification
 
