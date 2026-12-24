@@ -59,3 +59,18 @@ Use GitHub Issues for documentation corrections and reproducible findings. Inclu
 ## Rights and attribution
 
 Astro Bot and its assets belong to their respective rights holders. This independent project is not affiliated with or endorsed by Sony or Team Asobi. Public visibility does not grant rights to redistribute the game assets.
+
+
+## Downloading the files on Windows
+
+Git LFS files are not included in GitHub ZIP downloads by default. To download the actual files, install [Git](https://git-scm.com/download/win) and [Git LFS](https://git-lfs.com/), then open PowerShell or Git Bash in the folder where you want the repository and run:
+
+```powershell
+git lfs install
+git clone https://github.com/notcristi14/AstroRecomp.git
+cd AstroRecomp
+git lfs pull
+git lfs ls-files
+```
+
+The repository's LFS dataset is about **160.55 GB**, so make sure you have enough free disk space and a reliable connection. `git lfs ls-files` lists the files tracked with LFS. If `git lfs pull` reports a missing object, that object is not available from the repository's LFS storage.
