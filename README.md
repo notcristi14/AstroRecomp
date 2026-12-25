@@ -74,6 +74,18 @@ git lfs ls-files
 
 The repository's LFS dataset is about **160.55 GB**, so make sure you have enough free disk space and a reliable connection. `git lfs ls-files` lists the files tracked with LFS. If `git lfs pull` reports a missing object, that object is not available from the repository's LFS storage.
 
+## Intel CPU
+
+AnyPS5 needs an x86-64 CPU with AVX2, FMA, F16C, BMI1, BMI2, LZCNT and MOVBE. Most recent Intel Core processors support these extensions; the converted game checks for them when it starts.
+
+For Intel, convert/relink the game with AMD-specific instruction conversion enabled: in the [AnyPS5 web converter](https://anyps5.gg/docs/guide/convert), select **Convert AMD-specific instructions for Intel CPUs**. With the command-line relinker, add `--to-intel`, for example:
+
+```cmd
+.\relinker.exe --windows --to-intel path\to\input.elf path\to\app.exe
+```
+
+This option must be used during conversion; it is not a launch-time setting for an already-built `app.exe`. It rewrites supported AMD-only instructions in the executable and bundled modules. Some games generate AMD-only code while running, which this option cannot rewrite and which still requires an AMD CPU, so Intel support is not guaranteed for every title. Follow the [AnyPS5 CPU requirements](https://anyps5.gg/docs/guide/requirements) and use a decrypted dump of a game you own.
+
 ## Integrity verification
 
 - Source files checked **167,318**
