@@ -18,11 +18,11 @@ Startup captures from the current Windows run:
 
 | PlayStation Studios startup | Sony Interactive Entertainment title card |
 | --- | --- |
-| ![PlayStation Studios startup screen](preview/playstation-studios.svg) | ![Sony Interactive Entertainment title card](preview/sony-interactive-entertainment.svg) |
+| ![PlayStation Studios startup screen](screenshots/playstation-studios-startup.png) | ![Sony Interactive Entertainment title card](screenshots/sony-interactive-entertainment-title-card.png) |
 
 | Team Asobi startup | Astro Bot title screen |
 | --- | --- |
-| ![Team Asobi startup screen](preview/team-asobi.svg) | ![Astro Bot title screen](preview/astro-bot-title.svg) |
+| ![Team Asobi startup screen](screenshots/team-asobi-startup.png) | ![Astro Bot title screen](screenshots/astro-bot-title-screen.png) |
 
 These screenshots document startup screens only. They do not demonstrate a playable build or verify compatibility, performance, or a complete launch path.
 
@@ -33,7 +33,7 @@ These screenshots document startup screens only. They do not demonstrate a playa
 | `files/` | Uploaded game files and associated data |
 | `files/app0/` | Game data and platform-related files |
 | `.gitattributes` | Git LFS rules for oversized files |
-| `preview/` | User-provided startup screenshots |
+| `screenshots/` | User-provided startup screenshots |
 
 Some files are stored using Git LFS. The full dataset is approximately **160.55 GB** before checkout overhead. Downloading it requires substantial disk space and may consume the repository owner's LFS bandwidth allowance.
 
