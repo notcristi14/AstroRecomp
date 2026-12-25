@@ -74,6 +74,26 @@ git lfs ls-files
 
 The repository's LFS dataset is about **160.55 GB**, so make sure you have enough free disk space and a reliable connection. `git lfs ls-files` lists the files tracked with LFS. If `git lfs pull` reports a missing object, that object is not available from the repository's LFS storage.
 
+## Controller mappings
+
+AnyPS5 uses SDL-recognized controllers with a standard PlayStation button layout. For Xbox-layout controllers, the default mapping is:
+
+| Xbox controller | PlayStation input |
+| --- | --- |
+| A | Cross |
+| B | Circle |
+| X | Square |
+| Y | Triangle |
+| LB / RB | L1 / R1 |
+| LT / RT | Analog L2 / R2 |
+| Start | Options |
+| D-pad | D-pad directions |
+| Left / right stick click | L3 / R3 |
+
+PlayStation controllers recognized by SDL use the standard PlayStation layout. Sticks and analog triggers pass through. The DualSense touchpad click and up to two finger positions are forwarded; on other controllers, View/Back presses the touchpad at its center. Up to four controllers can be connected, assigned to players in discovery order, and connected or disconnected while the game is running.
+
+These are AnyPS5 input-layer mappings; they do not confirm that every Astro Bot control has been tested. If the controller is detected incorrectly or the game reports no controller, see the [AnyPS5 input mapping guide](https://anyps5.gg/docs/input-mapping).
+
 ## Intel CPU
 
 AnyPS5 needs an x86-64 CPU with AVX2, FMA, F16C, BMI1, BMI2, LZCNT and MOVBE. Most recent Intel Core processors support these extensions; the converted game checks for them when it starts.
