@@ -43,6 +43,8 @@ Choose one preset in Command Prompt before launching `app.exe`. Run the executab
 ### 720p
 
 ```cmd
+set "APS5_TEXTURE_CACHE_MIB=0"
+set "APS5_HOST_IMPORT_MIB=0"
 set "APS5_OUTPUT_RESOLUTION=1280x720"
 set "ANYPS5_WINDOW_SIZE=1280x720"
 set "ANYPS5_PRESENT_MODE=fifo"
@@ -52,6 +54,8 @@ set "ANYPS5_FPS_LIMIT=30"
 ### 1080p
 
 ```cmd
+set "APS5_TEXTURE_CACHE_MIB=0"
+set "APS5_HOST_IMPORT_MIB=0"
 set "APS5_OUTPUT_RESOLUTION=1920x1080"
 set "ANYPS5_WINDOW_SIZE=1920x1080"
 set "ANYPS5_PRESENT_MODE=fifo"
@@ -61,11 +65,15 @@ set "ANYPS5_FPS_LIMIT=30"
 ### 1440p
 
 ```cmd
+set "APS5_TEXTURE_CACHE_MIB=0"
+set "APS5_HOST_IMPORT_MIB=0"
 set "APS5_OUTPUT_RESOLUTION=2560x1440"
 set "ANYPS5_WINDOW_SIZE=2560x1440"
 set "ANYPS5_PRESENT_MODE=fifo"
 set "ANYPS5_FPS_LIMIT=30"
 ```
+
+The two memory overrides are included exactly as supplied for testing. `APS5_TEXTURE_CACHE_MIB=0` sets the sampled-texture and storage-image cache budgets to 0 MiB; it does not select AnyPS5's automatic budgets. The current [AnyPS5 memory documentation](https://anyps5.gg/docs/usage) recommends leaving this variable unset unless testing a measured budget. The current docs do not describe `APS5_HOST_IMPORT_MIB`, so treat that override as build-specific. If you are troubleshooting allocation failures, compare a run with both memory override lines removed.
 
 ## Starting at a specific level
 
