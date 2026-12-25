@@ -38,7 +38,18 @@ Some files are stored using Git LFS. The full dataset is approximately **160.55 
 
 ## Windows display settings
 
-In Command Prompt, set these values before launching `app.exe`. Start the executable from the same Command Prompt session so it inherits the settings:
+Choose one preset in Command Prompt before launching `app.exe`. Run the executable from that same Command Prompt session so it inherits the settings. These `set` values apply only to that session.
+
+### 720p
+
+```cmd
+set "APS5_OUTPUT_RESOLUTION=1280x720"
+set "ANYPS5_WINDOW_SIZE=1280x720"
+set "ANYPS5_PRESENT_MODE=fifo"
+set "ANYPS5_FPS_LIMIT=30"
+```
+
+### 1080p
 
 ```cmd
 set "APS5_OUTPUT_RESOLUTION=1920x1080"
@@ -47,7 +58,14 @@ set "ANYPS5_PRESENT_MODE=fifo"
 set "ANYPS5_FPS_LIMIT=30"
 ```
 
-These `set` values apply only to that Command Prompt session.
+### 1440p
+
+```cmd
+set "APS5_OUTPUT_RESOLUTION=2560x1440"
+set "ANYPS5_WINDOW_SIZE=2560x1440"
+set "ANYPS5_PRESENT_MODE=fifo"
+set "ANYPS5_FPS_LIMIT=30"
+```
 
 ## PC build status
 
