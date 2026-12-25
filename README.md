@@ -67,6 +67,208 @@ set "ANYPS5_PRESENT_MODE=fifo"
 set "ANYPS5_FPS_LIMIT=30"
 ```
 
+## Starting at a specific level
+
+The [AnyPS5 run guide](https://anyps5.gg/docs/guide/run) starts the converted game from its game folder. Astro Bot has a built-in `-lvl <level-file>` argument; use the **Launch value** from the list below (the XML's `<File>` field), not its display name. Example from Command Prompt in the folder containing `app.exe`, `app0`, and `libs`:
+
+```cmd
+.\app.exe -lvl underwater_aerial_garden
+```
+
+Keep any display preset environment commands in the same Command Prompt session before this launch command. The direct selector comes from Astro Bot's level metadata and the [AnyPS5 Astro Bot bring-up discussion](https://github.com/boykopovar/AnyPS5/discussions/357), not from a general AnyPS5 setting. That discussion demonstrated the selector on Linux and said Windows argument forwarding was not verified there. If this Windows build ignores `-lvl`, launch `app.exe` normally and continue through the title screen and in-game map; do not assume the selected scene loaded.
+
+The list below reproduces every category and level entry in `app0\data\prein\product_levels.xml` (125 entries). Meta entries include UI, logos, and credits; XML entries are not all standalone playable stages.
+
+### Meta
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| Title | `title_controller_ship` |
+| Intro | `intro_next` |
+| World Map | `worldmap` |
+| Robot Builder | `robot_builder_next` |
+| Interactive Credits | `interactive_credit_00` |
+| Non Interactive Credits | `non_interactive_credit` |
+| Ending Boss After Credit | `ending_boss_after_credit` |
+| Pause Menu (In Game) | `ui_pause_next` |
+| Pause Menu (Hub) | `ui_pause_hub` |
+| Pause Menu (Simple) | `ui_pause_simple` |
+| Pause Menu (Cinematics) | `ui_pause_cinematics` |
+| PS Logo | `ps_logo` |
+| Team Logo | `team_logo` |
+| Collectible Viewer | `collectible_viewer` |
+| VIP Bots | `bot_character_data` |
+| Astro Skin | `astro_skin_data` |
+| Controller Skin | `controller_skin_data` |
+| Photo Mode UI | `ui_photo_mode` |
+| Blueprint UI | `ui_blueprint` |
+| Camera Reset UI | `ui_camera_reset` |
+
+### Hub
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| Crashsite | `hub_crashsite` |
+| Diorama 1 - Gatcha | `hub_crashsite_diorama` |
+| Diorama 2 - Controller Ship Skin | `diorama_controller_skin` |
+| Diorama 3 - Astro Skin | `diorama_astro_skin` |
+| Diorama 4 - Zoo | `diorama_zoo` |
+
+### Main Levels
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| G1 - Aerial Garden | `underwater_aerial_garden` |
+| G1 - Snowy Canyon | `bumper_enemy_snowy_canyon` |
+| G1 - Sky Aztec | `spring_punch_sky_aztec` |
+| G1 - Construction | `booster_construction` |
+| G2 - Pirate Island | `big_hand_pirate_island` |
+| G2 - Clock Tower | `mini_astro_clock_tower` |
+| G2 - Mana Tree | `path_maker_mana_tree` |
+| G2 - Monster Cave | `spring_punch_monster_cave` |
+| G3 - Casino | `timestop_casino` |
+| G3 - Dirty Bath | `sponge_dirty_bath` |
+| G3 - Gulliver | `gulliver_island` |
+| G3 - Hourglass | `rocket_hourglass` |
+| G4 - Treasure Cave | `pot_treasure_cave` |
+| G4 - Giants Garden | `mini_giants_garden` |
+| G4 - Atlantis | `penguin_atlantis` |
+| G4 - Horror Time | `time_stopper_ghost_world` |
+| G5 - Big Tornado | `booster_magic_lamp` |
+| G5 - Day and Night | `rotating_level_day_and_night` |
+| G5 - Iceberg | `ice_iceberg` |
+| G5 - Space Station | `rocket_space_station` |
+| G5 - Lava Ship | `small_pot_lava` |
+| G6 - Final Shooting | `final_shooting` |
+| G6 - Final Stage | `final_stage` |
+
+### Secret Levels
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| G1 - Natural Cave | `spin_drill_natural_cave` |
+| G1 - Weather Station | `jack_in_the_box` |
+| G2 - Light Pickup | `picup_light` |
+| G2 - Voxel World | `voxel_world` |
+| G3 - Volcano | `volcano_mountain` |
+| G3 - Graveyard | `light_gadget_graveyard` |
+| G4 - Ninja Castle | `shuriken_ninja_castle` |
+| G4 - Rocket Pull Chain | `mini_rocket_chain` |
+| G5 - Hoover Beach | `hoover_beach` |
+| G5 - Path Maker Mix | `bonus_path_maker_mix` |
+| FINAL - Party Land | `cymbal_party_land` |
+
+### Mini Levels
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| G1 - Fragile Battle 1 | `fragile_battle_1` |
+| G1 - Voxel Challenge 1 | `voxel_challenge_1` |
+| G1 - Armadillo Challenge 1 | `armadillo_challenge_1` |
+| G2 - Fragile Battle 2 | `fragile_battle_2` |
+| G2 - Voxel Challenge 2 | `voxel_challenge_2` |
+| G3 - Fragile Battle 3 | `fragile_battle_3` |
+| G3 - Voxel Challenge 3 | `voxel_challenge_3` |
+| G3 - Armadillo Challenge 2 | `armadillo_challenge_2` |
+| G4 - Fragile Battle 4 | `fragile_battle_4` |
+| G4 - Voxel Challenge 4 | `voxel_challenge_4` |
+| G5 - Fragile Battle 5 | `fragile_battle_5` |
+| G5 - Voxel Challenge 5 | `voxel_challenge_5` |
+| G5 - Genie Challenge | `miniboss_challenge_genie` |
+
+### Symbol Levels
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| G2 - Triangle Palace | `symbol_triangle` |
+| G2 - Triangle Challenge 1 | `symbol_challenge_triangle1` |
+| G2 - Triangle Challenge 2 | `symbol_challenge_triangle2` |
+| G2 - Triangle Challenge 3 | `symbol_challenge_triangle3` |
+| G2 - Triangle Challenge 4 | `symbol_challenge_triangle4` |
+| G3 - Circle Palace | `symbol_circle` |
+| G3 - Circle Challenge 1 | `symbol_challenge_circle1` |
+| G3 - Circle Challenge 2 | `symbol_challenge_circle2` |
+| G3 - Circle Challenge 3 | `symbol_challenge_circle3` |
+| G3 - Circle Challenge 4 | `symbol_challenge_circle4` |
+| G4 - Square Palace | `symbol_square` |
+| G4 - Square Challenge 1 | `symbol_challenge_square1` |
+| G4 - Square Challenge 2 | `symbol_challenge_square2` |
+| G4 - Square Challenge 3 | `symbol_challenge_square3` |
+| G4 - Square Challenge 4 | `symbol_challenge_square4` |
+| G5 - Cross Palace | `symbol_cross` |
+| G5 - Cross Challenge 1 | `symbol_challenge_cross1` |
+| G5 - Cross Challenge 2 | `symbol_challenge_cross2` |
+| G5 - Cross Challenge 3 | `symbol_challenge_cross3` |
+| G5 - Cross Challenge 4 | `symbol_challenge_cross4` |
+| Hub - Final Symbol Challenge | `symbol_challenge_all` |
+
+### Boss
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| G1 - Gorilla | `enemy_gorilla` |
+| G2 - Octopus | `enemy_taco` |
+| G3 - Snake | `enemy_snake` |
+| G4 - Chameleon | `enemy_chameleon` |
+| G5 - Bird | `enemy_bird` |
+| G6 - Alien | `enemy_final` |
+
+### Hero
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| G1 - Ape Escape | `hero_ape_escape` |
+| G2 - Kratos | `hero_kratos` |
+| G3 - Drake | `hero_drake` |
+| G4 - Loco Roco | `hero_locoroco` |
+| G5 - Aloy | `hero_aloy` |
+
+### PS5 Builder
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| G1 - Memory | `ps5_builder_memory` |
+| G2 - SSD | `ps5_builder_ssd` |
+| G3 - GPU | `ps5_builder_gpu` |
+| G4 - Cooling | `ps5_builder_cooling` |
+| G5 - Plate | `ps5_builder_plate` |
+
+### DLC1
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| Speed Run Booster | `speedrun_booster` |
+| Speed Run Path Maker Ice | `speedrun_pathmaker_ice` |
+| Speed Run Spring Punch | `speedrun_springpunch` |
+| Speed Run Inflator | `speedrun_inflator` |
+| Speed Run Big Hand | `speedrun_bighand` |
+
+### DLC2
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| Christmas | `dlc_christmas` |
+
+### DLC3
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| Hard - TimeStop | `hard_timestop` |
+| Hard - Booster | `hard_booster` |
+| Hard - Rocket | `hard_rocket` |
+| Hard - Cymbals | `hard_cymbals` |
+| Hard - Pot | `hard_pot` |
+
+### DLC4
+
+| Level name | Launch value (`-lvl`) |
+| --- | --- |
+| Hard - SpringPunch | `hard_spring_punch` |
+| Hard - PathMaker | `hard_path_maker` |
+| Hard - Bighand | `hard_bighand` |
+| Hard - Inflator | `hard_inflator` |
+| Hard - MegaMix | `hard_mega_mix` |
+
 ## PC build status
 
 | Area | Status |
