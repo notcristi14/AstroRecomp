@@ -94,6 +94,28 @@ PlayStation controllers recognized by SDL use the standard PlayStation layout. S
 
 These are AnyPS5 input-layer mappings; they do not confirm that every Astro Bot control has been tested. If the controller is detected incorrectly or the game reports no controller, see the [AnyPS5 input mapping guide](https://anyps5.gg/docs/input-mapping).
 
+### Default keyboard and mouse bindings
+
+These AnyPS5 defaults apply unless `anyps5-input.ini` or a per-game profile overrides them:
+
+| Action | Default input |
+| --- | --- |
+| Cross / Circle / Triangle / Square | Enter or Space / C / I / Left mouse button |
+| L1 / R1 / L2 / R2 | Q / E or either Alt / R or mouse X1 / Right mouse button |
+| L3 / R3 / Options | Either Shift / either Ctrl / Escape |
+| D-pad | Arrow keys; wheel up/down also sends Up/Down |
+| Left stick | A/D/W/S for left/right/up/down |
+| Right stick | F/H/T/G for left/right/up/down |
+| Touch left / right | Backspace / Tab |
+| Shake | X |
+| Toggle mouse-to-stick | Middle mouse button or F7 |
+| Fullscreen / borderless | F11 / F2 |
+| Performance overlay / screenshot / controller status | F10 / F12 / F9 |
+| Host volume down / up / mute | F5 / F6 / F8 |
+| Reload input mapping | F1 |
+
+Create `anyps5-input.ini` beside the generated executable to change keyboard and mouse bindings; actions not listed in that file keep their defaults. See the [AnyPS5 input mapping documentation](https://anyps5.gg/docs/input-mapping) for syntax, remapping, and controller-detection troubleshooting. These are AnyPS5 defaults, not confirmation that each Astro Bot control has been tested.
+
 ## Intel CPU
 
 AnyPS5 needs an x86-64 CPU with AVX2, FMA, F16C, BMI1, BMI2, LZCNT and MOVBE. Most recent Intel Core processors support these extensions; the converted game checks for them when it starts.
