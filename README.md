@@ -18,11 +18,11 @@ Startup captures from the current Windows run:
 
 | PlayStation Studios startup | Sony Interactive Entertainment title card |
 | --- | --- |
-| ![PlayStation Studios startup screen](preview/playstation-studios.png) | ![Sony Interactive Entertainment title card](preview/sony-interactive-entertainment.png) |
+| ![PlayStation Studios startup screen](preview/playstation-studios.svg) | ![Sony Interactive Entertainment title card](preview/sony-interactive-entertainment.svg) |
 
-| Team Asobi startup |
-| --- |
-| ![Team Asobi startup screen](preview/team-asobi.png) |
+| Team Asobi startup | Astro Bot title screen |
+| --- | --- |
+| ![Team Asobi startup screen](preview/team-asobi.svg) | ![Astro Bot title screen](preview/astro-bot-title.svg) |
 
 These screenshots document startup screens only. They do not demonstrate a playable build or verify compatibility, performance, or a complete launch path.
 
