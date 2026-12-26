@@ -10,7 +10,7 @@
 
 ## Overview
 
-AstroRecomp is an experimental project exploring an Astro Bot PC port. The repository currently contains an inventoried game-file dump and documentation. No working PC port or tested launch procedure has been established.
+AstroRecomp is an experimental project exploring an Astro Bot PC port. The repository currently contains an inventoried game-file dump and documentation. An experimental Windows launch command is documented below; stable gameplay, performance, and compatibility remain unverified.
 
 ## Preview
 
@@ -42,55 +42,97 @@ Some files are stored using Git LFS. The full dataset is approximately **160.55 
 | Area | Status |
 | --- | --- |
 | PC build | Unverified |
-| Setup instructions | Awaiting a tested build |
+| Setup instructions | Experimental launch command documented |
 | Game-file upload | Complete |
 | Integrity check | Passed |
 
-The presence of an `app.exe` file does not establish that it is a working PC port. No release or verified launch instructions are currently published.
+The presence of an `app.exe` file and startup captures does not establish a stable playable PC port. No release or verified complete playthrough is currently published.
 
 ## Windows display presets
 
-These presets set AnyPS5's output-resolution class, window size, presentation mode, frame-rate limit, and memory-related values supplied in the preset files. In Command Prompt, run one preset in the same window before starting the application.
+Use one preset in the same Command Prompt window before launching the application. The presets leave `APS5_TEXTURE_CACHE_MIB` unset so the caches use their automatic budgets. The AnyPS5 developer reference also documents `0` as automatic, while the user guide recommends leaving this variable unset unless measurements support a fixed budget. `APS5_HOST_IMPORT_MIB=0` selects the documented automatic pinned-import budget. `APS5_HEAP_MIRROR_MIB=3000` caps retained heap mirrors in every tier; it is not scaled by window size and does not guarantee that every GPU allocation will fit. The presets clear other mirror and profiling overrides.
 
-The [AnyPS5 usage documentation](https://github.com/boykopovar/AnyPS5/blob/main/docs/user/USAGE.md#display-resolution-and-window-size) documents `APS5_OUTPUT_RESOLUTION`, `ANYPS5_WINDOW_SIZE`, `ANYPS5_PRESENT_MODE`, and `ANYPS5_FPS_LIMIT`. `ANYPS5_WINDOW_SIZE` sets the window dimensions but does not change the app's render resolution. All three `APS5_OUTPUT_RESOLUTION` values below report the 1080p class because their width is below 3840 and height is below 2160. Use the game's own display settings to choose its render resolution when available. `fifo` selects vertical sync, and `30` caps presentation at 30 FPS.
+The [AnyPS5 usage documentation](https://github.com/boykopovar/AnyPS5/blob/main/docs/user/USAGE.md#display-resolution-and-window-size) says `ANYPS5_WINDOW_SIZE` sets the host window size and does not change the app's render resolution. `APS5_OUTPUT_RESOLUTION` makes the app report a 1080p or 2160p output class. All four values below report the 1080p class, so the labels describe requested window dimensions and do not guarantee an internal render resolution. Use the game's own display settings to choose its render resolution when available.
 
-The AnyPS5 [developer environment reference](https://github.com/boykopovar/AnyPS5/blob/main/docs/dev/ENVIRONMENT.md) documents both memory variables. It says `APS5_TEXTURE_CACHE_MIB=0` selects automatic budgets for the sampled-texture and storage-image caches, and `APS5_HOST_IMPORT_MIB=0` selects an automatic pinned host-import budget. The import budget is based on physical memory and capped by available host-heap capacity; `0` is also its documented default. The user guide's [texture cache section](https://github.com/boykopovar/AnyPS5/blob/main/docs/user/USAGE.md#texture-cache-budget) describes a value of `n` as fixing both budgets at `n` MiB but does not state the developer reference's special `0` behavior, so the two pages are inconsistent about that value.
+The [AnyPS5 developer environment reference](https://github.com/boykopovar/AnyPS5/blob/main/docs/dev/ENVIRONMENT.md) documents automatic budgeting for the texture caches and pinned host imports. `fifo` enables vertical sync. The 30 FPS cap is kept for every preset; lowering the window size does not promise a higher game frame rate.
 
-### 720p
+In Command Prompt, first change to the directory containing `app.exe`, then paste one preset:
+
+### 360p window
 
 ```bat
 set "ANYPS5_HOST_REPORT=1"
-set "APS5_PROFILE_DRAW=1"
+set "ANYPS5_LOG_FILE=run.log"
+set "APS5_NO_LEASE_MIRROR="
+set "APS5_TEXTURE_CACHE_MIB="
+set "APS5_ADDRESS_COPY_MAX_MIB="
 set "APS5_HOST_IMPORT_MIB=0"
+set "APS5_HEAP_MIRROR_MIB=3000"
+set "APS5_PROFILE_DRAW="
+set "APS5_OUTPUT_RESOLUTION=640x360"
+set "ANYPS5_WINDOW_SIZE=640x360"
+set "ANYPS5_PRESENT_MODE=fifo"
+set "ANYPS5_FPS_LIMIT=30"
+```
+
+### 720p window
+
+```bat
+set "ANYPS5_HOST_REPORT=1"
+set "ANYPS5_LOG_FILE=run.log"
+set "APS5_NO_LEASE_MIRROR="
+set "APS5_TEXTURE_CACHE_MIB="
+set "APS5_ADDRESS_COPY_MAX_MIB="
+set "APS5_HOST_IMPORT_MIB=0"
+set "APS5_HEAP_MIRROR_MIB=3000"
+set "APS5_PROFILE_DRAW="
 set "APS5_OUTPUT_RESOLUTION=1280x720"
 set "ANYPS5_WINDOW_SIZE=1280x720"
 set "ANYPS5_PRESENT_MODE=fifo"
 set "ANYPS5_FPS_LIMIT=30"
 ```
 
-### 1080p
+### 1080p window
 
 ```bat
 set "ANYPS5_HOST_REPORT=1"
-set "APS5_PROFILE_DRAW=1"
+set "ANYPS5_LOG_FILE=run.log"
+set "APS5_NO_LEASE_MIRROR="
+set "APS5_TEXTURE_CACHE_MIB="
+set "APS5_ADDRESS_COPY_MAX_MIB="
 set "APS5_HOST_IMPORT_MIB=0"
+set "APS5_HEAP_MIRROR_MIB=3000"
+set "APS5_PROFILE_DRAW="
 set "APS5_OUTPUT_RESOLUTION=1920x1080"
 set "ANYPS5_WINDOW_SIZE=1920x1080"
 set "ANYPS5_PRESENT_MODE=fifo"
 set "ANYPS5_FPS_LIMIT=30"
 ```
 
-### 1440p
+### 1440p window
 
 ```bat
 set "ANYPS5_HOST_REPORT=1"
-set "APS5_PROFILE_DRAW=1"
+set "ANYPS5_LOG_FILE=run.log"
+set "APS5_NO_LEASE_MIRROR="
+set "APS5_TEXTURE_CACHE_MIB="
+set "APS5_ADDRESS_COPY_MAX_MIB="
 set "APS5_HOST_IMPORT_MIB=0"
+set "APS5_HEAP_MIRROR_MIB=3000"
+set "APS5_PROFILE_DRAW="
 set "APS5_OUTPUT_RESOLUTION=2560x1440"
 set "ANYPS5_WINDOW_SIZE=2560x1440"
 set "ANYPS5_PRESENT_MODE=fifo"
 set "ANYPS5_FPS_LIMIT=30"
 ```
+
+Then start the first Astro Bot level with:
+
+```bat
+.\app.exe -lvl hub_crashsite
+```
+
+AnyPS5 appends output and errors to `run.log`. Delete that file before a run if you want a fresh log.
 
 ## Integrity verification
 
