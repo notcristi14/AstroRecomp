@@ -50,11 +50,11 @@ The presence of an `app.exe` file and startup captures does not establish a stab
 
 ## Windows display presets
 
-Use one preset in the same Command Prompt window before launching the application. The presets leave `APS5_TEXTURE_CACHE_MIB` unset so the caches use their automatic budgets. The AnyPS5 developer reference also documents `0` as automatic, while the user guide recommends leaving this variable unset unless measurements support a fixed budget. `APS5_HOST_IMPORT_MIB=0` selects the documented automatic pinned-import budget. `APS5_HEAP_MIRROR_MIB=3000` caps retained heap mirrors in every tier; it is not scaled by window size and does not guarantee that every GPU allocation will fit. The presets clear other mirror and profiling overrides.
+Use one preset in the same Command Prompt window before launching the application. The supplied run reached the 3,000 MiB heap-mirror limit, so these presets raise that ceiling modestly to 3,328 MiB and cap the sampled and storage texture caches at 2,048 MiB to limit cache pressure. All four use the same memory limits because changing the host window size does not reduce the game heap demand. These are cautious trial settings, not a verified stability fix; an older runtime can still run out of device memory.
 
-The [AnyPS5 usage documentation](https://github.com/boykopovar/AnyPS5/blob/main/docs/user/USAGE.md#display-resolution-and-window-size) says `ANYPS5_WINDOW_SIZE` sets the host window size and does not change the app's render resolution. `APS5_OUTPUT_RESOLUTION` makes the app report a 1080p or 2160p output class. All four values below report the 1080p class, so the labels describe requested window dimensions and do not guarantee an internal render resolution. Use the game's own display settings to choose its render resolution when available.
+The [AnyPS5 usage documentation](https://github.com/boykopovar/AnyPS5/blob/main/docs/user/USAGE.md#display-resolution-and-window-size) says `ANYPS5_WINDOW_SIZE` changes the host window, not the app’s render resolution. `APS5_OUTPUT_RESOLUTION` reports only the 1080p or 2160p output class: values below 2560x1440 report 1080p, while 2560x1440 or higher reports 2160p. The 360p, 720p and 1080p labels therefore describe window sizes and do not force those exact in-game render resolutions. The 1440p-sized window preset stays in the 1080p class to avoid requesting the 2160p class. Use the game’s own display settings if it offers a render-resolution option.
 
-The [AnyPS5 developer environment reference](https://github.com/boykopovar/AnyPS5/blob/main/docs/dev/ENVIRONMENT.md) documents automatic budgeting for the texture caches and pinned host imports. `fifo` enables vertical sync. The 30 FPS cap is kept for every preset; lowering the window size does not promise a higher game frame rate.
+The [AnyPS5 developer environment reference](https://github.com/boykopovar/AnyPS5/blob/main/docs/dev/ENVIRONMENT.md) documents `APS5_TEXTURE_CACHE_MIB` as the sampled and storage texture-cache budget and `APS5_HOST_IMPORT_MIB=0` as the automatic host-import budget. `fifo` enables vertical sync. The 30 FPS cap applies to every preset; a smaller window does not guarantee more frames per second.
 
 In Command Prompt, first change to the directory containing `app.exe`, then paste one preset:
 
@@ -64,10 +64,10 @@ In Command Prompt, first change to the directory containing `app.exe`, then past
 set "ANYPS5_HOST_REPORT=1"
 set "ANYPS5_LOG_FILE=run.log"
 set "APS5_NO_LEASE_MIRROR="
-set "APS5_TEXTURE_CACHE_MIB="
+set "APS5_TEXTURE_CACHE_MIB=2048"
 set "APS5_ADDRESS_COPY_MAX_MIB="
 set "APS5_HOST_IMPORT_MIB=0"
-set "APS5_HEAP_MIRROR_MIB=3000"
+set "APS5_HEAP_MIRROR_MIB=3328"
 set "APS5_PROFILE_DRAW="
 set "APS5_OUTPUT_RESOLUTION=640x360"
 set "ANYPS5_WINDOW_SIZE=640x360"
@@ -81,10 +81,10 @@ set "ANYPS5_FPS_LIMIT=30"
 set "ANYPS5_HOST_REPORT=1"
 set "ANYPS5_LOG_FILE=run.log"
 set "APS5_NO_LEASE_MIRROR="
-set "APS5_TEXTURE_CACHE_MIB="
+set "APS5_TEXTURE_CACHE_MIB=2048"
 set "APS5_ADDRESS_COPY_MAX_MIB="
 set "APS5_HOST_IMPORT_MIB=0"
-set "APS5_HEAP_MIRROR_MIB=3000"
+set "APS5_HEAP_MIRROR_MIB=3328"
 set "APS5_PROFILE_DRAW="
 set "APS5_OUTPUT_RESOLUTION=1280x720"
 set "ANYPS5_WINDOW_SIZE=1280x720"
@@ -98,10 +98,10 @@ set "ANYPS5_FPS_LIMIT=30"
 set "ANYPS5_HOST_REPORT=1"
 set "ANYPS5_LOG_FILE=run.log"
 set "APS5_NO_LEASE_MIRROR="
-set "APS5_TEXTURE_CACHE_MIB="
+set "APS5_TEXTURE_CACHE_MIB=2048"
 set "APS5_ADDRESS_COPY_MAX_MIB="
 set "APS5_HOST_IMPORT_MIB=0"
-set "APS5_HEAP_MIRROR_MIB=3000"
+set "APS5_HEAP_MIRROR_MIB=3328"
 set "APS5_PROFILE_DRAW="
 set "APS5_OUTPUT_RESOLUTION=1920x1080"
 set "ANYPS5_WINDOW_SIZE=1920x1080"
@@ -115,17 +115,16 @@ set "ANYPS5_FPS_LIMIT=30"
 set "ANYPS5_HOST_REPORT=1"
 set "ANYPS5_LOG_FILE=run.log"
 set "APS5_NO_LEASE_MIRROR="
-set "APS5_TEXTURE_CACHE_MIB="
+set "APS5_TEXTURE_CACHE_MIB=2048"
 set "APS5_ADDRESS_COPY_MAX_MIB="
 set "APS5_HOST_IMPORT_MIB=0"
-set "APS5_HEAP_MIRROR_MIB=3000"
+set "APS5_HEAP_MIRROR_MIB=3328"
 set "APS5_PROFILE_DRAW="
-set "APS5_OUTPUT_RESOLUTION=2560x1440"
+set "APS5_OUTPUT_RESOLUTION=1920x1080"
 set "ANYPS5_WINDOW_SIZE=2560x1440"
 set "ANYPS5_PRESENT_MODE=fifo"
 set "ANYPS5_FPS_LIMIT=30"
 ```
-
 
 AnyPS5 appends output and errors to `run.log`. Delete that file before a run if you want a fresh log.
 
