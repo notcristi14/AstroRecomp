@@ -10,7 +10,7 @@
 
 ## Overview
 
-AstroRecomp is an experimental project exploring an Astro Bot PC port. The repository currently contains an inventoried game-file dump and documentation. An experimental Windows launch command is documented below; stable gameplay, performance, and compatibility remain unverified.
+AstroRecomp is an experimental project exploring an Astro Bot PC port. The repository currently contains an inventoried game-file dump and documentation. Stable gameplay, performance, and compatibility remain unverified.
 
 ## Preview
 
@@ -42,7 +42,7 @@ Some files are stored using Git LFS. The full dataset is approximately **160.55 
 | Area | Status |
 | --- | --- |
 | PC build | Unverified |
-| Setup instructions | Experimental launch command documented |
+| Setup instructions | Display presets documented |
 | Game-file upload | Complete |
 | Integrity check | Passed |
 
@@ -126,11 +126,6 @@ set "ANYPS5_PRESENT_MODE=fifo"
 set "ANYPS5_FPS_LIMIT=30"
 ```
 
-Then start the first Astro Bot level with:
-
-```bat
-.\app.exe -lvl hub_crashsite
-```
 
 AnyPS5 appends output and errors to `run.log`. Delete that file before a run if you want a fresh log.
 
